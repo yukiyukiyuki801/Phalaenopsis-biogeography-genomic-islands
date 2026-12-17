@@ -1,0 +1,5 @@
+Chains: 5; retained samples/chain: 9000; pooled samples: 45000
+Migration parameters converged (Rhat<=1.05 and ESS>=200): 283/306 off-diagonal
+Robust edges (also pooled q2.5>0.01 and every chain median>0.01): 1
+Maximum off-diagonal Rhat: 1.4912; minimum off-diagonal ESS: 7.2
+WJ -> SK: median=0.1041, 95% CI=0.0514-0.1705, Rhat=1.001, ESS=3542

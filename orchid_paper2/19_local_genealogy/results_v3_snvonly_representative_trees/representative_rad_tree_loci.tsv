@@ -1,0 +1,6 @@
+locus_id	model_class	representative_score	alignment_sites	informative_snps	relative_mean_depth_median	nearest_neighbor_mixing_median	species_separation_median	phased_haplotypes	unique_haplotype_nodes	shared_exact_haplotype_nodes
+RAD01116	balancing_selection	0.30220167789520036	169	15	0.6542515611	0.5018518519	-0.0001987732276	164	37	3
+RAD01092	recurrent_selection	0.1377485532350464	215	11	0.121297334	0.4443653202	0.0001612920987	170	23	3
+RAD02074	allopatric_selection	0.13508848079628002	268	24	0.3094624841	0.3104930273	0.0010546244	132	77	2
+RAD00146	divergence_with_gene_flow	0.0	466	17	0.5233624304	0.2083987441	0.00771955124	146	29	5
+RAD00320	unclassified	0.033034120776481074	263	21	0.398243378	0.40625	0.0004789756331	162	103	2

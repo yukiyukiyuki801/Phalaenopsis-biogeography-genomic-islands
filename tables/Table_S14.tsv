@@ -1,0 +1,13 @@
+dataset	period	cells_suitable_p10	cor_with_current_shared_cells	p10_threshold
+all populations	current	195453	1.0	0.3808
+all populations	mh	204266	0.98	0.3808
+all populations	lgm	265283	0.847	0.3808
+all populations	lig	155462	0.905	0.3808
+PAM	current	192413	1.0	0.3814
+PAM	mh	200970	0.976	0.3814
+PAM	lgm	347463	0.893	0.3814
+PAM	lig	159242	0.904	0.3814
+PAP+PSA	current	147047	1.0	0.5422
+PAP+PSA	mh	173723	0.974	0.5422
+PAP+PSA	lgm	291754	0.827	0.5422
+PAP+PSA	lig	154185	0.888	0.5422

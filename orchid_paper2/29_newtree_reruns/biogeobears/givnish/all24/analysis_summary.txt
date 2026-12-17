@@ -1,0 +1,11 @@
+Selected MCC model: DIVALIKEJ_ADJW
+MCC AICc: 103.62961
+Posterior-tree winners: DECJ_ADJW=25, DIVALIKEJ_ADJW=75
+Maximum ancestral range size: 3
+Tips: 29; regions: 10; posterior trees: 100
+Root age (Myr): 2.28943
+Maximum null-range probability at internal nodes: 0
+Pie cutoff: states < 0.01 pooled as 'other'; largest pooled slice = 0.031
+Candidate models: DEC,DECJ,DIVALIKE,DIVALIKEJ,BAYAREALIKE,BAYAREALIKEJ,DEC_LGM3W,DECJ_LGM3W,DIVALIKE_LGM3W,DIVALIKEJ_LGM3W,BAYAREALIKE_LGM3W,BAYAREALIKEJ_LGM3W,DEC_LGM2W,DECJ_LGM2W,DIVALIKE_LGM2W,DIVALIKEJ_LGM2W,BAYAREALIKE_LGM2W,BAYAREALIKEJ_LGM2W,DEC_ADJW,DECJ_ADJW,DIVALIKE_ADJW,DIVALIKEJ_ADJW,BAYAREALIKE_ADJW,BAYAREALIKEJ_ADJW
++J/+w fits worse than nested model (>1e-3 lnL units): 0
+Fits with recorded tree md5: 2424 of 2424

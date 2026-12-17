@@ -1,0 +1,52 @@
+pair	classifier	old_model	new_model	n
+PAM-PAP	Paper: FST+dXY 5%	unclassified	unclassified	449
+PAM-PAP	Paper: FST+dXY 5%	unclassified	divergence_with_gene_flow	1
+PAM-PAP	Paper: FST+dXY 5%	allopatric_selection	unclassified	7
+PAM-PAP	Paper: FST+dXY 5%	unclassified	allopatric_selection	11
+PAM-PAP	Paper: FST+dXY 5%	allopatric_selection	allopatric_selection	13
+PAM-PAP	Orchid: FST+dXY+pi	unclassified	unclassified	466
+PAM-PAP	Orchid: FST+dXY+pi	recurrent_selection	unclassified	2
+PAM-PAP	Orchid: FST+dXY+pi	recurrent_selection	recurrent_selection	1
+PAM-PAP	Orchid: FST+dXY+pi	allopatric_selection	allopatric_selection	1
+PAM-PAP	Orchid: FST+dXY+pi	unclassified	allopatric_selection	8
+PAM-PAP	Orchid: FST+dXY+pi	allopatric_selection	unclassified	1
+PAM-PAP	Orchid: FST+dXY+pi	balancing_selection	balancing_selection	1
+PAM-PAP	Orchid: FST+dXY+pi	unclassified	recurrent_selection	1
+PAM-PSA	Paper: FST+dXY 5%	unclassified	unclassified	436
+PAM-PSA	Paper: FST+dXY 5%	allopatric_selection	unclassified	15
+PAM-PSA	Paper: FST+dXY 5%	unclassified	allopatric_selection	13
+PAM-PSA	Paper: FST+dXY 5%	allopatric_selection	allopatric_selection	9
+PAM-PSA	Paper: FST+dXY 5%	divergence_with_gene_flow	unclassified	2
+PAM-PSA	Paper: FST+dXY 5%	unclassified	divergence_with_gene_flow	1
+PAM-PSA	Paper: FST+dXY 5%	divergence_with_gene_flow	divergence_with_gene_flow	1
+PAM-PSA	Orchid: FST+dXY+pi	unclassified	unclassified	441
+PAM-PSA	Orchid: FST+dXY+pi	unclassified	balancing_selection	4
+PAM-PSA	Orchid: FST+dXY+pi	recurrent_selection	unclassified	3
+PAM-PSA	Orchid: FST+dXY+pi	unclassified	recurrent_selection	4
+PAM-PSA	Orchid: FST+dXY+pi	unclassified	allopatric_selection	9
+PAM-PSA	Orchid: FST+dXY+pi	balancing_selection	unclassified	5
+PAM-PSA	Orchid: FST+dXY+pi	allopatric_selection	allopatric_selection	5
+PAM-PSA	Orchid: FST+dXY+pi	allopatric_selection	unclassified	3
+PAM-PSA	Orchid: FST+dXY+pi	divergence_with_gene_flow	allopatric_selection	1
+PAM-PSA	Orchid: FST+dXY+pi	balancing_selection	balancing_selection	1
+PAM-PSA	Orchid: FST+dXY+pi	divergence_with_gene_flow	unclassified	1
+PAP-PSA	Paper: FST+dXY 5%	unclassified	unclassified	468
+PAP-PSA	Paper: FST+dXY 5%	unclassified	allopatric_selection	11
+PAP-PSA	Paper: FST+dXY 5%	allopatric_selection	unclassified	8
+PAP-PSA	Paper: FST+dXY 5%	allopatric_selection	allopatric_selection	12
+PAP-PSA	Paper: FST+dXY 5%	allopatric_selection	divergence_with_gene_flow	1
+PAP-PSA	Paper: FST+dXY 5%	balancing_selection	unclassified	1
+PAP-PSA	Paper: FST+dXY 5%	divergence_with_gene_flow	divergence_with_gene_flow	1
+PAP-PSA	Paper: FST+dXY 5%	divergence_with_gene_flow	allopatric_selection	2
+PAP-PSA	Orchid: FST+dXY+pi	unclassified	unclassified	462
+PAP-PSA	Orchid: FST+dXY+pi	recurrent_selection	unclassified	7
+PAP-PSA	Orchid: FST+dXY+pi	recurrent_selection	recurrent_selection	2
+PAP-PSA	Orchid: FST+dXY+pi	divergence_with_gene_flow	allopatric_selection	1
+PAP-PSA	Orchid: FST+dXY+pi	balancing_selection	balancing_selection	5
+PAP-PSA	Orchid: FST+dXY+pi	balancing_selection	unclassified	5
+PAP-PSA	Orchid: FST+dXY+pi	unclassified	recurrent_selection	10
+PAP-PSA	Orchid: FST+dXY+pi	unclassified	balancing_selection	5
+PAP-PSA	Orchid: FST+dXY+pi	allopatric_selection	unclassified	1
+PAP-PSA	Orchid: FST+dXY+pi	unclassified	allopatric_selection	3
+PAP-PSA	Orchid: FST+dXY+pi	allopatric_selection	allopatric_selection	2
+PAP-PSA	Orchid: FST+dXY+pi	allopatric_selection	divergence_with_gene_flow	1

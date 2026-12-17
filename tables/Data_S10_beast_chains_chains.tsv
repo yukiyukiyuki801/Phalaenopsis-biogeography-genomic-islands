@@ -1,0 +1,9 @@
+scenario	chain	log_rows_read	log_partial_or_nan_rows_dropped	log_rows_beyond_max_state	log_duplicate_states_dropped	log_interval_irregularities	last_state	reached_max_state	burnin_state	postburn_log_rows	tree_partial_lines	trees_beyond_max_state	tree_duplicate_states_dropped	postburn_trees	n_draws_per_chain_for_diagnostics
+givnish	1	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+givnish	2	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+givnish	3	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+givnish	4	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+zhang	1	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+zhang	2	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+zhang	3	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001
+zhang	4	10001	0	0	0	0	100000000	True	10000000	9001	0	0	0	9001	9001

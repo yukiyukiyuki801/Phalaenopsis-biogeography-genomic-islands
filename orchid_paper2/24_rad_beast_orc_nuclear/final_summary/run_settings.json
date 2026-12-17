@@ -1,0 +1,13 @@
+{
+ "run_dir": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/24_rad_beast_orc_nuclear/runs",
+ "scenarios": "['givnish', 'zhang']",
+ "chains": "[1, 2, 3, 4]",
+ "chain_dir_template": "{run_dir}/{scenario}/chain{chain}",
+ "log_glob": "*.log",
+ "trees_glob": "*.trees",
+ "burnin_frac": "0.1",
+ "max_state": "100000000",
+ "log_every": "10000",
+ "allow_partial": "False",
+ "out_dir": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/24_rad_beast_orc_nuclear/final_summary"
+}

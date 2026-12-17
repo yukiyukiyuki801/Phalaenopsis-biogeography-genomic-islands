@@ -1,0 +1,64 @@
+---
+event_model_prior:
+    dirichlet_process:
+        parameters:
+            concentration:
+                estimate: true
+                prior:
+                    gamma_distribution:
+                        shape: 1.1
+                        scale: 96.555
+event_time_prior:
+    exponential_distribution:
+        mean: 0.0005
+mcmc_settings:
+    chain_length: 150000
+    sample_frequency: 100
+global_comparison_settings:
+    ploidy: 2
+    genotypes_are_diploid: true
+    markers_are_dominant: false
+    population_name_delimiter: " "   # NCL reads "_" in NEXUS labels as a space
+    population_name_is_prefix: false
+    constant_sites_removed: false
+    equal_population_sizes: false
+    parameters:
+        population_size:
+            estimate: true
+            prior:
+                gamma_distribution:
+                    shape: 2.0
+                    mean: 0.002
+        root_relative_population_size:
+            estimate: true
+            prior:
+                gamma_distribution:
+                    shape: 100.0
+                    mean: 1.0
+        freq_1:
+            value: 0.5
+            estimate: false
+        mutation_rate:
+            value: 1.0
+            estimate: false
+comparisons:
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/SK-WJ.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/BUE-MAR.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/PNG-SUL.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/APY-MDO.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/CAG-PALp.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/QL-TUA.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/PAL-SAB.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/GAB-MDA.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/AUR-TW.nex
+- comparison:
+    path: /gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/28_ecoevolity/nexus_paper1_like_max5/FUG-MAD.nex

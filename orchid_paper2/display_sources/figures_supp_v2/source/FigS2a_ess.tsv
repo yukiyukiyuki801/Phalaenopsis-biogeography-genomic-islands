@@ -1,0 +1,91 @@
+par	calibration	metric	ess
+Posterior	Givnish	Bulk ESS (pooled)	10422.1808865235
+Likelihood	Givnish	Bulk ESS (pooled)	28054.6921249915
+Prior	Givnish	Bulk ESS (pooled)	10219.819463606
+Tree likelihood	Givnish	Bulk ESS (pooled)	28054.6921249915
+Clock rate	Givnish	Bulk ESS (pooled)	12621.1055897982
+UCLD s.d.	Givnish	Bulk ESS (pooled)	11043.7125002645
+HKY kappa	Givnish	Bulk ESS (pooled)	34936.3225552302
+Gamma shape	Givnish	Bulk ESS (pooled)	30320.9039968562
+Prop. invariant	Givnish	Bulk ESS (pooled)	30864.1016331175
+Branch-rate mean	Givnish	Bulk ESS (pooled)	21605.5989680702
+Branch-rate variance	Givnish	Bulk ESS (pooled)	23939.8905484454
+Branch-rate CV	Givnish	Bulk ESS (pooled)	24746.0566213269
+Birth rate	Givnish	Bulk ESS (pooled)	27497.6907577722
+Tree height	Givnish	Bulk ESS (pooled)	29313.0773255218
+Ingroup crown age	Givnish	Bulk ESS (pooled)	23870.9130672152
+Posterior	Zhang	Bulk ESS (pooled)	11168.319437893
+Likelihood	Zhang	Bulk ESS (pooled)	24212.4793536631
+Prior	Zhang	Bulk ESS (pooled)	11166.0036854073
+Tree likelihood	Zhang	Bulk ESS (pooled)	24212.4793536631
+Clock rate	Zhang	Bulk ESS (pooled)	14069.9543248715
+UCLD s.d.	Zhang	Bulk ESS (pooled)	11933.794578522
+HKY kappa	Zhang	Bulk ESS (pooled)	35416.2920147169
+Gamma shape	Zhang	Bulk ESS (pooled)	31028.3556538639
+Prop. invariant	Zhang	Bulk ESS (pooled)	31295.1391468699
+Branch-rate mean	Zhang	Bulk ESS (pooled)	18661.0892646216
+Branch-rate variance	Zhang	Bulk ESS (pooled)	21093.0018825475
+Branch-rate CV	Zhang	Bulk ESS (pooled)	23864.1768059828
+Birth rate	Zhang	Bulk ESS (pooled)	25351.4314142614
+Tree height	Zhang	Bulk ESS (pooled)	29158.3134109416
+Ingroup crown age	Zhang	Bulk ESS (pooled)	20375.9248285301
+Posterior	Givnish	Tail ESS (pooled)	18573.0880431198
+Likelihood	Givnish	Tail ESS (pooled)	33576.6890296068
+Prior	Givnish	Tail ESS (pooled)	17607.5209577528
+Tree likelihood	Givnish	Tail ESS (pooled)	33576.6890296068
+Clock rate	Givnish	Tail ESS (pooled)	20014.0225215653
+UCLD s.d.	Givnish	Tail ESS (pooled)	20753.2798832045
+HKY kappa	Givnish	Tail ESS (pooled)	35446.3057093231
+Gamma shape	Givnish	Tail ESS (pooled)	34335.7622494163
+Prop. invariant	Givnish	Tail ESS (pooled)	34023.8985904439
+Branch-rate mean	Givnish	Tail ESS (pooled)	29969.2929490947
+Branch-rate variance	Givnish	Tail ESS (pooled)	29730.0364256137
+Branch-rate CV	Givnish	Tail ESS (pooled)	30919.4743903039
+Birth rate	Givnish	Tail ESS (pooled)	33378.5590382374
+Tree height	Givnish	Tail ESS (pooled)	33749.4108072036
+Ingroup crown age	Givnish	Tail ESS (pooled)	32370.2038614583
+Posterior	Zhang	Tail ESS (pooled)	20077.9311259759
+Likelihood	Zhang	Tail ESS (pooled)	32276.0869026021
+Prior	Zhang	Tail ESS (pooled)	18784.8392367344
+Tree likelihood	Zhang	Tail ESS (pooled)	32276.0869026021
+Clock rate	Zhang	Tail ESS (pooled)	23128.5510671842
+UCLD s.d.	Zhang	Tail ESS (pooled)	21605.3564936783
+HKY kappa	Zhang	Tail ESS (pooled)	35195.6736529373
+Gamma shape	Zhang	Tail ESS (pooled)	33923.5626661936
+Prop. invariant	Zhang	Tail ESS (pooled)	34066.3641914723
+Branch-rate mean	Zhang	Tail ESS (pooled)	28000.5470279928
+Branch-rate variance	Zhang	Tail ESS (pooled)	28146.5799943592
+Branch-rate CV	Zhang	Tail ESS (pooled)	32275.4572881374
+Birth rate	Zhang	Tail ESS (pooled)	32771.0049366791
+Tree height	Zhang	Tail ESS (pooled)	34070.8779489106
+Ingroup crown age	Zhang	Tail ESS (pooled)	31353.6637105936
+Posterior	Givnish	Min. bulk ESS (single chain)	2614.42124168082
+Likelihood	Givnish	Min. bulk ESS (single chain)	6692.38124469077
+Prior	Givnish	Min. bulk ESS (single chain)	2530.08270181361
+Tree likelihood	Givnish	Min. bulk ESS (single chain)	6692.38124469077
+Clock rate	Givnish	Min. bulk ESS (single chain)	2746.53951137584
+UCLD s.d.	Givnish	Min. bulk ESS (single chain)	2560.89373969677
+HKY kappa	Givnish	Min. bulk ESS (single chain)	7624.42875921744
+Gamma shape	Givnish	Min. bulk ESS (single chain)	6829.2128066068
+Prop. invariant	Givnish	Min. bulk ESS (single chain)	6945.32052572297
+Branch-rate mean	Givnish	Min. bulk ESS (single chain)	5214.59534559782
+Branch-rate variance	Givnish	Min. bulk ESS (single chain)	5479.23026967671
+Branch-rate CV	Givnish	Min. bulk ESS (single chain)	5787.61951193294
+Birth rate	Givnish	Min. bulk ESS (single chain)	6203.83452406792
+Tree height	Givnish	Min. bulk ESS (single chain)	7331.67026245853
+Ingroup crown age	Givnish	Min. bulk ESS (single chain)	5865.31879313892
+Posterior	Zhang	Min. bulk ESS (single chain)	2563.47730258417
+Likelihood	Zhang	Min. bulk ESS (single chain)	4832.85048288428
+Prior	Zhang	Min. bulk ESS (single chain)	2318.15273425185
+Tree likelihood	Zhang	Min. bulk ESS (single chain)	4832.85048288428
+Clock rate	Zhang	Min. bulk ESS (single chain)	3244.88812189914
+UCLD s.d.	Zhang	Min. bulk ESS (single chain)	2717.41849260999
+HKY kappa	Zhang	Min. bulk ESS (single chain)	8469.68926137743
+Gamma shape	Zhang	Min. bulk ESS (single chain)	7514.43604015082
+Prop. invariant	Zhang	Min. bulk ESS (single chain)	7534.70090720931
+Branch-rate mean	Zhang	Min. bulk ESS (single chain)	4203.08852335195
+Branch-rate variance	Zhang	Min. bulk ESS (single chain)	2697.27193644709
+Branch-rate CV	Zhang	Min. bulk ESS (single chain)	5509.6361943013
+Birth rate	Zhang	Min. bulk ESS (single chain)	5815.13752484407
+Tree height	Zhang	Min. bulk ESS (single chain)	6637.60968639294
+Ingroup crown age	Zhang	Min. bulk ESS (single chain)	4827.79772138346

@@ -1,0 +1,57 @@
+calibration	node	n_descendants	descendants	posterior_occurrences	clade_frequency	n_ages_older_than_record	median_age_kyr	lr04_mis_median_age_class	lr04_mis_modal_class	lr04_mis_modal_probability	lr04cycle_sealevel4_median_age_class	lr04cycle_sealevel4_modal_class	lr04cycle_sealevel4_modal_probability
+zhang	N1	29	AMB,APL,APY,AUR,BAT,BUE,CAG,CAS,DO,FUG,GAB,ILO,LAM,MAD,MAR,MDA,MDO,PAL,PALp,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,TW,WJ	100	1.0	0	2740.5550000000003	Interglacial	Interglacial	0.52	Interglacial highstand	Interglacial highstand	0.43
+zhang	N2	20	AMB,APY,BUE,CAS,DO,GAB,LAM,MAR,MDA,MDO,PAL,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,WJ	87	0.87	0	2208.8600000000006	Interglacial	Glacial	0.5517241379310345	Interglacial highstand	Interglacial highstand	0.367816091954023
+zhang	N3	14	AMB,GAB,LAM,MDA,PAL,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,WJ	78	0.78	0	1790.3600000000001	Glacial	Glacial	0.5512820512820513	Glacial lowstand	Interglacial highstand	0.358974358974359
+zhang	N4	11	AMB,PAL,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,WJ	100	1.0	0	1397.8950000000004	Interglacial	Interglacial	0.54	Interglacial highstand	Interglacial highstand	0.43
+zhang	N5	8	AMB,PNG,QL,SK,SUL,SUR,TUA,WJ	100	1.0	0	981.9550000000006	Glacial	Interglacial	0.51	Glacial lowstand	Interglacial highstand	0.32
+zhang	N6	5	AMB,PNG,QL,SUL,TUA	100	1.0	0	470.615	Glacial	Interglacial	0.52	Glaciation/falling	Interglacial highstand	0.37
+zhang	N7	3	AMB,QL,TUA	71	0.71	0	262.43000000000103	Glacial	Interglacial	0.5211267605633803	Glacial lowstand	Glaciation/falling	0.38028169014084506
+zhang	N8	2	AMB,TUA	100	1.0	0	60.590000000000586	Glacial	Interglacial	0.52	Glacial lowstand	Glacial lowstand	0.36
+zhang	N9	2	PNG,SUL	59	0.59	0	99.80999999999973	Interglacial	Interglacial	0.5254237288135594	Glaciation/falling	Glacial lowstand	0.3898305084745763
+zhang	N10	3	SK,SUR,WJ	100	1.0	0	494.31	Interglacial	Interglacial	0.58	Interglacial highstand	Interglacial highstand	0.34
+zhang	N11	2	SK,WJ	98	0.98	0	26.145000000000973	Glacial	Interglacial	0.6326530612244898	Glaciation/falling	Interglacial highstand	0.3979591836734694
+zhang	N12	3	PAL,PON,SAB	66	0.66	0	448.77000000000055	Glacial	Interglacial	0.5606060606060606	Glaciation/falling	Interglacial highstand	0.3939393939393939
+zhang	N13	2	PON,SAB	100	1.0	0	28.840000000000423	Interglacial	Interglacial	0.64	Glaciation/falling	Interglacial highstand	0.4
+zhang	N14	3	GAB,LAM,MDA	55	0.55	0	693.0999999999998	Interglacial	Glacial	0.5818181818181818	Interglacial highstand	Interglacial highstand	0.3090909090909091
+zhang	N15	2	GAB,LAM	82	0.82	0	556.4200000000001	Glacial	Interglacial	0.5853658536585366	Glaciation/falling	Interglacial highstand	0.36585365853658536
+zhang	N16	6	APY,BUE,CAS,DO,MAR,MDO	87	0.87	0	1422.6000000000001	Glacial	Interglacial	0.5287356321839081	Interglacial highstand	Interglacial highstand	0.45977011494252873
+zhang	N17	3	APY,CAS,MDO	62	0.62	0	694.32	Interglacial	Interglacial	0.5645161290322581	Interglacial highstand	Interglacial highstand	0.43548387096774194
+zhang	N18	2	APY,MDO	51	0.51	0	73.12999999999991	Interglacial	Interglacial	0.7058823529411765	Glaciation/falling	Interglacial highstand	0.35294117647058826
+zhang	N19	3	BUE,DO,MAR	99	0.99	0	790.6300000000001	Glacial	Interglacial	0.5050505050505051	Deglaciation/rising	Interglacial highstand	0.40404040404040403
+zhang	N20	2	BUE,MAR	90	0.9	0	445.86500000000035	Glacial	Interglacial	0.5666666666666667	Glacial lowstand	Glaciation/falling	0.37777777777777777
+zhang	N21	9	APL,AUR,BAT,CAG,FUG,ILO,MAD,PALp,TW	75	0.75	0	1884.1799999999998	Interglacial	Glacial	0.5066666666666667	Interglacial highstand	Interglacial highstand	0.4666666666666667
+zhang	N22	8	APL,AUR,BAT,CAG,FUG,MAD,PALp,TW	40	0.4	0	1245.6100000000008	Glacial	Interglacial	0.55	Glacial lowstand	Interglacial highstand	0.45
+zhang	N23	4	APL,AUR,BAT,TW	42	0.42	0	681.065	Interglacial	Interglacial	0.5952380952380952	Glaciation/falling	Interglacial highstand	0.4523809523809524
+zhang	N24	2	APL,AUR	21	0.21	0	402.45000000000044	Interglacial	Interglacial	0.5714285714285714	Interglacial highstand	Interglacial highstand	0.38095238095238093
+zhang	N25	2	BAT,TW	62	0.62	0	327.64000000000016	Interglacial	Glacial	0.532258064516129	Interglacial highstand	Glacial lowstand	0.41935483870967744
+zhang	N26	4	CAG,FUG,MAD,PALp	36	0.36	0	481.6199999999999	Interglacial	Interglacial	0.5555555555555556	Interglacial highstand	Interglacial highstand	0.3611111111111111
+zhang	N27	3	CAG,FUG,PALp	27	0.27	0	248.31000000000003	Glacial	Interglacial	0.5925925925925926	Glacial lowstand	Glaciation/falling	0.4074074074074074
+zhang	N28	2	CAG,PALp	49	0.49	0	43.6700000000001	Interglacial	Interglacial	0.5714285714285714	Interglacial highstand	Interglacial highstand	0.3877551020408163
+givnish	N1	29	AMB,APL,APY,AUR,BAT,BUE,CAG,CAS,DO,FUG,GAB,ILO,LAM,MAD,MAR,MDA,MDO,PAL,PALp,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,TW,WJ	100	1.0	0	2271.284999999999	Interglacial	Glacial	0.54	Deglaciation/rising	Interglacial highstand	0.4
+givnish	N2	20	AMB,APY,BUE,CAS,DO,GAB,LAM,MAR,MDA,MDO,PAL,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,WJ	86	0.86	0	1761.5100000000002	Interglacial	Interglacial	0.5	Interglacial highstand	Interglacial highstand	0.5
+givnish	N3	14	AMB,GAB,LAM,MDA,PAL,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,WJ	77	0.77	0	1392.49	Interglacial	Interglacial	0.5974025974025974	Interglacial highstand	Interglacial highstand	0.5194805194805194
+givnish	N4	11	AMB,PAL,PNG,PON,QL,SAB,SK,SUL,SUR,TUA,WJ	100	1.0	0	1107.2000000000003	Interglacial	Glacial	0.56	Interglacial highstand	Interglacial highstand	0.35
+givnish	N5	8	AMB,PNG,QL,SK,SUL,SUR,TUA,WJ	100	1.0	0	719.8100000000001	Glacial	Glacial	0.51	Glacial lowstand	Interglacial highstand	0.35
+givnish	N6	5	AMB,PNG,QL,SUL,TUA	100	1.0	0	390.9900000000002	Interglacial	Interglacial	0.58	Interglacial highstand	Glaciation/falling	0.34
+givnish	N7	3	AMB,QL,TUA	70	0.7	0	235.255	Interglacial	Glacial	0.5142857142857142	Interglacial highstand	Glaciation/falling	0.32857142857142857
+givnish	N8	2	AMB,TUA	100	1.0	0	47.16999999999993	Interglacial	Interglacial	0.64	Interglacial highstand	Glaciation/falling	0.45
+givnish	N9	2	PNG,SUL	53	0.53	0	95.34000000000064	Interglacial	Interglacial	0.5471698113207547	Glaciation/falling	Glaciation/falling	0.41509433962264153
+givnish	N10	3	SK,SUR,WJ	100	1.0	0	287.3200000000003	Glacial	Glacial	0.55	Glaciation/falling	Glacial lowstand	0.36
+givnish	N11	2	SK,WJ	100	1.0	0	18.20000000000066	Glacial	Interglacial	0.71	Glacial lowstand	Interglacial highstand	0.54
+givnish	N12	3	PAL,PON,SAB	80	0.8	0	363.7000000000006	Glacial	Interglacial	0.5625	Glaciation/falling	Glaciation/falling	0.4
+givnish	N13	2	PON,SAB	100	1.0	0	24.44500000000005	Glacial	Interglacial	0.72	Glaciation/falling	Interglacial highstand	0.5
+givnish	N14	3	GAB,LAM,MDA	60	0.6	0	663.3049999999998	Glacial	Glacial	0.5666666666666667	Glaciation/falling	Glaciation/falling	0.31666666666666665
+givnish	N15	2	GAB,LAM	83	0.83	0	496.35000000000053	Interglacial	Interglacial	0.5542168674698795	Interglacial highstand	Interglacial highstand	0.3493975903614458
+givnish	N16	6	APY,BUE,CAS,DO,MAR,MDO	89	0.89	0	1119.51	Glacial	Interglacial	0.5168539325842697	Glacial lowstand	Interglacial highstand	0.4606741573033708
+givnish	N17	3	APY,CAS,MDO	66	0.66	0	552.655	Glacial	Glacial	0.5757575757575758	Glaciation/falling	Glaciation/falling	0.3181818181818182
+givnish	N18	2	APY,MDO	61	0.61	0	49.80000000000029	Interglacial	Interglacial	0.6885245901639344	Interglacial highstand	Interglacial highstand	0.4098360655737705
+givnish	N19	3	BUE,DO,MAR	96	0.96	0	684.6400000000003	Interglacial	Interglacial	0.6145833333333334	Interglacial highstand	Interglacial highstand	0.4270833333333333
+givnish	N20	2	BUE,MAR	90	0.9	0	425.13000000000045	Glacial	Interglacial	0.5111111111111111	Deglaciation/rising	Interglacial highstand	0.4
+givnish	N21	9	APL,AUR,BAT,CAG,FUG,ILO,MAD,PALp,TW	59	0.59	0	1502.5600000000002	Glacial	Interglacial	0.5254237288135594	Glaciation/falling	Interglacial highstand	0.3220338983050847
+givnish	N22	8	APL,AUR,BAT,CAG,FUG,MAD,PALp,TW	47	0.47	0	1066.3700000000006	Interglacial	Interglacial	0.5319148936170213	Interglacial highstand	Interglacial highstand	0.425531914893617
+givnish	N23	4	APL,AUR,BAT,TW	59	0.59	0	571.1499999999999	Interglacial	Glacial	0.5423728813559322	Interglacial highstand	Interglacial highstand	0.3220338983050847
+givnish	N24	2	APL,AUR	34	0.34	0	266.82000000000005	Glacial	Interglacial	0.5588235294117647	Glacial lowstand	Glaciation/falling	0.4117647058823529
+givnish	N25	2	BAT,TW	70	0.7	0	292.07000000000073	Glacial	Interglacial	0.5428571428571428	Glaciation/falling	Glaciation/falling	0.37142857142857144
+givnish	N26	4	CAG,FUG,MAD,PALp	43	0.43	0	377.4700000000002	Interglacial	Interglacial	0.5116279069767442	Glaciation/falling	Glaciation/falling	0.3953488372093023
+givnish	N27	3	CAG,FUG,PALp	35	0.35	0	150.32999999999984	Glacial	Glacial	0.5428571428571428	Glacial lowstand	Glaciation/falling	0.45714285714285713
+givnish	N28	2	CAG,PALp	56	0.56	0	47.300000000000125	Interglacial	Interglacial	0.5892857142857143	Interglacial highstand	Glaciation/falling	0.4107142857142857

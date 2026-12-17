@@ -1,0 +1,12 @@
+key	value
+scenario	newtree_zhang_graph_connected
+mcc_source	/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/24_rad_beast_orc_nuclear/final_summary/tree_summaries/orc_nuclear_zhang_mcc_ingroup.newick
+mcc_md5_written	790e2da525131d6053377cc66fae6158
+posterior_source	24_rad_beast_orc_nuclear/final_summary/tree_summaries/orc_nuclear_zhang_100_posterior_ingroup.newick
+n_posterior	100
+n_tips	29
+root_age_Myr	2.73971
+dropped_tips	
+template	/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/19_biogeobears/unified_graph_connected/max_range_3/inputs
+species_file	/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/19_biogeobears/fix_v2_config/tip_species.tsv
+prepared	2026-12-16 09:30:53

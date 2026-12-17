@@ -1,0 +1,229 @@
+pair	null	moments_model	mu_cv	rho_ratio	tail	class	observed	sim_median	sim_q025	sim_q975	P_sim_ge_obs	replicates	file
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	recurrent_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	allopatric_selection	0	0.0	0.0	3.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	balancing_selection	0	4.0	1.0	9.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	divergence_with_gene_flow	1	1.0	0.0	3.0	0.517	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	allopatric_selection	7	14.0	8.0	21.0	0.991	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	recurrent_selection	3	8.0	3.0	14.0	0.984	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	balancing_selection	1	33.0	24.0	42.0	1.0	1000	PAM-PAP_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	recurrent_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	balancing_selection	0	4.0	1.0	8.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	divergence_with_gene_flow	1	0.0	0.0	3.0	0.486	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	allopatric_selection	7	15.0	9.0	22.0	0.996	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	recurrent_selection	3	8.0	4.0	14.0	0.993	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	balancing_selection	1	32.0	24.0	41.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	recurrent_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	balancing_selection	0	1.0	0.0	4.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	divergence_with_gene_flow	0	1.0	0.0	2.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	allopatric_selection	0	1.0	0.0	4.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	balancing_selection	0	5.0	2.0	10.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	divergence_with_gene_flow	1	9.0	4.0	15.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	allopatric_selection	7	22.0	15.0	31.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	recurrent_selection	3	10.0	5.0	16.0	0.999	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	balancing_selection	1	33.0	24.0	43.0	1.0	1000	PAM-PAP_heterogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.05	allopatric_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.05	balancing_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.1	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.1	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.25	divergence_with_gene_flow	1	0.0	0.0	1.0	0.122	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.25	allopatric_selection	7	11.0	5.0	17.0	0.941	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.25	recurrent_selection	3	10.0	5.0	17.0	0.999	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	2.75	0.0	0.25	balancing_selection	1	15.0	9.0	22.0	1.0	1000	PAM-PAP_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.05	balancing_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.1	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.1	balancing_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.25	divergence_with_gene_flow	1	0.0	0.0	1.0	0.127	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.25	allopatric_selection	7	10.0	5.0	17.0	0.917	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.25	recurrent_selection	3	11.0	5.0	17.0	0.999	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	3.0	1.0	0.25	balancing_selection	1	13.0	7.0	20.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.05	recurrent_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.05	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.1	allopatric_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.1	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.1	balancing_selection	0	3.0	0.0	7.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.25	divergence_with_gene_flow	1	3.0	0.0	7.0	0.971	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.25	allopatric_selection	7	17.0	10.0	25.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.25	recurrent_selection	3	12.0	6.0	19.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PAP	homogeneous neutral	SC	0.0	1.0	0.25	balancing_selection	1	24.0	16.0	32.0	1.0	1000	PAM-PAP_homogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	allopatric_selection	2	0.0	0.0	2.0	0.046	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.05	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	allopatric_selection	2	2.0	0.0	4.0	0.508	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.1	balancing_selection	0	4.0	1.0	8.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	divergence_with_gene_flow	5	4.0	0.0	8.0	0.327	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	allopatric_selection	10	20.0	14.0	29.0	0.998	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	recurrent_selection	5	10.0	5.0	17.0	0.988	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	2.75	0.0	0.25	balancing_selection	7	28.0	20.0	36.0	1.0	1000	PAM-PSA_heterogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	allopatric_selection	2	0.0	0.0	2.0	0.038	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	balancing_selection	0	0.0	0.0	3.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	allopatric_selection	2	2.0	0.0	5.0	0.508	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	balancing_selection	0	4.0	1.0	8.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	divergence_with_gene_flow	5	3.0	0.0	7.0	0.199	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	allopatric_selection	10	20.0	13.0	28.0	0.997	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	recurrent_selection	5	10.0	5.0	17.0	0.992	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	balancing_selection	7	28.0	19.0	37.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	allopatric_selection	2	0.0	0.0	2.0	0.029	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	recurrent_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	divergence_with_gene_flow	0	2.0	0.0	6.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	allopatric_selection	2	2.0	0.0	5.0	0.602	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	balancing_selection	0	4.0	1.0	9.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	divergence_with_gene_flow	5	17.0	11.0	25.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	allopatric_selection	10	24.0	17.0	33.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	recurrent_selection	5	11.0	5.0	17.0	0.99	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	balancing_selection	7	27.0	19.0	36.0	1.0	1000	PAM-PSA_heterogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.05	allopatric_selection	2	0.0	0.0	2.0	0.031	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.05	balancing_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.1	allopatric_selection	2	1.0	0.0	4.0	0.37	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.1	recurrent_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.1	balancing_selection	0	2.0	0.0	5.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.25	divergence_with_gene_flow	5	2.0	0.0	4.0	0.023	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.25	allopatric_selection	10	18.0	10.0	25.0	0.983	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.25	recurrent_selection	5	15.0	9.0	23.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	3.0	0.0	0.25	balancing_selection	7	21.0	13.0	29.0	1.0	1000	PAM-PSA_homogeneous_rho0_asc_mucvauto3_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.05	allopatric_selection	2	0.0	0.0	2.0	0.035	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.05	balancing_selection	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.1	allopatric_selection	2	1.0	0.0	4.0	0.361	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.1	recurrent_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.1	balancing_selection	0	1.0	0.0	4.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.25	divergence_with_gene_flow	5	1.0	0.0	4.0	0.016	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.25	allopatric_selection	10	17.0	11.0	25.0	0.99	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.25	recurrent_selection	5	15.0	9.0	23.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	2.75	1.0	0.25	balancing_selection	7	19.0	12.0	27.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_mucvauto2.75_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.05	allopatric_selection	2	0.0	0.0	1.0	0.019	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.05	recurrent_selection	0	0.0	0.0	0.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.05	balancing_selection	0	1.0	0.0	3.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.1	divergence_with_gene_flow	0	1.0	0.0	3.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.1	allopatric_selection	2	1.0	0.0	4.0	0.419	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.1	recurrent_selection	0	0.0	0.0	2.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.1	balancing_selection	0	3.0	0.0	7.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.25	divergence_with_gene_flow	5	9.0	4.0	15.0	0.955	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.25	allopatric_selection	10	21.0	14.0	28.0	0.999	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.25	recurrent_selection	5	14.0	8.0	22.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAM-PSA	homogeneous neutral	SC	0.0	1.0	0.25	balancing_selection	7	24.0	16.0	32.0	1.0	1000	PAM-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.05	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.05	allopatric_selection	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.05	balancing_selection	1	0.0	0.0	2.0	0.359	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.1	allopatric_selection	0	2.0	0.0	5.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.1	recurrent_selection	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.1	balancing_selection	3	3.0	0.0	6.0	0.57	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.25	divergence_with_gene_flow	1	2.0	0.0	5.0	0.898	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.25	allopatric_selection	9	16.0	10.0	24.0	0.991	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.25	recurrent_selection	9	23.0	15.0	31.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	0.0	0.25	balancing_selection	14	32.0	24.0	41.0	1.0	1000	PAP-PSA_heterogeneous_rho0_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	allopatric_selection	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.05	balancing_selection	1	0.0	0.0	2.0	0.263	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	allopatric_selection	0	2.0	0.0	5.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	recurrent_selection	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.1	balancing_selection	3	2.0	0.0	6.0	0.454	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	divergence_with_gene_flow	1	2.0	0.0	5.0	0.902	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	allopatric_selection	9	16.0	9.0	23.0	0.988	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	recurrent_selection	9	23.0	15.0	31.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	3.0	1.0	0.25	balancing_selection	14	31.0	22.0	39.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_mucvauto3_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	2.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.05	balancing_selection	1	1.0	0.0	4.0	0.816	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	divergence_with_gene_flow	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	allopatric_selection	0	2.0	0.0	6.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	recurrent_selection	0	2.0	0.0	5.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.1	balancing_selection	3	6.0	2.0	11.0	0.963	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	divergence_with_gene_flow	1	8.0	3.0	14.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	allopatric_selection	9	23.0	16.0	31.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	recurrent_selection	9	33.0	24.0	41.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	barrier/linked selection (2N2m)	SC_2N2m	0.0	1.0	0.25	balancing_selection	14	41.0	32.0	50.0	1.0	1000	PAP-PSA_heterogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.05	balancing_selection	1	0.0	0.0	2.0	0.388	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.1	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.1	recurrent_selection	0	1.0	0.0	4.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.1	balancing_selection	3	3.0	0.0	7.0	0.622	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.25	divergence_with_gene_flow	1	0.0	0.0	2.0	0.254	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.25	allopatric_selection	9	10.0	5.0	17.0	0.727	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.25	recurrent_selection	9	23.0	15.0	31.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.75	0.0	0.25	balancing_selection	14	30.0	22.0	40.0	1.0	1000	PAP-PSA_homogeneous_rho0_asc_mucvauto2.75_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.05	balancing_selection	1	0.0	0.0	2.0	0.28	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.1	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.1	recurrent_selection	0	1.0	0.0	4.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.1	balancing_selection	3	2.0	0.0	5.0	0.441	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.25	divergence_with_gene_flow	1	0.0	0.0	1.0	0.211	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.25	allopatric_selection	9	10.0	5.0	16.0	0.67	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.25	recurrent_selection	9	23.0	15.0	31.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	IM	3.0	1.0	0.25	balancing_selection	14	28.0	20.0	36.0	1.0	1000	PAP-PSA_homogeneous_rho1_IM_asc_mucvauto3_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.05	balancing_selection	1	0.0	0.0	2.0	0.289	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	0.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.1	allopatric_selection	0	0.0	0.0	2.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.1	recurrent_selection	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.1	balancing_selection	3	2.0	0.0	6.0	0.448	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.25	divergence_with_gene_flow	1	0.0	0.0	1.0	0.192	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.25	allopatric_selection	9	10.0	5.0	16.0	0.659	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.25	recurrent_selection	9	24.0	16.0	32.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	2.5	1.0	0.25	balancing_selection	14	28.0	19.0	36.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_mucvauto2.5_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.05	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.05	allopatric_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.05	recurrent_selection	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.05	balancing_selection	1	2.0	0.0	5.0	0.897	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.1	divergence_with_gene_flow	0	0.0	0.0	1.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.1	allopatric_selection	0	1.0	0.0	3.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.1	recurrent_selection	0	1.0	0.0	4.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.1	balancing_selection	3	7.0	3.0	11.0	0.975	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.25	divergence_with_gene_flow	1	3.0	0.0	6.0	0.942	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.25	allopatric_selection	9	16.0	9.0	23.0	0.986	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.25	recurrent_selection	9	25.0	17.0	33.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv
+PAP-PSA	homogeneous neutral	AM	0.0	1.0	0.25	balancing_selection	14	38.0	29.0	47.0	1.0	1000	PAP-PSA_homogeneous_rho1_asc_null.tsv

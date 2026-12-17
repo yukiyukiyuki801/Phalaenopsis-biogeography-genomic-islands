@@ -1,0 +1,5 @@
+subset	n_trios	n_sig_FDR05	frac_sig_excess_toward_closer	null_mean_frac	p_frac(one-sided)	spearman_rho	null_mean_rho	p_rho(one-sided)	n_pops_analysed	strata	n_perm
+all	1140	188	0.691	0.567	0.1840	0.245	0.100	0.0699	20	species	9999
+P3_other_species	716	118	0.703	0.523	0.1830	0.359	0.033	0.0300	20	species	9999
+P3_differs_any	936	141	0.745	0.591	0.1822	0.344	0.129	0.0317	20	species	9999
+legacy_156	900	136	0.757	0.594	0.1723	0.360	0.130	0.0285	20	species	9999

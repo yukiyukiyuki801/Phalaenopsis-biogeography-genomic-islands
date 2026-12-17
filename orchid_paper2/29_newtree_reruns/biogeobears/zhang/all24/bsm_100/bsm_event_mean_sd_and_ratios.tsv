@@ -1,0 +1,8 @@
+event_code	event_type	mean_count	sd_count	percent_all_events	event_class	percent_within_class
+j	Founder-event/jump dispersal	14.49	1.15902257671425	51.75	cladogenetic	51.75
+a	Range-switching dispersal	0	0	0	anagenetic	NA
+d	Range-expansion dispersal	0	0	0	anagenetic	NA
+e	Local extinction/range contraction	0	0	0	anagenetic	NA
+v	Vicariance	1.49	0.703454678603025	5.32142857142857	cladogenetic	5.32142857142857
+y	Narrow sympatry	12.02	1.00483678759138	42.9285714285714	cladogenetic	42.9285714285714
+s	Subset sympatry	0	0	0	cladogenetic	0

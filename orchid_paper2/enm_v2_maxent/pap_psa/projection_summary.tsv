@@ -1,0 +1,5 @@
+period	cells_suitable_p10	cor_with_current_shared_cells	p10_threshold
+current	147047	1	0.5422
+mh	173723	0.974	0.5422
+lgm	291754	0.827	0.5422
+lig	154185	0.888	0.5422

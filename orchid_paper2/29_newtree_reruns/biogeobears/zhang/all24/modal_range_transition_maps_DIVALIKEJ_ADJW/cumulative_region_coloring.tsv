@@ -1,0 +1,5 @@
+time_bin	colored_regions	newly_colored_regions	root_region
+1.5–3	B+C+G+H	H	B+C+G
+1–1.5	B+C+G+H+J	J	B+C+G
+0.5–1	B+C+E+F+G+H+I+J	E+F+I	B+C+G
+0–0.5	A+B+C+E+F+G+H+I+J+K	A+K	B+C+G

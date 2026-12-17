@@ -1,0 +1,19 @@
+{
+  "calibration": [
+    "zhang=/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/29_newtree_reruns/climate/trees/zhang_unconstrained_100_posterior_29tip.newick,/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/29_newtree_reruns/climate/trees/zhang_unconstrained_final_mcc_29tip.newick",
+    "givnish=/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/29_newtree_reruns/climate/trees/givnish_unconstrained_100_posterior_29tip.newick,/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/29_newtree_reruns/climate/trees/givnish_unconstrained_final_mcc_29tip.newick"
+  ],
+  "tip_lineage": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/17_herodotools/inputs/bioregions/tip_to_thesis_bioregion.tsv",
+  "climate": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/results/biogeobears/sea_level/deboer2014-noaa.txt",
+  "lr04": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/20_divergence_sealevel_v2/external_lr04/LR04_MISboundaries.txt",
+  "out": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/29_newtree_reruns/climate/node_climate_v2",
+  "windows": "100,200,400",
+  "primary_window": 100,
+  "primary_scheme": "lr04_mis",
+  "old_prominence": 0.5,
+  "recent_kyr": "1000,500",
+  "n_null": 49999,
+  "n_null_collapsed": 9999,
+  "seed": 20261214,
+  "chunk": 2500
+}

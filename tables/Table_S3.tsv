@@ -1,0 +1,46 @@
+state_number	state_code	n_areas	regions
+1	null	0	null range (empty)
+2	A	1	Taiwan
+3	B	1	Northern Luzon-Batanes-Babuyan
+4	C	1	Southern Luzon-Bicol
+5	E	1	Mindoro
+6	F	1	Palawan
+7	G	1	Mindanao
+8	H	1	Borneo
+9	I	1	Java
+10	J	1	Sulawesi-Moluccas-Lesser Sunda Islands
+11	K	1	New Guinea-Queensland
+12	A + B	2	Taiwan + Northern Luzon-Batanes-Babuyan
+13	B + C	2	Northern Luzon-Batanes-Babuyan + Southern Luzon-Bicol
+14	C + E	2	Southern Luzon-Bicol + Mindoro
+15	C + G	2	Southern Luzon-Bicol + Mindanao
+16	E + F	2	Mindoro + Palawan
+17	F + G	2	Palawan + Mindanao
+18	F + H	2	Palawan + Borneo
+19	G + H	2	Mindanao + Borneo
+20	G + J	2	Mindanao + Sulawesi-Moluccas-Lesser Sunda Islands
+21	H + I	2	Borneo + Java
+22	H + J	2	Borneo + Sulawesi-Moluccas-Lesser Sunda Islands
+23	I + J	2	Java + Sulawesi-Moluccas-Lesser Sunda Islands
+24	J + K	2	Sulawesi-Moluccas-Lesser Sunda Islands + New Guinea-Queensland
+25	A + B + C	3	Taiwan + Northern Luzon-Batanes-Babuyan + Southern Luzon-Bicol
+26	B + C + E	3	Northern Luzon-Batanes-Babuyan + Southern Luzon-Bicol + Mindoro
+27	B + C + G	3	Northern Luzon-Batanes-Babuyan + Southern Luzon-Bicol + Mindanao
+28	C + E + F	3	Southern Luzon-Bicol + Mindoro + Palawan
+29	C + E + G	3	Southern Luzon-Bicol + Mindoro + Mindanao
+30	C + F + G	3	Southern Luzon-Bicol + Palawan + Mindanao
+31	C + G + H	3	Southern Luzon-Bicol + Mindanao + Borneo
+32	C + G + J	3	Southern Luzon-Bicol + Mindanao + Sulawesi-Moluccas-Lesser Sunda Islands
+33	E + F + G	3	Mindoro + Palawan + Mindanao
+34	E + F + H	3	Mindoro + Palawan + Borneo
+35	F + G + H	3	Palawan + Mindanao + Borneo
+36	F + G + J	3	Palawan + Mindanao + Sulawesi-Moluccas-Lesser Sunda Islands
+37	F + H + I	3	Palawan + Borneo + Java
+38	F + H + J	3	Palawan + Borneo + Sulawesi-Moluccas-Lesser Sunda Islands
+39	G + H + I	3	Mindanao + Borneo + Java
+40	G + H + J	3	Mindanao + Borneo + Sulawesi-Moluccas-Lesser Sunda Islands
+41	G + I + J	3	Mindanao + Java + Sulawesi-Moluccas-Lesser Sunda Islands
+42	G + J + K	3	Mindanao + Sulawesi-Moluccas-Lesser Sunda Islands + New Guinea-Queensland
+43	H + I + J	3	Borneo + Java + Sulawesi-Moluccas-Lesser Sunda Islands
+44	H + J + K	3	Borneo + Sulawesi-Moluccas-Lesser Sunda Islands + New Guinea-Queensland
+45	I + J + K	3	Java + Sulawesi-Moluccas-Lesser Sunda Islands + New Guinea-Queensland

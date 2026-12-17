@@ -1,0 +1,4 @@
+Dataset	Feature classes	Regularization multiplier	Training AUC	Validation AUC (SD)	10% omission rate (SD)	Predictors
+all populations	L	0.5	0.74	0.70 (0.06)	0.09 (0.06)	BIO5, BIO6, BIO14, BIO18, BIO2, BIO13
+PAM	L	1.0	0.75	0.76 (0.04)	0.04 (0.05)	BIO5, BIO6, BIO14, BIO13
+PAP+PSA	LQH	4.0	0.81	0.73 (0.06)	0.07 (0.14)	BIO5, BIO6, BIO14, BIO18, BIO2, BIO12

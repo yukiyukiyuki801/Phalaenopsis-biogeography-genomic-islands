@@ -1,0 +1,6 @@
+config	max_PSRF	min_ESS	n_parameters
+dpmean	1.0012	3656.4	42
+dpone	1.0021	3001.5	42
+main	1.0012	4011.0	42
+time0005	1.0006	4639.1	42
+time01	1.0019	1934.1	42

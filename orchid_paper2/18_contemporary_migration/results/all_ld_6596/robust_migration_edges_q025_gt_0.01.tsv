@@ -1,0 +1,2 @@
+parameter	recipient	source	is_self	median	mean	sd	q025	q975	rhat_rank_split	ess_bulk	min_chain_median	max_chain_median	converged	robust_m_gt_0.01
+m[13][17]	SK	WJ	False	0.104129	0.1059238278288889	0.030688284512331954	0.0514484	0.17045300000000005	1.0014876185412107	3541.8242365732253	0.1026415	0.106009	True	True

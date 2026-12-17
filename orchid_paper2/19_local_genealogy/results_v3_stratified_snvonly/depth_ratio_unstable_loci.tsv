@@ -1,0 +1,13 @@
+analysis	locus_id	model_class	n_per_species	reference_distance_median	reference_distance_q025	relative_mean_depth_median	action
+all_650_phase_free	RAD00623	unclassified	7.0	0.0005558643690939	0.0	1.0111332592775508	excluded from relative-depth tests and Fig. 6 depth panel
+all_650_phase_free	RAD00850	unclassified	6.0	0.0002228163992869	0.0	1.840217126082883	excluded from relative-depth tests and Fig. 6 depth panel
+all_650_phase_free	RAD01345	unclassified	1.0	0.0	0.0	2.064046579330422	excluded from relative-depth tests and Fig. 6 depth panel
+all_650_phase_free	RAD01894	recurrent_selection	7.0	0.0010204081632653	0.0	1.8832938700953936	excluded from relative-depth tests and Fig. 6 depth panel
+all_650_phase_free	RAD01968	recurrent_selection	2.0	0.0	0.0	1.9778469340710003	excluded from relative-depth tests and Fig. 6 depth panel
+all_650_phase_free	RAD02110	unclassified	7.0	0.0005704720912755	0.0	1.2788536972221838	excluded from relative-depth tests and Fig. 6 depth panel
+all_650_phase_free	RAD02149	unclassified	6.0	0.0032051282051282	0.0	0.0	excluded from relative-depth tests and Fig. 6 depth panel
+retained_501_read_phased	RAD00623	unclassified	7.0	0.0002828865407	0.0	0.9996426183	excluded from relative-depth tests and Fig. 6 depth panel
+retained_501_read_phased	RAD00850	unclassified	6.0	0.0002302025783	0.0	1.784105763	excluded from relative-depth tests and Fig. 6 depth panel
+retained_501_read_phased	RAD01894	recurrent_selection	7.0	0.001020408163	0.0	1.90569273	excluded from relative-depth tests and Fig. 6 depth panel
+retained_501_read_phased	RAD02110	unclassified	7.0	0.0005374284101	0.0	1.261226431	excluded from relative-depth tests and Fig. 6 depth panel
+retained_501_read_phased	RAD02149	unclassified	6.0	0.00319284802	0.0	0.0	excluded from relative-depth tests and Fig. 6 depth panel

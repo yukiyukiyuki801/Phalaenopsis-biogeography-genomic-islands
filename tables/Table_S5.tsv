@@ -1,0 +1,6 @@
+config	concentration_gamma_shape	concentration_gamma_scale	event_time_exponential_mean	population_size_gamma	root_relative_size_gamma	mutation_rate	chain_length	sample_frequency	n_comparisons
+dpmean	1.5	2.201	0.002	shape 2.0, mean 0.002	shape 100.0, mean 1.0	1.0	150000	100	10
+dpone	0.5	1.18601	0.002	shape 2.0, mean 0.002	shape 100.0, mean 1.0	1.0	150000	100	10
+main	1.1	96.555	0.002	shape 2.0, mean 0.002	shape 100.0, mean 1.0	1.0	150000	100	10
+time0005	1.1	96.555	0.0005	shape 2.0, mean 0.002	shape 100.0, mean 1.0	1.0	150000	100	10
+time01	1.1	96.555	0.01	shape 2.0, mean 0.002	shape 100.0, mean 1.0	1.0	150000	100	10

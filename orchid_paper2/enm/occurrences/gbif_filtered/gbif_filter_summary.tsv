@@ -1,0 +1,13 @@
+group	filter_reason	n
+pam	coordinate_uncertainty_gt_10km	14
+pap_psa	coordinate_uncertainty_gt_10km	5
+pam	duplicate_coordinate	31
+pap_psa	duplicate_coordinate	8
+pam	kept	79
+pap_psa	kept	15
+pam	living_or_machine_record	7
+pap_psa	living_or_machine_record	0
+pam	outside_conservative_native_countries	12
+pap_psa	outside_conservative_native_countries	16
+pam	zero_coordinate	2
+pap_psa	zero_coordinate	0

@@ -1,0 +1,30 @@
+Population	Species	Island	PAIC or LGM landmass	BioGeoBEARS area	Latitude	Longitude	Individuals (SNP matrix)	Individuals (BEAST consensus)	ecoevolity pair	BA3 unit
+PAL	PAM	Palawan	Greater_Palawan	Palawan	9.56211	118.43968	4	3	PAL-SAB	PALam_SAB
+PON	PAM	Borneo	Sundaland	Borneo	-0.007387	109.459923	11	6		PON
+SAB	PAM	Borneo	Sundaland	Borneo	5.87669	117.94858	10	6	PAL-SAB	PALam_SAB
+SK	PAM	Borneo	Sundaland	Borneo	-3.896936	114.778583	7	5	SK-WJ	SK
+SUR	PAM	Java	Sundaland	Java	-7.276911	112.302682	6	4		SUR
+WJ	PAM	Java	Sundaland	Java	-7.41809	108.184573	11	6	SK-WJ	WJ
+AMB	PAM	Ambon	Ambon	Sulawesi-Moluccas-Lesser Sunda Islands	-3.64491	128.27214	1	1		AMB_TUA
+SUL	PAM	Sulawesi	Sulawesi	Sulawesi-Moluccas-Lesser Sunda Islands	-1.75352	120.541942	11	6	PNG-SUL	SUL
+TUA	PAM	Kei	Kei	Sulawesi-Moluccas-Lesser Sunda Islands	-5.58855	132.757558	10	3	QL-TUA	AMB_TUA
+PNG	PAM	New_Guinea	Sahul	New Guinea-Queensland	-3.58549	135.65037	10	4	PNG-SUL	PNG
+QL	PAM	Australia	Sahul	New Guinea-Queensland	-15.845	145.3	6	3	QL-TUA	QL
+TW	PAP	Taiwan	Taiwan	Taiwan	22.142766	120.841789	13	4	AUR-TW	TW
+APL	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	18.336561	121.669836	2	2		ILO_APL_CAG_APY
+APY	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	18.101797	121.277591	6	3	APY-MDO	ILO_APL_CAG_APY
+AUR	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	16.251535	122.026581	8	2	AUR-TW	AUR_CAS
+BAT	PAP	Batan	Batanes	Northern Luzon-Batanes-Babuyan	20.462238	121.962187	1	1		BAT_FUG
+CAG	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	17.983413	121.686198	3	3	CAG-PALp	ILO_APL_CAG_APY
+CAS	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	16.195277	122.011786	1	1		AUR_CAS
+FUG	PAP	Fuga	Babuyan	Northern Luzon-Batanes-Babuyan	18.888887	121.346434	5	3	FUG-MAD	BAT_FUG
+ILO	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	18.499998	120.677969	1	1		ILO_APL_CAG_APY
+MAD	PAP	Luzon	Greater_Luzon	Northern Luzon-Batanes-Babuyan	16.309065	121.673266	6	3	FUG-MAD	GAB_MAD
+BUE	PAP	Luzon	Greater_Luzon	Southern Luzon-Bicol	13.738614	122.471748	2	2	BUE-MAR	MAR_BUE_MDO
+GAB	PAP	Luzon	Greater_Luzon	Southern Luzon-Bicol	15.465398	121.358212	5	3	GAB-MDA	GAB_MAD
+MAR	PAP	Marinduque	Greater_Luzon	Southern Luzon-Bicol	13.500644	122.035969	2	2	BUE-MAR	MAR_BUE_MDO
+MDO	PAP	Mindoro	Mindoro	Mindoro	13.390807	121.128252	9	4	APY-MDO	MAR_BUE_MDO
+PALp	PAP	Palawan	Greater_Palawan	Palawan	11.270248	119.55657	10	4	CAG-PALp	PALap
+DO	PAP	Mindanao	Greater_Mindanao	Mindanao	7.037986	126.409571	1	1		LAM_DO
+LAM	PAP	Mindanao	Greater_Mindanao	Mindanao	6.352243	124.845466	1	1		LAM_DO
+MDA	PSA	Mindanao	Greater_Mindanao	Mindanao	6.53424	124.05877	7	7	GAB-MDA	MDA

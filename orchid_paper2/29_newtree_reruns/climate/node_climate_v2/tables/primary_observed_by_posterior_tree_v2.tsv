@@ -1,0 +1,2401 @@
+calibration	group	tree	category	observed_fraction
+zhang	All nodes	1	Glacial	0.5357142857142857
+zhang	All nodes	1	Interglacial	0.4642857142857143
+zhang	All nodes	2	Glacial	0.6428571428571429
+zhang	All nodes	2	Interglacial	0.35714285714285715
+zhang	All nodes	3	Glacial	0.35714285714285715
+zhang	All nodes	3	Interglacial	0.6428571428571429
+zhang	All nodes	4	Glacial	0.4642857142857143
+zhang	All nodes	4	Interglacial	0.5357142857142857
+zhang	All nodes	5	Glacial	0.39285714285714285
+zhang	All nodes	5	Interglacial	0.6071428571428571
+zhang	All nodes	6	Glacial	0.35714285714285715
+zhang	All nodes	6	Interglacial	0.6428571428571429
+zhang	All nodes	7	Glacial	0.42857142857142855
+zhang	All nodes	7	Interglacial	0.5714285714285714
+zhang	All nodes	8	Glacial	0.4642857142857143
+zhang	All nodes	8	Interglacial	0.5357142857142857
+zhang	All nodes	9	Glacial	0.4642857142857143
+zhang	All nodes	9	Interglacial	0.5357142857142857
+zhang	All nodes	10	Glacial	0.5
+zhang	All nodes	10	Interglacial	0.5
+zhang	All nodes	11	Glacial	0.39285714285714285
+zhang	All nodes	11	Interglacial	0.6071428571428571
+zhang	All nodes	12	Glacial	0.39285714285714285
+zhang	All nodes	12	Interglacial	0.6071428571428571
+zhang	All nodes	13	Glacial	0.5
+zhang	All nodes	13	Interglacial	0.5
+zhang	All nodes	14	Glacial	0.42857142857142855
+zhang	All nodes	14	Interglacial	0.5714285714285714
+zhang	All nodes	15	Glacial	0.25
+zhang	All nodes	15	Interglacial	0.75
+zhang	All nodes	16	Glacial	0.5714285714285714
+zhang	All nodes	16	Interglacial	0.42857142857142855
+zhang	All nodes	17	Glacial	0.35714285714285715
+zhang	All nodes	17	Interglacial	0.6428571428571429
+zhang	All nodes	18	Glacial	0.2857142857142857
+zhang	All nodes	18	Interglacial	0.7142857142857143
+zhang	All nodes	19	Glacial	0.39285714285714285
+zhang	All nodes	19	Interglacial	0.6071428571428571
+zhang	All nodes	20	Glacial	0.5357142857142857
+zhang	All nodes	20	Interglacial	0.4642857142857143
+zhang	All nodes	21	Glacial	0.5357142857142857
+zhang	All nodes	21	Interglacial	0.4642857142857143
+zhang	All nodes	22	Glacial	0.5357142857142857
+zhang	All nodes	22	Interglacial	0.4642857142857143
+zhang	All nodes	23	Glacial	0.35714285714285715
+zhang	All nodes	23	Interglacial	0.6428571428571429
+zhang	All nodes	24	Glacial	0.2857142857142857
+zhang	All nodes	24	Interglacial	0.7142857142857143
+zhang	All nodes	25	Glacial	0.4642857142857143
+zhang	All nodes	25	Interglacial	0.5357142857142857
+zhang	All nodes	26	Glacial	0.42857142857142855
+zhang	All nodes	26	Interglacial	0.5714285714285714
+zhang	All nodes	27	Glacial	0.5714285714285714
+zhang	All nodes	27	Interglacial	0.42857142857142855
+zhang	All nodes	28	Glacial	0.39285714285714285
+zhang	All nodes	28	Interglacial	0.6071428571428571
+zhang	All nodes	29	Glacial	0.32142857142857145
+zhang	All nodes	29	Interglacial	0.6785714285714286
+zhang	All nodes	30	Glacial	0.21428571428571427
+zhang	All nodes	30	Interglacial	0.7857142857142857
+zhang	All nodes	31	Glacial	0.5
+zhang	All nodes	31	Interglacial	0.5
+zhang	All nodes	32	Glacial	0.42857142857142855
+zhang	All nodes	32	Interglacial	0.5714285714285714
+zhang	All nodes	33	Glacial	0.5357142857142857
+zhang	All nodes	33	Interglacial	0.4642857142857143
+zhang	All nodes	34	Glacial	0.6071428571428571
+zhang	All nodes	34	Interglacial	0.39285714285714285
+zhang	All nodes	35	Glacial	0.32142857142857145
+zhang	All nodes	35	Interglacial	0.6785714285714286
+zhang	All nodes	36	Glacial	0.32142857142857145
+zhang	All nodes	36	Interglacial	0.6785714285714286
+zhang	All nodes	37	Glacial	0.5357142857142857
+zhang	All nodes	37	Interglacial	0.4642857142857143
+zhang	All nodes	38	Glacial	0.4642857142857143
+zhang	All nodes	38	Interglacial	0.5357142857142857
+zhang	All nodes	39	Glacial	0.4642857142857143
+zhang	All nodes	39	Interglacial	0.5357142857142857
+zhang	All nodes	40	Glacial	0.42857142857142855
+zhang	All nodes	40	Interglacial	0.5714285714285714
+zhang	All nodes	41	Glacial	0.39285714285714285
+zhang	All nodes	41	Interglacial	0.6071428571428571
+zhang	All nodes	42	Glacial	0.5
+zhang	All nodes	42	Interglacial	0.5
+zhang	All nodes	43	Glacial	0.4642857142857143
+zhang	All nodes	43	Interglacial	0.5357142857142857
+zhang	All nodes	44	Glacial	0.5
+zhang	All nodes	44	Interglacial	0.5
+zhang	All nodes	45	Glacial	0.6785714285714286
+zhang	All nodes	45	Interglacial	0.32142857142857145
+zhang	All nodes	46	Glacial	0.5357142857142857
+zhang	All nodes	46	Interglacial	0.4642857142857143
+zhang	All nodes	47	Glacial	0.5357142857142857
+zhang	All nodes	47	Interglacial	0.4642857142857143
+zhang	All nodes	48	Glacial	0.5357142857142857
+zhang	All nodes	48	Interglacial	0.4642857142857143
+zhang	All nodes	49	Glacial	0.6071428571428571
+zhang	All nodes	49	Interglacial	0.39285714285714285
+zhang	All nodes	50	Glacial	0.5357142857142857
+zhang	All nodes	50	Interglacial	0.4642857142857143
+zhang	All nodes	51	Glacial	0.5714285714285714
+zhang	All nodes	51	Interglacial	0.42857142857142855
+zhang	All nodes	52	Glacial	0.5
+zhang	All nodes	52	Interglacial	0.5
+zhang	All nodes	53	Glacial	0.35714285714285715
+zhang	All nodes	53	Interglacial	0.6428571428571429
+zhang	All nodes	54	Glacial	0.5357142857142857
+zhang	All nodes	54	Interglacial	0.4642857142857143
+zhang	All nodes	55	Glacial	0.4642857142857143
+zhang	All nodes	55	Interglacial	0.5357142857142857
+zhang	All nodes	56	Glacial	0.39285714285714285
+zhang	All nodes	56	Interglacial	0.6071428571428571
+zhang	All nodes	57	Glacial	0.42857142857142855
+zhang	All nodes	57	Interglacial	0.5714285714285714
+zhang	All nodes	58	Glacial	0.35714285714285715
+zhang	All nodes	58	Interglacial	0.6428571428571429
+zhang	All nodes	59	Glacial	0.5357142857142857
+zhang	All nodes	59	Interglacial	0.4642857142857143
+zhang	All nodes	60	Glacial	0.5
+zhang	All nodes	60	Interglacial	0.5
+zhang	All nodes	61	Glacial	0.35714285714285715
+zhang	All nodes	61	Interglacial	0.6428571428571429
+zhang	All nodes	62	Glacial	0.2857142857142857
+zhang	All nodes	62	Interglacial	0.7142857142857143
+zhang	All nodes	63	Glacial	0.4642857142857143
+zhang	All nodes	63	Interglacial	0.5357142857142857
+zhang	All nodes	64	Glacial	0.25
+zhang	All nodes	64	Interglacial	0.75
+zhang	All nodes	65	Glacial	0.4642857142857143
+zhang	All nodes	65	Interglacial	0.5357142857142857
+zhang	All nodes	66	Glacial	0.5714285714285714
+zhang	All nodes	66	Interglacial	0.42857142857142855
+zhang	All nodes	67	Glacial	0.4642857142857143
+zhang	All nodes	67	Interglacial	0.5357142857142857
+zhang	All nodes	68	Glacial	0.5357142857142857
+zhang	All nodes	68	Interglacial	0.4642857142857143
+zhang	All nodes	69	Glacial	0.39285714285714285
+zhang	All nodes	69	Interglacial	0.6071428571428571
+zhang	All nodes	70	Glacial	0.6071428571428571
+zhang	All nodes	70	Interglacial	0.39285714285714285
+zhang	All nodes	71	Glacial	0.39285714285714285
+zhang	All nodes	71	Interglacial	0.6071428571428571
+zhang	All nodes	72	Glacial	0.5714285714285714
+zhang	All nodes	72	Interglacial	0.42857142857142855
+zhang	All nodes	73	Glacial	0.5
+zhang	All nodes	73	Interglacial	0.5
+zhang	All nodes	74	Glacial	0.6428571428571429
+zhang	All nodes	74	Interglacial	0.35714285714285715
+zhang	All nodes	75	Glacial	0.5
+zhang	All nodes	75	Interglacial	0.5
+zhang	All nodes	76	Glacial	0.5357142857142857
+zhang	All nodes	76	Interglacial	0.4642857142857143
+zhang	All nodes	77	Glacial	0.5
+zhang	All nodes	77	Interglacial	0.5
+zhang	All nodes	78	Glacial	0.5
+zhang	All nodes	78	Interglacial	0.5
+zhang	All nodes	79	Glacial	0.5714285714285714
+zhang	All nodes	79	Interglacial	0.42857142857142855
+zhang	All nodes	80	Glacial	0.39285714285714285
+zhang	All nodes	80	Interglacial	0.6071428571428571
+zhang	All nodes	81	Glacial	0.25
+zhang	All nodes	81	Interglacial	0.75
+zhang	All nodes	82	Glacial	0.5357142857142857
+zhang	All nodes	82	Interglacial	0.4642857142857143
+zhang	All nodes	83	Glacial	0.39285714285714285
+zhang	All nodes	83	Interglacial	0.6071428571428571
+zhang	All nodes	84	Glacial	0.5357142857142857
+zhang	All nodes	84	Interglacial	0.4642857142857143
+zhang	All nodes	85	Glacial	0.5357142857142857
+zhang	All nodes	85	Interglacial	0.4642857142857143
+zhang	All nodes	86	Glacial	0.39285714285714285
+zhang	All nodes	86	Interglacial	0.6071428571428571
+zhang	All nodes	87	Glacial	0.5
+zhang	All nodes	87	Interglacial	0.5
+zhang	All nodes	88	Glacial	0.5
+zhang	All nodes	88	Interglacial	0.5
+zhang	All nodes	89	Glacial	0.5714285714285714
+zhang	All nodes	89	Interglacial	0.42857142857142855
+zhang	All nodes	90	Glacial	0.39285714285714285
+zhang	All nodes	90	Interglacial	0.6071428571428571
+zhang	All nodes	91	Glacial	0.42857142857142855
+zhang	All nodes	91	Interglacial	0.5714285714285714
+zhang	All nodes	92	Glacial	0.39285714285714285
+zhang	All nodes	92	Interglacial	0.6071428571428571
+zhang	All nodes	93	Glacial	0.5714285714285714
+zhang	All nodes	93	Interglacial	0.42857142857142855
+zhang	All nodes	94	Glacial	0.25
+zhang	All nodes	94	Interglacial	0.75
+zhang	All nodes	95	Glacial	0.6071428571428571
+zhang	All nodes	95	Interglacial	0.39285714285714285
+zhang	All nodes	96	Glacial	0.5714285714285714
+zhang	All nodes	96	Interglacial	0.42857142857142855
+zhang	All nodes	97	Glacial	0.5714285714285714
+zhang	All nodes	97	Interglacial	0.42857142857142855
+zhang	All nodes	98	Glacial	0.42857142857142855
+zhang	All nodes	98	Interglacial	0.5714285714285714
+zhang	All nodes	99	Glacial	0.4642857142857143
+zhang	All nodes	99	Interglacial	0.5357142857142857
+zhang	All nodes	100	Glacial	0.5
+zhang	All nodes	100	Interglacial	0.5
+zhang	Last 1 Ma	1	Glacial	0.5
+zhang	Last 1 Ma	1	Interglacial	0.5
+zhang	Last 1 Ma	2	Glacial	0.6111111111111112
+zhang	Last 1 Ma	2	Interglacial	0.3888888888888889
+zhang	Last 1 Ma	3	Glacial	0.3333333333333333
+zhang	Last 1 Ma	3	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	4	Glacial	0.47619047619047616
+zhang	Last 1 Ma	4	Interglacial	0.5238095238095238
+zhang	Last 1 Ma	5	Glacial	0.3333333333333333
+zhang	Last 1 Ma	5	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	6	Glacial	0.3333333333333333
+zhang	Last 1 Ma	6	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	7	Glacial	0.3
+zhang	Last 1 Ma	7	Interglacial	0.7
+zhang	Last 1 Ma	8	Glacial	0.42857142857142855
+zhang	Last 1 Ma	8	Interglacial	0.5714285714285714
+zhang	Last 1 Ma	9	Glacial	0.35294117647058826
+zhang	Last 1 Ma	9	Interglacial	0.6470588235294118
+zhang	Last 1 Ma	10	Glacial	0.4444444444444444
+zhang	Last 1 Ma	10	Interglacial	0.5555555555555556
+zhang	Last 1 Ma	11	Glacial	0.4117647058823529
+zhang	Last 1 Ma	11	Interglacial	0.5882352941176471
+zhang	Last 1 Ma	12	Glacial	0.4
+zhang	Last 1 Ma	12	Interglacial	0.6
+zhang	Last 1 Ma	13	Glacial	0.5
+zhang	Last 1 Ma	13	Interglacial	0.5
+zhang	Last 1 Ma	14	Glacial	0.5333333333333333
+zhang	Last 1 Ma	14	Interglacial	0.4666666666666667
+zhang	Last 1 Ma	15	Glacial	0.2777777777777778
+zhang	Last 1 Ma	15	Interglacial	0.7222222222222222
+zhang	Last 1 Ma	16	Glacial	0.7222222222222222
+zhang	Last 1 Ma	16	Interglacial	0.2777777777777778
+zhang	Last 1 Ma	17	Glacial	0.35294117647058826
+zhang	Last 1 Ma	17	Interglacial	0.6470588235294118
+zhang	Last 1 Ma	18	Glacial	0.2631578947368421
+zhang	Last 1 Ma	18	Interglacial	0.7368421052631579
+zhang	Last 1 Ma	19	Glacial	0.3684210526315789
+zhang	Last 1 Ma	19	Interglacial	0.631578947368421
+zhang	Last 1 Ma	20	Glacial	0.47368421052631576
+zhang	Last 1 Ma	20	Interglacial	0.5263157894736842
+zhang	Last 1 Ma	21	Glacial	0.4444444444444444
+zhang	Last 1 Ma	21	Interglacial	0.5555555555555556
+zhang	Last 1 Ma	22	Glacial	0.6
+zhang	Last 1 Ma	22	Interglacial	0.4
+zhang	Last 1 Ma	23	Glacial	0.3684210526315789
+zhang	Last 1 Ma	23	Interglacial	0.631578947368421
+zhang	Last 1 Ma	24	Glacial	0.3333333333333333
+zhang	Last 1 Ma	24	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	25	Glacial	0.4090909090909091
+zhang	Last 1 Ma	25	Interglacial	0.5909090909090909
+zhang	Last 1 Ma	26	Glacial	0.5625
+zhang	Last 1 Ma	26	Interglacial	0.4375
+zhang	Last 1 Ma	27	Glacial	0.6
+zhang	Last 1 Ma	27	Interglacial	0.4
+zhang	Last 1 Ma	28	Glacial	0.391304347826087
+zhang	Last 1 Ma	28	Interglacial	0.6086956521739131
+zhang	Last 1 Ma	29	Glacial	0.3333333333333333
+zhang	Last 1 Ma	29	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	30	Glacial	0.16666666666666666
+zhang	Last 1 Ma	30	Interglacial	0.8333333333333334
+zhang	Last 1 Ma	31	Glacial	0.5882352941176471
+zhang	Last 1 Ma	31	Interglacial	0.4117647058823529
+zhang	Last 1 Ma	32	Glacial	0.5263157894736842
+zhang	Last 1 Ma	32	Interglacial	0.47368421052631576
+zhang	Last 1 Ma	33	Glacial	0.6923076923076923
+zhang	Last 1 Ma	33	Interglacial	0.3076923076923077
+zhang	Last 1 Ma	34	Glacial	0.5
+zhang	Last 1 Ma	34	Interglacial	0.5
+zhang	Last 1 Ma	35	Glacial	0.3333333333333333
+zhang	Last 1 Ma	35	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	36	Glacial	0.3333333333333333
+zhang	Last 1 Ma	36	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	37	Glacial	0.47368421052631576
+zhang	Last 1 Ma	37	Interglacial	0.5263157894736842
+zhang	Last 1 Ma	38	Glacial	0.35294117647058826
+zhang	Last 1 Ma	38	Interglacial	0.6470588235294118
+zhang	Last 1 Ma	39	Glacial	0.25
+zhang	Last 1 Ma	39	Interglacial	0.75
+zhang	Last 1 Ma	40	Glacial	0.35714285714285715
+zhang	Last 1 Ma	40	Interglacial	0.6428571428571429
+zhang	Last 1 Ma	41	Glacial	0.4666666666666667
+zhang	Last 1 Ma	41	Interglacial	0.5333333333333333
+zhang	Last 1 Ma	42	Glacial	0.5555555555555556
+zhang	Last 1 Ma	42	Interglacial	0.4444444444444444
+zhang	Last 1 Ma	43	Glacial	0.5238095238095238
+zhang	Last 1 Ma	43	Interglacial	0.47619047619047616
+zhang	Last 1 Ma	44	Glacial	0.5238095238095238
+zhang	Last 1 Ma	44	Interglacial	0.47619047619047616
+zhang	Last 1 Ma	45	Glacial	0.7222222222222222
+zhang	Last 1 Ma	45	Interglacial	0.2777777777777778
+zhang	Last 1 Ma	46	Glacial	0.5882352941176471
+zhang	Last 1 Ma	46	Interglacial	0.4117647058823529
+zhang	Last 1 Ma	47	Glacial	0.4444444444444444
+zhang	Last 1 Ma	47	Interglacial	0.5555555555555556
+zhang	Last 1 Ma	48	Glacial	0.4
+zhang	Last 1 Ma	48	Interglacial	0.6
+zhang	Last 1 Ma	49	Glacial	0.6111111111111112
+zhang	Last 1 Ma	49	Interglacial	0.3888888888888889
+zhang	Last 1 Ma	50	Glacial	0.5789473684210527
+zhang	Last 1 Ma	50	Interglacial	0.42105263157894735
+zhang	Last 1 Ma	51	Glacial	0.6
+zhang	Last 1 Ma	51	Interglacial	0.4
+zhang	Last 1 Ma	52	Glacial	0.5
+zhang	Last 1 Ma	52	Interglacial	0.5
+zhang	Last 1 Ma	53	Glacial	0.30434782608695654
+zhang	Last 1 Ma	53	Interglacial	0.6956521739130435
+zhang	Last 1 Ma	54	Glacial	0.5
+zhang	Last 1 Ma	54	Interglacial	0.5
+zhang	Last 1 Ma	55	Glacial	0.4
+zhang	Last 1 Ma	55	Interglacial	0.6
+zhang	Last 1 Ma	56	Glacial	0.36363636363636365
+zhang	Last 1 Ma	56	Interglacial	0.6363636363636364
+zhang	Last 1 Ma	57	Glacial	0.38095238095238093
+zhang	Last 1 Ma	57	Interglacial	0.6190476190476191
+zhang	Last 1 Ma	58	Glacial	0.3181818181818182
+zhang	Last 1 Ma	58	Interglacial	0.6818181818181818
+zhang	Last 1 Ma	59	Glacial	0.38461538461538464
+zhang	Last 1 Ma	59	Interglacial	0.6153846153846154
+zhang	Last 1 Ma	60	Glacial	0.4166666666666667
+zhang	Last 1 Ma	60	Interglacial	0.5833333333333334
+zhang	Last 1 Ma	61	Glacial	0.3684210526315789
+zhang	Last 1 Ma	61	Interglacial	0.631578947368421
+zhang	Last 1 Ma	62	Glacial	0.2777777777777778
+zhang	Last 1 Ma	62	Interglacial	0.7222222222222222
+zhang	Last 1 Ma	63	Glacial	0.35294117647058826
+zhang	Last 1 Ma	63	Interglacial	0.6470588235294118
+zhang	Last 1 Ma	64	Glacial	0.15789473684210525
+zhang	Last 1 Ma	64	Interglacial	0.8421052631578947
+zhang	Last 1 Ma	65	Glacial	0.5263157894736842
+zhang	Last 1 Ma	65	Interglacial	0.47368421052631576
+zhang	Last 1 Ma	66	Glacial	0.5833333333333334
+zhang	Last 1 Ma	66	Interglacial	0.4166666666666667
+zhang	Last 1 Ma	67	Glacial	0.375
+zhang	Last 1 Ma	67	Interglacial	0.625
+zhang	Last 1 Ma	68	Glacial	0.55
+zhang	Last 1 Ma	68	Interglacial	0.45
+zhang	Last 1 Ma	69	Glacial	0.375
+zhang	Last 1 Ma	69	Interglacial	0.625
+zhang	Last 1 Ma	70	Glacial	0.7
+zhang	Last 1 Ma	70	Interglacial	0.3
+zhang	Last 1 Ma	71	Glacial	0.3181818181818182
+zhang	Last 1 Ma	71	Interglacial	0.6818181818181818
+zhang	Last 1 Ma	72	Glacial	0.5909090909090909
+zhang	Last 1 Ma	72	Interglacial	0.4090909090909091
+zhang	Last 1 Ma	73	Glacial	0.5625
+zhang	Last 1 Ma	73	Interglacial	0.4375
+zhang	Last 1 Ma	74	Glacial	0.5882352941176471
+zhang	Last 1 Ma	74	Interglacial	0.4117647058823529
+zhang	Last 1 Ma	75	Glacial	0.35
+zhang	Last 1 Ma	75	Interglacial	0.65
+zhang	Last 1 Ma	76	Glacial	0.5714285714285714
+zhang	Last 1 Ma	76	Interglacial	0.42857142857142855
+zhang	Last 1 Ma	77	Glacial	0.47058823529411764
+zhang	Last 1 Ma	77	Interglacial	0.5294117647058824
+zhang	Last 1 Ma	78	Glacial	0.4375
+zhang	Last 1 Ma	78	Interglacial	0.5625
+zhang	Last 1 Ma	79	Glacial	0.6
+zhang	Last 1 Ma	79	Interglacial	0.4
+zhang	Last 1 Ma	80	Glacial	0.4
+zhang	Last 1 Ma	80	Interglacial	0.6
+zhang	Last 1 Ma	81	Glacial	0.23809523809523808
+zhang	Last 1 Ma	81	Interglacial	0.7619047619047619
+zhang	Last 1 Ma	82	Glacial	0.5263157894736842
+zhang	Last 1 Ma	82	Interglacial	0.47368421052631576
+zhang	Last 1 Ma	83	Glacial	0.29411764705882354
+zhang	Last 1 Ma	83	Interglacial	0.7058823529411765
+zhang	Last 1 Ma	84	Glacial	0.42857142857142855
+zhang	Last 1 Ma	84	Interglacial	0.5714285714285714
+zhang	Last 1 Ma	85	Glacial	0.6190476190476191
+zhang	Last 1 Ma	85	Interglacial	0.38095238095238093
+zhang	Last 1 Ma	86	Glacial	0.4117647058823529
+zhang	Last 1 Ma	86	Interglacial	0.5882352941176471
+zhang	Last 1 Ma	87	Glacial	0.3684210526315789
+zhang	Last 1 Ma	87	Interglacial	0.631578947368421
+zhang	Last 1 Ma	88	Glacial	0.4666666666666667
+zhang	Last 1 Ma	88	Interglacial	0.5333333333333333
+zhang	Last 1 Ma	89	Glacial	0.6666666666666666
+zhang	Last 1 Ma	89	Interglacial	0.3333333333333333
+zhang	Last 1 Ma	90	Glacial	0.4
+zhang	Last 1 Ma	90	Interglacial	0.6
+zhang	Last 1 Ma	91	Glacial	0.3684210526315789
+zhang	Last 1 Ma	91	Interglacial	0.631578947368421
+zhang	Last 1 Ma	92	Glacial	0.4117647058823529
+zhang	Last 1 Ma	92	Interglacial	0.5882352941176471
+zhang	Last 1 Ma	93	Glacial	0.631578947368421
+zhang	Last 1 Ma	93	Interglacial	0.3684210526315789
+zhang	Last 1 Ma	94	Glacial	0.2857142857142857
+zhang	Last 1 Ma	94	Interglacial	0.7142857142857143
+zhang	Last 1 Ma	95	Glacial	0.625
+zhang	Last 1 Ma	95	Interglacial	0.375
+zhang	Last 1 Ma	96	Glacial	0.625
+zhang	Last 1 Ma	96	Interglacial	0.375
+zhang	Last 1 Ma	97	Glacial	0.5454545454545454
+zhang	Last 1 Ma	97	Interglacial	0.45454545454545453
+zhang	Last 1 Ma	98	Glacial	0.3333333333333333
+zhang	Last 1 Ma	98	Interglacial	0.6666666666666666
+zhang	Last 1 Ma	99	Glacial	0.5714285714285714
+zhang	Last 1 Ma	99	Interglacial	0.42857142857142855
+zhang	Last 1 Ma	100	Glacial	0.55
+zhang	Last 1 Ma	100	Interglacial	0.45
+zhang	Last 0.5 Ma	1	Glacial	0.3333333333333333
+zhang	Last 0.5 Ma	1	Interglacial	0.6666666666666666
+zhang	Last 0.5 Ma	2	Glacial	0.7272727272727273
+zhang	Last 0.5 Ma	2	Interglacial	0.2727272727272727
+zhang	Last 0.5 Ma	3	Glacial	0.35294117647058826
+zhang	Last 0.5 Ma	3	Interglacial	0.6470588235294118
+zhang	Last 0.5 Ma	4	Glacial	0.6
+zhang	Last 0.5 Ma	4	Interglacial	0.4
+zhang	Last 0.5 Ma	5	Glacial	0.375
+zhang	Last 0.5 Ma	5	Interglacial	0.625
+zhang	Last 0.5 Ma	6	Glacial	0.3333333333333333
+zhang	Last 0.5 Ma	6	Interglacial	0.6666666666666666
+zhang	Last 0.5 Ma	7	Glacial	0.375
+zhang	Last 0.5 Ma	7	Interglacial	0.625
+zhang	Last 0.5 Ma	8	Glacial	0.38461538461538464
+zhang	Last 0.5 Ma	8	Interglacial	0.6153846153846154
+zhang	Last 0.5 Ma	9	Glacial	0.4166666666666667
+zhang	Last 0.5 Ma	9	Interglacial	0.5833333333333334
+zhang	Last 0.5 Ma	10	Glacial	0.4166666666666667
+zhang	Last 0.5 Ma	10	Interglacial	0.5833333333333334
+zhang	Last 0.5 Ma	11	Glacial	0.3333333333333333
+zhang	Last 0.5 Ma	11	Interglacial	0.6666666666666666
+zhang	Last 0.5 Ma	12	Glacial	0.42857142857142855
+zhang	Last 0.5 Ma	12	Interglacial	0.5714285714285714
+zhang	Last 0.5 Ma	13	Glacial	0.7272727272727273
+zhang	Last 0.5 Ma	13	Interglacial	0.2727272727272727
+zhang	Last 0.5 Ma	14	Glacial	0.5
+zhang	Last 0.5 Ma	14	Interglacial	0.5
+zhang	Last 0.5 Ma	15	Glacial	0.25
+zhang	Last 0.5 Ma	15	Interglacial	0.75
+zhang	Last 0.5 Ma	16	Glacial	0.7692307692307693
+zhang	Last 0.5 Ma	16	Interglacial	0.23076923076923078
+zhang	Last 0.5 Ma	17	Glacial	0.2857142857142857
+zhang	Last 0.5 Ma	17	Interglacial	0.7142857142857143
+zhang	Last 0.5 Ma	18	Glacial	0.23076923076923078
+zhang	Last 0.5 Ma	18	Interglacial	0.7692307692307693
+zhang	Last 0.5 Ma	19	Glacial	0.45454545454545453
+zhang	Last 0.5 Ma	19	Interglacial	0.5454545454545454
+zhang	Last 0.5 Ma	20	Glacial	0.4166666666666667
+zhang	Last 0.5 Ma	20	Interglacial	0.5833333333333334
+zhang	Last 0.5 Ma	21	Glacial	0.1111111111111111
+zhang	Last 0.5 Ma	21	Interglacial	0.8888888888888888
+zhang	Last 0.5 Ma	22	Glacial	0.75
+zhang	Last 0.5 Ma	22	Interglacial	0.25
+zhang	Last 0.5 Ma	23	Glacial	0.4444444444444444
+zhang	Last 0.5 Ma	23	Interglacial	0.5555555555555556
+zhang	Last 0.5 Ma	24	Glacial	0.3076923076923077
+zhang	Last 0.5 Ma	24	Interglacial	0.6923076923076923
+zhang	Last 0.5 Ma	25	Glacial	0.4
+zhang	Last 0.5 Ma	25	Interglacial	0.6
+zhang	Last 0.5 Ma	26	Glacial	0.5833333333333334
+zhang	Last 0.5 Ma	26	Interglacial	0.4166666666666667
+zhang	Last 0.5 Ma	27	Glacial	0.6363636363636364
+zhang	Last 0.5 Ma	27	Interglacial	0.36363636363636365
+zhang	Last 0.5 Ma	28	Glacial	0.35714285714285715
+zhang	Last 0.5 Ma	28	Interglacial	0.6428571428571429
+zhang	Last 0.5 Ma	29	Glacial	0.4117647058823529
+zhang	Last 0.5 Ma	29	Interglacial	0.5882352941176471
+zhang	Last 0.5 Ma	30	Glacial	0.14285714285714285
+zhang	Last 0.5 Ma	30	Interglacial	0.8571428571428571
+zhang	Last 0.5 Ma	31	Glacial	0.5
+zhang	Last 0.5 Ma	31	Interglacial	0.5
+zhang	Last 0.5 Ma	32	Glacial	0.5384615384615384
+zhang	Last 0.5 Ma	32	Interglacial	0.46153846153846156
+zhang	Last 0.5 Ma	33	Glacial	0.8571428571428571
+zhang	Last 0.5 Ma	33	Interglacial	0.14285714285714285
+zhang	Last 0.5 Ma	34	Glacial	0.5
+zhang	Last 0.5 Ma	34	Interglacial	0.5
+zhang	Last 0.5 Ma	35	Glacial	0.23076923076923078
+zhang	Last 0.5 Ma	35	Interglacial	0.7692307692307693
+zhang	Last 0.5 Ma	36	Glacial	0.3125
+zhang	Last 0.5 Ma	36	Interglacial	0.6875
+zhang	Last 0.5 Ma	37	Glacial	0.4375
+zhang	Last 0.5 Ma	37	Interglacial	0.5625
+zhang	Last 0.5 Ma	38	Glacial	0.16666666666666666
+zhang	Last 0.5 Ma	38	Interglacial	0.8333333333333334
+zhang	Last 0.5 Ma	39	Glacial	0.25
+zhang	Last 0.5 Ma	39	Interglacial	0.75
+zhang	Last 0.5 Ma	40	Glacial	0.38461538461538464
+zhang	Last 0.5 Ma	40	Interglacial	0.6153846153846154
+zhang	Last 0.5 Ma	41	Glacial	0.5454545454545454
+zhang	Last 0.5 Ma	41	Interglacial	0.45454545454545453
+zhang	Last 0.5 Ma	42	Glacial	0.5625
+zhang	Last 0.5 Ma	42	Interglacial	0.4375
+zhang	Last 0.5 Ma	43	Glacial	0.4444444444444444
+zhang	Last 0.5 Ma	43	Interglacial	0.5555555555555556
+zhang	Last 0.5 Ma	44	Glacial	0.46153846153846156
+zhang	Last 0.5 Ma	44	Interglacial	0.5384615384615384
+zhang	Last 0.5 Ma	45	Glacial	0.8461538461538461
+zhang	Last 0.5 Ma	45	Interglacial	0.15384615384615385
+zhang	Last 0.5 Ma	46	Glacial	0.5625
+zhang	Last 0.5 Ma	46	Interglacial	0.4375
+zhang	Last 0.5 Ma	47	Glacial	0.46153846153846156
+zhang	Last 0.5 Ma	47	Interglacial	0.5384615384615384
+zhang	Last 0.5 Ma	48	Glacial	0.3076923076923077
+zhang	Last 0.5 Ma	48	Interglacial	0.6923076923076923
+zhang	Last 0.5 Ma	49	Glacial	0.5
+zhang	Last 0.5 Ma	49	Interglacial	0.5
+zhang	Last 0.5 Ma	50	Glacial	0.5384615384615384
+zhang	Last 0.5 Ma	50	Interglacial	0.46153846153846156
+zhang	Last 0.5 Ma	51	Glacial	0.6470588235294118
+zhang	Last 0.5 Ma	51	Interglacial	0.35294117647058826
+zhang	Last 0.5 Ma	52	Glacial	0.4
+zhang	Last 0.5 Ma	52	Interglacial	0.6
+zhang	Last 0.5 Ma	53	Glacial	0.25
+zhang	Last 0.5 Ma	53	Interglacial	0.75
+zhang	Last 0.5 Ma	54	Glacial	0.4117647058823529
+zhang	Last 0.5 Ma	54	Interglacial	0.5882352941176471
+zhang	Last 0.5 Ma	55	Glacial	0.5
+zhang	Last 0.5 Ma	55	Interglacial	0.5
+zhang	Last 0.5 Ma	56	Glacial	0.2
+zhang	Last 0.5 Ma	56	Interglacial	0.8
+zhang	Last 0.5 Ma	57	Glacial	0.35714285714285715
+zhang	Last 0.5 Ma	57	Interglacial	0.6428571428571429
+zhang	Last 0.5 Ma	58	Glacial	0.26666666666666666
+zhang	Last 0.5 Ma	58	Interglacial	0.7333333333333333
+zhang	Last 0.5 Ma	59	Glacial	0.45454545454545453
+zhang	Last 0.5 Ma	59	Interglacial	0.5454545454545454
+zhang	Last 0.5 Ma	60	Glacial	0.25
+zhang	Last 0.5 Ma	60	Interglacial	0.75
+zhang	Last 0.5 Ma	61	Glacial	0.46153846153846156
+zhang	Last 0.5 Ma	61	Interglacial	0.5384615384615384
+zhang	Last 0.5 Ma	62	Glacial	0.18181818181818182
+zhang	Last 0.5 Ma	62	Interglacial	0.8181818181818182
+zhang	Last 0.5 Ma	63	Glacial	0.2727272727272727
+zhang	Last 0.5 Ma	63	Interglacial	0.7272727272727273
+zhang	Last 0.5 Ma	64	Glacial	0.15384615384615385
+zhang	Last 0.5 Ma	64	Interglacial	0.8461538461538461
+zhang	Last 0.5 Ma	65	Glacial	0.5
+zhang	Last 0.5 Ma	65	Interglacial	0.5
+zhang	Last 0.5 Ma	66	Glacial	0.631578947368421
+zhang	Last 0.5 Ma	66	Interglacial	0.3684210526315789
+zhang	Last 0.5 Ma	67	Glacial	0.375
+zhang	Last 0.5 Ma	67	Interglacial	0.625
+zhang	Last 0.5 Ma	68	Glacial	0.5555555555555556
+zhang	Last 0.5 Ma	68	Interglacial	0.4444444444444444
+zhang	Last 0.5 Ma	69	Glacial	0.25
+zhang	Last 0.5 Ma	69	Interglacial	0.75
+zhang	Last 0.5 Ma	70	Glacial	0.6428571428571429
+zhang	Last 0.5 Ma	70	Interglacial	0.35714285714285715
+zhang	Last 0.5 Ma	71	Glacial	0.3888888888888889
+zhang	Last 0.5 Ma	71	Interglacial	0.6111111111111112
+zhang	Last 0.5 Ma	72	Glacial	0.6153846153846154
+zhang	Last 0.5 Ma	72	Interglacial	0.38461538461538464
+zhang	Last 0.5 Ma	73	Glacial	0.5
+zhang	Last 0.5 Ma	73	Interglacial	0.5
+zhang	Last 0.5 Ma	74	Glacial	0.7142857142857143
+zhang	Last 0.5 Ma	74	Interglacial	0.2857142857142857
+zhang	Last 0.5 Ma	75	Glacial	0.38461538461538464
+zhang	Last 0.5 Ma	75	Interglacial	0.6153846153846154
+zhang	Last 0.5 Ma	76	Glacial	0.5333333333333333
+zhang	Last 0.5 Ma	76	Interglacial	0.4666666666666667
+zhang	Last 0.5 Ma	77	Glacial	0.5454545454545454
+zhang	Last 0.5 Ma	77	Interglacial	0.45454545454545453
+zhang	Last 0.5 Ma	78	Glacial	0.4
+zhang	Last 0.5 Ma	78	Interglacial	0.6
+zhang	Last 0.5 Ma	79	Glacial	0.5714285714285714
+zhang	Last 0.5 Ma	79	Interglacial	0.42857142857142855
+zhang	Last 0.5 Ma	80	Glacial	0.4166666666666667
+zhang	Last 0.5 Ma	80	Interglacial	0.5833333333333334
+zhang	Last 0.5 Ma	81	Glacial	0.25
+zhang	Last 0.5 Ma	81	Interglacial	0.75
+zhang	Last 0.5 Ma	82	Glacial	0.4166666666666667
+zhang	Last 0.5 Ma	82	Interglacial	0.5833333333333334
+zhang	Last 0.5 Ma	83	Glacial	0.3333333333333333
+zhang	Last 0.5 Ma	83	Interglacial	0.6666666666666666
+zhang	Last 0.5 Ma	84	Glacial	0.42857142857142855
+zhang	Last 0.5 Ma	84	Interglacial	0.5714285714285714
+zhang	Last 0.5 Ma	85	Glacial	0.625
+zhang	Last 0.5 Ma	85	Interglacial	0.375
+zhang	Last 0.5 Ma	86	Glacial	0.35714285714285715
+zhang	Last 0.5 Ma	86	Interglacial	0.6428571428571429
+zhang	Last 0.5 Ma	87	Glacial	0.3333333333333333
+zhang	Last 0.5 Ma	87	Interglacial	0.6666666666666666
+zhang	Last 0.5 Ma	88	Glacial	0.375
+zhang	Last 0.5 Ma	88	Interglacial	0.625
+zhang	Last 0.5 Ma	89	Glacial	0.5833333333333334
+zhang	Last 0.5 Ma	89	Interglacial	0.4166666666666667
+zhang	Last 0.5 Ma	90	Glacial	0.38095238095238093
+zhang	Last 0.5 Ma	90	Interglacial	0.6190476190476191
+zhang	Last 0.5 Ma	91	Glacial	0.3076923076923077
+zhang	Last 0.5 Ma	91	Interglacial	0.6923076923076923
+zhang	Last 0.5 Ma	92	Glacial	0.45454545454545453
+zhang	Last 0.5 Ma	92	Interglacial	0.5454545454545454
+zhang	Last 0.5 Ma	93	Glacial	0.6363636363636364
+zhang	Last 0.5 Ma	93	Interglacial	0.36363636363636365
+zhang	Last 0.5 Ma	94	Glacial	0.23076923076923078
+zhang	Last 0.5 Ma	94	Interglacial	0.7692307692307693
+zhang	Last 0.5 Ma	95	Glacial	0.5
+zhang	Last 0.5 Ma	95	Interglacial	0.5
+zhang	Last 0.5 Ma	96	Glacial	0.5
+zhang	Last 0.5 Ma	96	Interglacial	0.5
+zhang	Last 0.5 Ma	97	Glacial	0.5714285714285714
+zhang	Last 0.5 Ma	97	Interglacial	0.42857142857142855
+zhang	Last 0.5 Ma	98	Glacial	0.4
+zhang	Last 0.5 Ma	98	Interglacial	0.6
+zhang	Last 0.5 Ma	99	Glacial	0.6666666666666666
+zhang	Last 0.5 Ma	99	Interglacial	0.3333333333333333
+zhang	Last 0.5 Ma	100	Glacial	0.5
+zhang	Last 0.5 Ma	100	Interglacial	0.5
+zhang	Mixed-lineage	1	Glacial	1.0
+zhang	Mixed-lineage	1	Interglacial	0.0
+zhang	Mixed-lineage	2	Glacial	0.6666666666666666
+zhang	Mixed-lineage	2	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	3	Glacial	0.6666666666666666
+zhang	Mixed-lineage	3	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	4	Glacial	0.5
+zhang	Mixed-lineage	4	Interglacial	0.5
+zhang	Mixed-lineage	5	Glacial	1.0
+zhang	Mixed-lineage	5	Interglacial	0.0
+zhang	Mixed-lineage	6	Glacial	0.3333333333333333
+zhang	Mixed-lineage	6	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	7	Glacial	1.0
+zhang	Mixed-lineage	7	Interglacial	0.0
+zhang	Mixed-lineage	8	Glacial	0.6666666666666666
+zhang	Mixed-lineage	8	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	9	Glacial	1.0
+zhang	Mixed-lineage	9	Interglacial	0.0
+zhang	Mixed-lineage	10	Glacial	0.3333333333333333
+zhang	Mixed-lineage	10	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	11	Glacial	0.0
+zhang	Mixed-lineage	11	Interglacial	1.0
+zhang	Mixed-lineage	12	Glacial	0.5
+zhang	Mixed-lineage	12	Interglacial	0.5
+zhang	Mixed-lineage	13	Glacial	0.25
+zhang	Mixed-lineage	13	Interglacial	0.75
+zhang	Mixed-lineage	14	Glacial	0.5
+zhang	Mixed-lineage	14	Interglacial	0.5
+zhang	Mixed-lineage	15	Glacial	0.0
+zhang	Mixed-lineage	15	Interglacial	1.0
+zhang	Mixed-lineage	16	Glacial	0.3333333333333333
+zhang	Mixed-lineage	16	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	17	Glacial	0.3333333333333333
+zhang	Mixed-lineage	17	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	18	Glacial	0.3333333333333333
+zhang	Mixed-lineage	18	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	19	Glacial	0.0
+zhang	Mixed-lineage	19	Interglacial	1.0
+zhang	Mixed-lineage	20	Glacial	0.8
+zhang	Mixed-lineage	20	Interglacial	0.2
+zhang	Mixed-lineage	21	Glacial	1.0
+zhang	Mixed-lineage	21	Interglacial	0.0
+zhang	Mixed-lineage	22	Glacial	0.3333333333333333
+zhang	Mixed-lineage	22	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	23	Glacial	0.5
+zhang	Mixed-lineage	23	Interglacial	0.5
+zhang	Mixed-lineage	24	Glacial	0.25
+zhang	Mixed-lineage	24	Interglacial	0.75
+zhang	Mixed-lineage	25	Glacial	0.6666666666666666
+zhang	Mixed-lineage	25	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	26	Glacial	0.0
+zhang	Mixed-lineage	26	Interglacial	1.0
+zhang	Mixed-lineage	27	Glacial	0.3333333333333333
+zhang	Mixed-lineage	27	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	28	Glacial	0.5
+zhang	Mixed-lineage	28	Interglacial	0.5
+zhang	Mixed-lineage	29	Glacial	0.3333333333333333
+zhang	Mixed-lineage	29	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	30	Glacial	0.5
+zhang	Mixed-lineage	30	Interglacial	0.5
+zhang	Mixed-lineage	31	Glacial	0.3333333333333333
+zhang	Mixed-lineage	31	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	32	Glacial	0.25
+zhang	Mixed-lineage	32	Interglacial	0.75
+zhang	Mixed-lineage	33	Glacial	0.25
+zhang	Mixed-lineage	33	Interglacial	0.75
+zhang	Mixed-lineage	34	Glacial	1.0
+zhang	Mixed-lineage	34	Interglacial	0.0
+zhang	Mixed-lineage	35	Glacial	0.25
+zhang	Mixed-lineage	35	Interglacial	0.75
+zhang	Mixed-lineage	36	Glacial	0.25
+zhang	Mixed-lineage	36	Interglacial	0.75
+zhang	Mixed-lineage	37	Glacial	0.6
+zhang	Mixed-lineage	37	Interglacial	0.4
+zhang	Mixed-lineage	38	Glacial	0.5
+zhang	Mixed-lineage	38	Interglacial	0.5
+zhang	Mixed-lineage	39	Glacial	0.6666666666666666
+zhang	Mixed-lineage	39	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	40	Glacial	0.6666666666666666
+zhang	Mixed-lineage	40	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	41	Glacial	0.6666666666666666
+zhang	Mixed-lineage	41	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	42	Glacial	0.3333333333333333
+zhang	Mixed-lineage	42	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	43	Glacial	0.0
+zhang	Mixed-lineage	43	Interglacial	1.0
+zhang	Mixed-lineage	44	Glacial	0.5
+zhang	Mixed-lineage	44	Interglacial	0.5
+zhang	Mixed-lineage	45	Glacial	0.6666666666666666
+zhang	Mixed-lineage	45	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	46	Glacial	0.5
+zhang	Mixed-lineage	46	Interglacial	0.5
+zhang	Mixed-lineage	47	Glacial	0.5
+zhang	Mixed-lineage	47	Interglacial	0.5
+zhang	Mixed-lineage	48	Glacial	1.0
+zhang	Mixed-lineage	48	Interglacial	0.0
+zhang	Mixed-lineage	49	Glacial	0.3333333333333333
+zhang	Mixed-lineage	49	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	50	Glacial	0.5
+zhang	Mixed-lineage	50	Interglacial	0.5
+zhang	Mixed-lineage	51	Glacial	0.75
+zhang	Mixed-lineage	51	Interglacial	0.25
+zhang	Mixed-lineage	52	Glacial	1.0
+zhang	Mixed-lineage	52	Interglacial	0.0
+zhang	Mixed-lineage	53	Glacial	0.6666666666666666
+zhang	Mixed-lineage	53	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	54	Glacial	0.6666666666666666
+zhang	Mixed-lineage	54	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	55	Glacial	0.3333333333333333
+zhang	Mixed-lineage	55	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	56	Glacial	0.5
+zhang	Mixed-lineage	56	Interglacial	0.5
+zhang	Mixed-lineage	57	Glacial	0.75
+zhang	Mixed-lineage	57	Interglacial	0.25
+zhang	Mixed-lineage	58	Glacial	0.75
+zhang	Mixed-lineage	58	Interglacial	0.25
+zhang	Mixed-lineage	59	Glacial	1.0
+zhang	Mixed-lineage	59	Interglacial	0.0
+zhang	Mixed-lineage	60	Glacial	0.75
+zhang	Mixed-lineage	60	Interglacial	0.25
+zhang	Mixed-lineage	61	Glacial	0.3333333333333333
+zhang	Mixed-lineage	61	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	62	Glacial	0.3333333333333333
+zhang	Mixed-lineage	62	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	63	Glacial	0.5
+zhang	Mixed-lineage	63	Interglacial	0.5
+zhang	Mixed-lineage	64	Glacial	0.3333333333333333
+zhang	Mixed-lineage	64	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	65	Glacial	0.5
+zhang	Mixed-lineage	65	Interglacial	0.5
+zhang	Mixed-lineage	66	Glacial	0.6666666666666666
+zhang	Mixed-lineage	66	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	67	Glacial	0.75
+zhang	Mixed-lineage	67	Interglacial	0.25
+zhang	Mixed-lineage	68	Glacial	0.3333333333333333
+zhang	Mixed-lineage	68	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	69	Glacial	0.5
+zhang	Mixed-lineage	69	Interglacial	0.5
+zhang	Mixed-lineage	70	Glacial	0.25
+zhang	Mixed-lineage	70	Interglacial	0.75
+zhang	Mixed-lineage	71	Glacial	0.6666666666666666
+zhang	Mixed-lineage	71	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	72	Glacial	0.5
+zhang	Mixed-lineage	72	Interglacial	0.5
+zhang	Mixed-lineage	73	Glacial	0.5
+zhang	Mixed-lineage	73	Interglacial	0.5
+zhang	Mixed-lineage	74	Glacial	1.0
+zhang	Mixed-lineage	74	Interglacial	0.0
+zhang	Mixed-lineage	75	Glacial	0.6666666666666666
+zhang	Mixed-lineage	75	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	76	Glacial	0.6666666666666666
+zhang	Mixed-lineage	76	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	77	Glacial	0.5
+zhang	Mixed-lineage	77	Interglacial	0.5
+zhang	Mixed-lineage	78	Glacial	0.75
+zhang	Mixed-lineage	78	Interglacial	0.25
+zhang	Mixed-lineage	79	Glacial	0.6
+zhang	Mixed-lineage	79	Interglacial	0.4
+zhang	Mixed-lineage	80	Glacial	0.0
+zhang	Mixed-lineage	80	Interglacial	1.0
+zhang	Mixed-lineage	81	Glacial	0.6666666666666666
+zhang	Mixed-lineage	81	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	82	Glacial	0.3333333333333333
+zhang	Mixed-lineage	82	Interglacial	0.6666666666666666
+zhang	Mixed-lineage	83	Glacial	0.8
+zhang	Mixed-lineage	83	Interglacial	0.2
+zhang	Mixed-lineage	84	Glacial	0.6666666666666666
+zhang	Mixed-lineage	84	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	85	Glacial	0.0
+zhang	Mixed-lineage	85	Interglacial	1.0
+zhang	Mixed-lineage	86	Glacial	0.6666666666666666
+zhang	Mixed-lineage	86	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	87	Glacial	1.0
+zhang	Mixed-lineage	87	Interglacial	0.0
+zhang	Mixed-lineage	88	Glacial	0.5
+zhang	Mixed-lineage	88	Interglacial	0.5
+zhang	Mixed-lineage	89	Glacial	0.6666666666666666
+zhang	Mixed-lineage	89	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	90	Glacial	0.25
+zhang	Mixed-lineage	90	Interglacial	0.75
+zhang	Mixed-lineage	91	Glacial	0.6666666666666666
+zhang	Mixed-lineage	91	Interglacial	0.3333333333333333
+zhang	Mixed-lineage	92	Glacial	0.4
+zhang	Mixed-lineage	92	Interglacial	0.6
+zhang	Mixed-lineage	93	Glacial	0.5
+zhang	Mixed-lineage	93	Interglacial	0.5
+zhang	Mixed-lineage	94	Glacial	0.0
+zhang	Mixed-lineage	94	Interglacial	1.0
+zhang	Mixed-lineage	95	Glacial	0.75
+zhang	Mixed-lineage	95	Interglacial	0.25
+zhang	Mixed-lineage	96	Glacial	0.0
+zhang	Mixed-lineage	96	Interglacial	1.0
+zhang	Mixed-lineage	97	Glacial	1.0
+zhang	Mixed-lineage	97	Interglacial	0.0
+zhang	Mixed-lineage	98	Glacial	0.75
+zhang	Mixed-lineage	98	Interglacial	0.25
+zhang	Mixed-lineage	99	Glacial	0.0
+zhang	Mixed-lineage	99	Interglacial	1.0
+zhang	Mixed-lineage	100	Glacial	0.3333333333333333
+zhang	Mixed-lineage	100	Interglacial	0.6666666666666666
+zhang	PAM-internal	1	Glacial	0.3
+zhang	PAM-internal	1	Interglacial	0.7
+zhang	PAM-internal	2	Glacial	0.5
+zhang	PAM-internal	2	Interglacial	0.5
+zhang	PAM-internal	3	Glacial	0.3
+zhang	PAM-internal	3	Interglacial	0.7
+zhang	PAM-internal	4	Glacial	0.6
+zhang	PAM-internal	4	Interglacial	0.4
+zhang	PAM-internal	5	Glacial	0.4
+zhang	PAM-internal	5	Interglacial	0.6
+zhang	PAM-internal	6	Glacial	0.4
+zhang	PAM-internal	6	Interglacial	0.6
+zhang	PAM-internal	7	Glacial	0.2
+zhang	PAM-internal	7	Interglacial	0.8
+zhang	PAM-internal	8	Glacial	0.5
+zhang	PAM-internal	8	Interglacial	0.5
+zhang	PAM-internal	9	Glacial	0.2
+zhang	PAM-internal	9	Interglacial	0.8
+zhang	PAM-internal	10	Glacial	0.6
+zhang	PAM-internal	10	Interglacial	0.4
+zhang	PAM-internal	11	Glacial	0.5
+zhang	PAM-internal	11	Interglacial	0.5
+zhang	PAM-internal	12	Glacial	0.2
+zhang	PAM-internal	12	Interglacial	0.8
+zhang	PAM-internal	13	Glacial	0.6
+zhang	PAM-internal	13	Interglacial	0.4
+zhang	PAM-internal	14	Glacial	0.4
+zhang	PAM-internal	14	Interglacial	0.6
+zhang	PAM-internal	15	Glacial	0.2
+zhang	PAM-internal	15	Interglacial	0.8
+zhang	PAM-internal	16	Glacial	0.7
+zhang	PAM-internal	16	Interglacial	0.3
+zhang	PAM-internal	17	Glacial	0.4
+zhang	PAM-internal	17	Interglacial	0.6
+zhang	PAM-internal	18	Glacial	0.3
+zhang	PAM-internal	18	Interglacial	0.7
+zhang	PAM-internal	19	Glacial	0.3
+zhang	PAM-internal	19	Interglacial	0.7
+zhang	PAM-internal	20	Glacial	0.4
+zhang	PAM-internal	20	Interglacial	0.6
+zhang	PAM-internal	21	Glacial	0.5
+zhang	PAM-internal	21	Interglacial	0.5
+zhang	PAM-internal	22	Glacial	0.6
+zhang	PAM-internal	22	Interglacial	0.4
+zhang	PAM-internal	23	Glacial	0.4
+zhang	PAM-internal	23	Interglacial	0.6
+zhang	PAM-internal	24	Glacial	0.2
+zhang	PAM-internal	24	Interglacial	0.8
+zhang	PAM-internal	25	Glacial	0.4
+zhang	PAM-internal	25	Interglacial	0.6
+zhang	PAM-internal	26	Glacial	0.5
+zhang	PAM-internal	26	Interglacial	0.5
+zhang	PAM-internal	27	Glacial	0.9
+zhang	PAM-internal	27	Interglacial	0.1
+zhang	PAM-internal	28	Glacial	0.4
+zhang	PAM-internal	28	Interglacial	0.6
+zhang	PAM-internal	29	Glacial	0.3
+zhang	PAM-internal	29	Interglacial	0.7
+zhang	PAM-internal	30	Glacial	0.1
+zhang	PAM-internal	30	Interglacial	0.9
+zhang	PAM-internal	31	Glacial	0.5
+zhang	PAM-internal	31	Interglacial	0.5
+zhang	PAM-internal	32	Glacial	0.2
+zhang	PAM-internal	32	Interglacial	0.8
+zhang	PAM-internal	33	Glacial	0.6
+zhang	PAM-internal	33	Interglacial	0.4
+zhang	PAM-internal	34	Glacial	0.4
+zhang	PAM-internal	34	Interglacial	0.6
+zhang	PAM-internal	35	Glacial	0.3
+zhang	PAM-internal	35	Interglacial	0.7
+zhang	PAM-internal	36	Glacial	0.3
+zhang	PAM-internal	36	Interglacial	0.7
+zhang	PAM-internal	37	Glacial	0.4
+zhang	PAM-internal	37	Interglacial	0.6
+zhang	PAM-internal	38	Glacial	0.5
+zhang	PAM-internal	38	Interglacial	0.5
+zhang	PAM-internal	39	Glacial	0.5
+zhang	PAM-internal	39	Interglacial	0.5
+zhang	PAM-internal	40	Glacial	0.4
+zhang	PAM-internal	40	Interglacial	0.6
+zhang	PAM-internal	41	Glacial	0.4
+zhang	PAM-internal	41	Interglacial	0.6
+zhang	PAM-internal	42	Glacial	0.6
+zhang	PAM-internal	42	Interglacial	0.4
+zhang	PAM-internal	43	Glacial	0.2
+zhang	PAM-internal	43	Interglacial	0.8
+zhang	PAM-internal	44	Glacial	0.6
+zhang	PAM-internal	44	Interglacial	0.4
+zhang	PAM-internal	45	Glacial	0.9
+zhang	PAM-internal	45	Interglacial	0.1
+zhang	PAM-internal	46	Glacial	0.3
+zhang	PAM-internal	46	Interglacial	0.7
+zhang	PAM-internal	47	Glacial	0.5
+zhang	PAM-internal	47	Interglacial	0.5
+zhang	PAM-internal	48	Glacial	0.3
+zhang	PAM-internal	48	Interglacial	0.7
+zhang	PAM-internal	49	Glacial	0.4
+zhang	PAM-internal	49	Interglacial	0.6
+zhang	PAM-internal	50	Glacial	0.5
+zhang	PAM-internal	50	Interglacial	0.5
+zhang	PAM-internal	51	Glacial	0.7
+zhang	PAM-internal	51	Interglacial	0.3
+zhang	PAM-internal	52	Glacial	0.6
+zhang	PAM-internal	52	Interglacial	0.4
+zhang	PAM-internal	53	Glacial	0.2
+zhang	PAM-internal	53	Interglacial	0.8
+zhang	PAM-internal	54	Glacial	0.4
+zhang	PAM-internal	54	Interglacial	0.6
+zhang	PAM-internal	55	Glacial	0.5
+zhang	PAM-internal	55	Interglacial	0.5
+zhang	PAM-internal	56	Glacial	0.4
+zhang	PAM-internal	56	Interglacial	0.6
+zhang	PAM-internal	57	Glacial	0.4
+zhang	PAM-internal	57	Interglacial	0.6
+zhang	PAM-internal	58	Glacial	0.1
+zhang	PAM-internal	58	Interglacial	0.9
+zhang	PAM-internal	59	Glacial	0.4
+zhang	PAM-internal	59	Interglacial	0.6
+zhang	PAM-internal	60	Glacial	0.3
+zhang	PAM-internal	60	Interglacial	0.7
+zhang	PAM-internal	61	Glacial	0.4
+zhang	PAM-internal	61	Interglacial	0.6
+zhang	PAM-internal	62	Glacial	0.5
+zhang	PAM-internal	62	Interglacial	0.5
+zhang	PAM-internal	63	Glacial	0.4
+zhang	PAM-internal	63	Interglacial	0.6
+zhang	PAM-internal	64	Glacial	0.3
+zhang	PAM-internal	64	Interglacial	0.7
+zhang	PAM-internal	65	Glacial	0.6
+zhang	PAM-internal	65	Interglacial	0.4
+zhang	PAM-internal	66	Glacial	0.6
+zhang	PAM-internal	66	Interglacial	0.4
+zhang	PAM-internal	67	Glacial	0.3
+zhang	PAM-internal	67	Interglacial	0.7
+zhang	PAM-internal	68	Glacial	0.8
+zhang	PAM-internal	68	Interglacial	0.2
+zhang	PAM-internal	69	Glacial	0.5
+zhang	PAM-internal	69	Interglacial	0.5
+zhang	PAM-internal	70	Glacial	0.4
+zhang	PAM-internal	70	Interglacial	0.6
+zhang	PAM-internal	71	Glacial	0.3
+zhang	PAM-internal	71	Interglacial	0.7
+zhang	PAM-internal	72	Glacial	0.6
+zhang	PAM-internal	72	Interglacial	0.4
+zhang	PAM-internal	73	Glacial	0.4
+zhang	PAM-internal	73	Interglacial	0.6
+zhang	PAM-internal	74	Glacial	0.7
+zhang	PAM-internal	74	Interglacial	0.3
+zhang	PAM-internal	75	Glacial	0.5
+zhang	PAM-internal	75	Interglacial	0.5
+zhang	PAM-internal	76	Glacial	0.5
+zhang	PAM-internal	76	Interglacial	0.5
+zhang	PAM-internal	77	Glacial	0.6
+zhang	PAM-internal	77	Interglacial	0.4
+zhang	PAM-internal	78	Glacial	0.5
+zhang	PAM-internal	78	Interglacial	0.5
+zhang	PAM-internal	79	Glacial	0.9
+zhang	PAM-internal	79	Interglacial	0.1
+zhang	PAM-internal	80	Glacial	0.6
+zhang	PAM-internal	80	Interglacial	0.4
+zhang	PAM-internal	81	Glacial	0.3
+zhang	PAM-internal	81	Interglacial	0.7
+zhang	PAM-internal	82	Glacial	0.5
+zhang	PAM-internal	82	Interglacial	0.5
+zhang	PAM-internal	83	Glacial	0.3
+zhang	PAM-internal	83	Interglacial	0.7
+zhang	PAM-internal	84	Glacial	0.6
+zhang	PAM-internal	84	Interglacial	0.4
+zhang	PAM-internal	85	Glacial	0.5
+zhang	PAM-internal	85	Interglacial	0.5
+zhang	PAM-internal	86	Glacial	0.6
+zhang	PAM-internal	86	Interglacial	0.4
+zhang	PAM-internal	87	Glacial	0.5
+zhang	PAM-internal	87	Interglacial	0.5
+zhang	PAM-internal	88	Glacial	0.5
+zhang	PAM-internal	88	Interglacial	0.5
+zhang	PAM-internal	89	Glacial	0.7
+zhang	PAM-internal	89	Interglacial	0.3
+zhang	PAM-internal	90	Glacial	0.3
+zhang	PAM-internal	90	Interglacial	0.7
+zhang	PAM-internal	91	Glacial	0.2
+zhang	PAM-internal	91	Interglacial	0.8
+zhang	PAM-internal	92	Glacial	0.4
+zhang	PAM-internal	92	Interglacial	0.6
+zhang	PAM-internal	93	Glacial	0.8
+zhang	PAM-internal	93	Interglacial	0.2
+zhang	PAM-internal	94	Glacial	0.2
+zhang	PAM-internal	94	Interglacial	0.8
+zhang	PAM-internal	95	Glacial	0.5
+zhang	PAM-internal	95	Interglacial	0.5
+zhang	PAM-internal	96	Glacial	0.5
+zhang	PAM-internal	96	Interglacial	0.5
+zhang	PAM-internal	97	Glacial	0.3
+zhang	PAM-internal	97	Interglacial	0.7
+zhang	PAM-internal	98	Glacial	0.4
+zhang	PAM-internal	98	Interglacial	0.6
+zhang	PAM-internal	99	Glacial	0.6
+zhang	PAM-internal	99	Interglacial	0.4
+zhang	PAM-internal	100	Glacial	0.6
+zhang	PAM-internal	100	Interglacial	0.4
+zhang	PAP_PSA-internal	1	Glacial	0.625
+zhang	PAP_PSA-internal	1	Interglacial	0.375
+zhang	PAP_PSA-internal	2	Glacial	0.7333333333333333
+zhang	PAP_PSA-internal	2	Interglacial	0.26666666666666666
+zhang	PAP_PSA-internal	3	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	3	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	4	Glacial	0.375
+zhang	PAP_PSA-internal	4	Interglacial	0.625
+zhang	PAP_PSA-internal	5	Glacial	0.26666666666666666
+zhang	PAP_PSA-internal	5	Interglacial	0.7333333333333333
+zhang	PAP_PSA-internal	6	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	6	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	7	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	7	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	8	Glacial	0.4
+zhang	PAP_PSA-internal	8	Interglacial	0.6
+zhang	PAP_PSA-internal	9	Glacial	0.5625
+zhang	PAP_PSA-internal	9	Interglacial	0.4375
+zhang	PAP_PSA-internal	10	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	10	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	11	Glacial	0.4
+zhang	PAP_PSA-internal	11	Interglacial	0.6
+zhang	PAP_PSA-internal	12	Glacial	0.5
+zhang	PAP_PSA-internal	12	Interglacial	0.5
+zhang	PAP_PSA-internal	13	Glacial	0.5
+zhang	PAP_PSA-internal	13	Interglacial	0.5
+zhang	PAP_PSA-internal	14	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	14	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	15	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	15	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	16	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	16	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	17	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	17	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	18	Glacial	0.26666666666666666
+zhang	PAP_PSA-internal	18	Interglacial	0.7333333333333333
+zhang	PAP_PSA-internal	19	Glacial	0.6153846153846154
+zhang	PAP_PSA-internal	19	Interglacial	0.38461538461538464
+zhang	PAP_PSA-internal	20	Glacial	0.5384615384615384
+zhang	PAP_PSA-internal	20	Interglacial	0.46153846153846156
+zhang	PAP_PSA-internal	21	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	21	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	22	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	22	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	23	Glacial	0.3125
+zhang	PAP_PSA-internal	23	Interglacial	0.6875
+zhang	PAP_PSA-internal	24	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	24	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	25	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	25	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	26	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	26	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	27	Glacial	0.4
+zhang	PAP_PSA-internal	27	Interglacial	0.6
+zhang	PAP_PSA-internal	28	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	28	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	29	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	29	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	30	Glacial	0.25
+zhang	PAP_PSA-internal	30	Interglacial	0.75
+zhang	PAP_PSA-internal	31	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	31	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	32	Glacial	0.6428571428571429
+zhang	PAP_PSA-internal	32	Interglacial	0.35714285714285715
+zhang	PAP_PSA-internal	33	Glacial	0.5714285714285714
+zhang	PAP_PSA-internal	33	Interglacial	0.42857142857142855
+zhang	PAP_PSA-internal	34	Glacial	0.6666666666666666
+zhang	PAP_PSA-internal	34	Interglacial	0.3333333333333333
+zhang	PAP_PSA-internal	35	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	35	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	36	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	36	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	37	Glacial	0.6153846153846154
+zhang	PAP_PSA-internal	37	Interglacial	0.38461538461538464
+zhang	PAP_PSA-internal	38	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	38	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	39	Glacial	0.4
+zhang	PAP_PSA-internal	39	Interglacial	0.6
+zhang	PAP_PSA-internal	40	Glacial	0.4
+zhang	PAP_PSA-internal	40	Interglacial	0.6
+zhang	PAP_PSA-internal	41	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	41	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	42	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	42	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	43	Glacial	0.7333333333333333
+zhang	PAP_PSA-internal	43	Interglacial	0.26666666666666666
+zhang	PAP_PSA-internal	44	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	44	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	45	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	45	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	46	Glacial	0.7142857142857143
+zhang	PAP_PSA-internal	46	Interglacial	0.2857142857142857
+zhang	PAP_PSA-internal	47	Glacial	0.5714285714285714
+zhang	PAP_PSA-internal	47	Interglacial	0.42857142857142855
+zhang	PAP_PSA-internal	48	Glacial	0.6
+zhang	PAP_PSA-internal	48	Interglacial	0.4
+zhang	PAP_PSA-internal	49	Glacial	0.8
+zhang	PAP_PSA-internal	49	Interglacial	0.2
+zhang	PAP_PSA-internal	50	Glacial	0.5714285714285714
+zhang	PAP_PSA-internal	50	Interglacial	0.42857142857142855
+zhang	PAP_PSA-internal	51	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	51	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	52	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	52	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	53	Glacial	0.4
+zhang	PAP_PSA-internal	53	Interglacial	0.6
+zhang	PAP_PSA-internal	54	Glacial	0.6
+zhang	PAP_PSA-internal	54	Interglacial	0.4
+zhang	PAP_PSA-internal	55	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	55	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	56	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	56	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	57	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	57	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	58	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	58	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	59	Glacial	0.5625
+zhang	PAP_PSA-internal	59	Interglacial	0.4375
+zhang	PAP_PSA-internal	60	Glacial	0.5714285714285714
+zhang	PAP_PSA-internal	60	Interglacial	0.42857142857142855
+zhang	PAP_PSA-internal	61	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	61	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	62	Glacial	0.13333333333333333
+zhang	PAP_PSA-internal	62	Interglacial	0.8666666666666667
+zhang	PAP_PSA-internal	63	Glacial	0.5
+zhang	PAP_PSA-internal	63	Interglacial	0.5
+zhang	PAP_PSA-internal	64	Glacial	0.2
+zhang	PAP_PSA-internal	64	Interglacial	0.8
+zhang	PAP_PSA-internal	65	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	65	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	66	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	66	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	67	Glacial	0.5
+zhang	PAP_PSA-internal	67	Interglacial	0.5
+zhang	PAP_PSA-internal	68	Glacial	0.4
+zhang	PAP_PSA-internal	68	Interglacial	0.6
+zhang	PAP_PSA-internal	69	Glacial	0.2857142857142857
+zhang	PAP_PSA-internal	69	Interglacial	0.7142857142857143
+zhang	PAP_PSA-internal	70	Glacial	0.8571428571428571
+zhang	PAP_PSA-internal	70	Interglacial	0.14285714285714285
+zhang	PAP_PSA-internal	71	Glacial	0.4
+zhang	PAP_PSA-internal	71	Interglacial	0.6
+zhang	PAP_PSA-internal	72	Glacial	0.5714285714285714
+zhang	PAP_PSA-internal	72	Interglacial	0.42857142857142855
+zhang	PAP_PSA-internal	73	Glacial	0.5714285714285714
+zhang	PAP_PSA-internal	73	Interglacial	0.42857142857142855
+zhang	PAP_PSA-internal	74	Glacial	0.5
+zhang	PAP_PSA-internal	74	Interglacial	0.5
+zhang	PAP_PSA-internal	75	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	75	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	76	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	76	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	77	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	77	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	78	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	78	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	79	Glacial	0.3076923076923077
+zhang	PAP_PSA-internal	79	Interglacial	0.6923076923076923
+zhang	PAP_PSA-internal	80	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	80	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	81	Glacial	0.13333333333333333
+zhang	PAP_PSA-internal	81	Interglacial	0.8666666666666667
+zhang	PAP_PSA-internal	82	Glacial	0.6
+zhang	PAP_PSA-internal	82	Interglacial	0.4
+zhang	PAP_PSA-internal	83	Glacial	0.3076923076923077
+zhang	PAP_PSA-internal	83	Interglacial	0.6923076923076923
+zhang	PAP_PSA-internal	84	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	84	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	85	Glacial	0.6666666666666666
+zhang	PAP_PSA-internal	85	Interglacial	0.3333333333333333
+zhang	PAP_PSA-internal	86	Glacial	0.2
+zhang	PAP_PSA-internal	86	Interglacial	0.8
+zhang	PAP_PSA-internal	87	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	87	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	88	Glacial	0.5
+zhang	PAP_PSA-internal	88	Interglacial	0.5
+zhang	PAP_PSA-internal	89	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	89	Interglacial	0.5333333333333333
+zhang	PAP_PSA-internal	90	Glacial	0.5
+zhang	PAP_PSA-internal	90	Interglacial	0.5
+zhang	PAP_PSA-internal	91	Glacial	0.5333333333333333
+zhang	PAP_PSA-internal	91	Interglacial	0.4666666666666667
+zhang	PAP_PSA-internal	92	Glacial	0.38461538461538464
+zhang	PAP_PSA-internal	92	Interglacial	0.6153846153846154
+zhang	PAP_PSA-internal	93	Glacial	0.42857142857142855
+zhang	PAP_PSA-internal	93	Interglacial	0.5714285714285714
+zhang	PAP_PSA-internal	94	Glacial	0.3333333333333333
+zhang	PAP_PSA-internal	94	Interglacial	0.6666666666666666
+zhang	PAP_PSA-internal	95	Glacial	0.6428571428571429
+zhang	PAP_PSA-internal	95	Interglacial	0.35714285714285715
+zhang	PAP_PSA-internal	96	Glacial	0.7333333333333333
+zhang	PAP_PSA-internal	96	Interglacial	0.26666666666666666
+zhang	PAP_PSA-internal	97	Glacial	0.6428571428571429
+zhang	PAP_PSA-internal	97	Interglacial	0.35714285714285715
+zhang	PAP_PSA-internal	98	Glacial	0.35714285714285715
+zhang	PAP_PSA-internal	98	Interglacial	0.6428571428571429
+zhang	PAP_PSA-internal	99	Glacial	0.4375
+zhang	PAP_PSA-internal	99	Interglacial	0.5625
+zhang	PAP_PSA-internal	100	Glacial	0.4666666666666667
+zhang	PAP_PSA-internal	100	Interglacial	0.5333333333333333
+givnish	All nodes	1	Glacial	0.42857142857142855
+givnish	All nodes	1	Interglacial	0.5714285714285714
+givnish	All nodes	2	Glacial	0.5714285714285714
+givnish	All nodes	2	Interglacial	0.42857142857142855
+givnish	All nodes	3	Glacial	0.4642857142857143
+givnish	All nodes	3	Interglacial	0.5357142857142857
+givnish	All nodes	4	Glacial	0.5357142857142857
+givnish	All nodes	4	Interglacial	0.4642857142857143
+givnish	All nodes	5	Glacial	0.35714285714285715
+givnish	All nodes	5	Interglacial	0.6428571428571429
+givnish	All nodes	6	Glacial	0.39285714285714285
+givnish	All nodes	6	Interglacial	0.6071428571428571
+givnish	All nodes	7	Glacial	0.2857142857142857
+givnish	All nodes	7	Interglacial	0.7142857142857143
+givnish	All nodes	8	Glacial	0.32142857142857145
+givnish	All nodes	8	Interglacial	0.6785714285714286
+givnish	All nodes	9	Glacial	0.2857142857142857
+givnish	All nodes	9	Interglacial	0.7142857142857143
+givnish	All nodes	10	Glacial	0.5714285714285714
+givnish	All nodes	10	Interglacial	0.42857142857142855
+givnish	All nodes	11	Glacial	0.5714285714285714
+givnish	All nodes	11	Interglacial	0.42857142857142855
+givnish	All nodes	12	Glacial	0.42857142857142855
+givnish	All nodes	12	Interglacial	0.5714285714285714
+givnish	All nodes	13	Glacial	0.35714285714285715
+givnish	All nodes	13	Interglacial	0.6428571428571429
+givnish	All nodes	14	Glacial	0.5714285714285714
+givnish	All nodes	14	Interglacial	0.42857142857142855
+givnish	All nodes	15	Glacial	0.2857142857142857
+givnish	All nodes	15	Interglacial	0.7142857142857143
+givnish	All nodes	16	Glacial	0.35714285714285715
+givnish	All nodes	16	Interglacial	0.6428571428571429
+givnish	All nodes	17	Glacial	0.5714285714285714
+givnish	All nodes	17	Interglacial	0.42857142857142855
+givnish	All nodes	18	Glacial	0.5
+givnish	All nodes	18	Interglacial	0.5
+givnish	All nodes	19	Glacial	0.25
+givnish	All nodes	19	Interglacial	0.75
+givnish	All nodes	20	Glacial	0.5
+givnish	All nodes	20	Interglacial	0.5
+givnish	All nodes	21	Glacial	0.5
+givnish	All nodes	21	Interglacial	0.5
+givnish	All nodes	22	Glacial	0.5714285714285714
+givnish	All nodes	22	Interglacial	0.42857142857142855
+givnish	All nodes	23	Glacial	0.35714285714285715
+givnish	All nodes	23	Interglacial	0.6428571428571429
+givnish	All nodes	24	Glacial	0.6071428571428571
+givnish	All nodes	24	Interglacial	0.39285714285714285
+givnish	All nodes	25	Glacial	0.42857142857142855
+givnish	All nodes	25	Interglacial	0.5714285714285714
+givnish	All nodes	26	Glacial	0.42857142857142855
+givnish	All nodes	26	Interglacial	0.5714285714285714
+givnish	All nodes	27	Glacial	0.5
+givnish	All nodes	27	Interglacial	0.5
+givnish	All nodes	28	Glacial	0.4642857142857143
+givnish	All nodes	28	Interglacial	0.5357142857142857
+givnish	All nodes	29	Glacial	0.2857142857142857
+givnish	All nodes	29	Interglacial	0.7142857142857143
+givnish	All nodes	30	Glacial	0.5357142857142857
+givnish	All nodes	30	Interglacial	0.4642857142857143
+givnish	All nodes	31	Glacial	0.5
+givnish	All nodes	31	Interglacial	0.5
+givnish	All nodes	32	Glacial	0.5714285714285714
+givnish	All nodes	32	Interglacial	0.42857142857142855
+givnish	All nodes	33	Glacial	0.2857142857142857
+givnish	All nodes	33	Interglacial	0.7142857142857143
+givnish	All nodes	34	Glacial	0.4642857142857143
+givnish	All nodes	34	Interglacial	0.5357142857142857
+givnish	All nodes	35	Glacial	0.32142857142857145
+givnish	All nodes	35	Interglacial	0.6785714285714286
+givnish	All nodes	36	Glacial	0.42857142857142855
+givnish	All nodes	36	Interglacial	0.5714285714285714
+givnish	All nodes	37	Glacial	0.42857142857142855
+givnish	All nodes	37	Interglacial	0.5714285714285714
+givnish	All nodes	38	Glacial	0.5
+givnish	All nodes	38	Interglacial	0.5
+givnish	All nodes	39	Glacial	0.39285714285714285
+givnish	All nodes	39	Interglacial	0.6071428571428571
+givnish	All nodes	40	Glacial	0.32142857142857145
+givnish	All nodes	40	Interglacial	0.6785714285714286
+givnish	All nodes	41	Glacial	0.5357142857142857
+givnish	All nodes	41	Interglacial	0.4642857142857143
+givnish	All nodes	42	Glacial	0.5714285714285714
+givnish	All nodes	42	Interglacial	0.42857142857142855
+givnish	All nodes	43	Glacial	0.6071428571428571
+givnish	All nodes	43	Interglacial	0.39285714285714285
+givnish	All nodes	44	Glacial	0.32142857142857145
+givnish	All nodes	44	Interglacial	0.6785714285714286
+givnish	All nodes	45	Glacial	0.5714285714285714
+givnish	All nodes	45	Interglacial	0.42857142857142855
+givnish	All nodes	46	Glacial	0.6071428571428571
+givnish	All nodes	46	Interglacial	0.39285714285714285
+givnish	All nodes	47	Glacial	0.4642857142857143
+givnish	All nodes	47	Interglacial	0.5357142857142857
+givnish	All nodes	48	Glacial	0.7142857142857143
+givnish	All nodes	48	Interglacial	0.2857142857142857
+givnish	All nodes	49	Glacial	0.4642857142857143
+givnish	All nodes	49	Interglacial	0.5357142857142857
+givnish	All nodes	50	Glacial	0.5
+givnish	All nodes	50	Interglacial	0.5
+givnish	All nodes	51	Glacial	0.6071428571428571
+givnish	All nodes	51	Interglacial	0.39285714285714285
+givnish	All nodes	52	Glacial	0.5
+givnish	All nodes	52	Interglacial	0.5
+givnish	All nodes	53	Glacial	0.4642857142857143
+givnish	All nodes	53	Interglacial	0.5357142857142857
+givnish	All nodes	54	Glacial	0.39285714285714285
+givnish	All nodes	54	Interglacial	0.6071428571428571
+givnish	All nodes	55	Glacial	0.4642857142857143
+givnish	All nodes	55	Interglacial	0.5357142857142857
+givnish	All nodes	56	Glacial	0.42857142857142855
+givnish	All nodes	56	Interglacial	0.5714285714285714
+givnish	All nodes	57	Glacial	0.5357142857142857
+givnish	All nodes	57	Interglacial	0.4642857142857143
+givnish	All nodes	58	Glacial	0.7142857142857143
+givnish	All nodes	58	Interglacial	0.2857142857142857
+givnish	All nodes	59	Glacial	0.5
+givnish	All nodes	59	Interglacial	0.5
+givnish	All nodes	60	Glacial	0.35714285714285715
+givnish	All nodes	60	Interglacial	0.6428571428571429
+givnish	All nodes	61	Glacial	0.5357142857142857
+givnish	All nodes	61	Interglacial	0.4642857142857143
+givnish	All nodes	62	Glacial	0.32142857142857145
+givnish	All nodes	62	Interglacial	0.6785714285714286
+givnish	All nodes	63	Glacial	0.2857142857142857
+givnish	All nodes	63	Interglacial	0.7142857142857143
+givnish	All nodes	64	Glacial	0.5
+givnish	All nodes	64	Interglacial	0.5
+givnish	All nodes	65	Glacial	0.4642857142857143
+givnish	All nodes	65	Interglacial	0.5357142857142857
+givnish	All nodes	66	Glacial	0.4642857142857143
+givnish	All nodes	66	Interglacial	0.5357142857142857
+givnish	All nodes	67	Glacial	0.5
+givnish	All nodes	67	Interglacial	0.5
+givnish	All nodes	68	Glacial	0.42857142857142855
+givnish	All nodes	68	Interglacial	0.5714285714285714
+givnish	All nodes	69	Glacial	0.35714285714285715
+givnish	All nodes	69	Interglacial	0.6428571428571429
+givnish	All nodes	70	Glacial	0.39285714285714285
+givnish	All nodes	70	Interglacial	0.6071428571428571
+givnish	All nodes	71	Glacial	0.5357142857142857
+givnish	All nodes	71	Interglacial	0.4642857142857143
+givnish	All nodes	72	Glacial	0.35714285714285715
+givnish	All nodes	72	Interglacial	0.6428571428571429
+givnish	All nodes	73	Glacial	0.5714285714285714
+givnish	All nodes	73	Interglacial	0.42857142857142855
+givnish	All nodes	74	Glacial	0.35714285714285715
+givnish	All nodes	74	Interglacial	0.6428571428571429
+givnish	All nodes	75	Glacial	0.5
+givnish	All nodes	75	Interglacial	0.5
+givnish	All nodes	76	Glacial	0.5
+givnish	All nodes	76	Interglacial	0.5
+givnish	All nodes	77	Glacial	0.39285714285714285
+givnish	All nodes	77	Interglacial	0.6071428571428571
+givnish	All nodes	78	Glacial	0.5357142857142857
+givnish	All nodes	78	Interglacial	0.4642857142857143
+givnish	All nodes	79	Glacial	0.4642857142857143
+givnish	All nodes	79	Interglacial	0.5357142857142857
+givnish	All nodes	80	Glacial	0.5357142857142857
+givnish	All nodes	80	Interglacial	0.4642857142857143
+givnish	All nodes	81	Glacial	0.39285714285714285
+givnish	All nodes	81	Interglacial	0.6071428571428571
+givnish	All nodes	82	Glacial	0.5
+givnish	All nodes	82	Interglacial	0.5
+givnish	All nodes	83	Glacial	0.5
+givnish	All nodes	83	Interglacial	0.5
+givnish	All nodes	84	Glacial	0.32142857142857145
+givnish	All nodes	84	Interglacial	0.6785714285714286
+givnish	All nodes	85	Glacial	0.5714285714285714
+givnish	All nodes	85	Interglacial	0.42857142857142855
+givnish	All nodes	86	Glacial	0.5
+givnish	All nodes	86	Interglacial	0.5
+givnish	All nodes	87	Glacial	0.6785714285714286
+givnish	All nodes	87	Interglacial	0.32142857142857145
+givnish	All nodes	88	Glacial	0.6071428571428571
+givnish	All nodes	88	Interglacial	0.39285714285714285
+givnish	All nodes	89	Glacial	0.6071428571428571
+givnish	All nodes	89	Interglacial	0.39285714285714285
+givnish	All nodes	90	Glacial	0.5
+givnish	All nodes	90	Interglacial	0.5
+givnish	All nodes	91	Glacial	0.32142857142857145
+givnish	All nodes	91	Interglacial	0.6785714285714286
+givnish	All nodes	92	Glacial	0.5357142857142857
+givnish	All nodes	92	Interglacial	0.4642857142857143
+givnish	All nodes	93	Glacial	0.5714285714285714
+givnish	All nodes	93	Interglacial	0.42857142857142855
+givnish	All nodes	94	Glacial	0.4642857142857143
+givnish	All nodes	94	Interglacial	0.5357142857142857
+givnish	All nodes	95	Glacial	0.39285714285714285
+givnish	All nodes	95	Interglacial	0.6071428571428571
+givnish	All nodes	96	Glacial	0.6071428571428571
+givnish	All nodes	96	Interglacial	0.39285714285714285
+givnish	All nodes	97	Glacial	0.5
+givnish	All nodes	97	Interglacial	0.5
+givnish	All nodes	98	Glacial	0.42857142857142855
+givnish	All nodes	98	Interglacial	0.5714285714285714
+givnish	All nodes	99	Glacial	0.5
+givnish	All nodes	99	Interglacial	0.5
+givnish	All nodes	100	Glacial	0.35714285714285715
+givnish	All nodes	100	Interglacial	0.6428571428571429
+givnish	Last 1 Ma	1	Glacial	0.3333333333333333
+givnish	Last 1 Ma	1	Interglacial	0.6666666666666666
+givnish	Last 1 Ma	2	Glacial	0.5238095238095238
+givnish	Last 1 Ma	2	Interglacial	0.47619047619047616
+givnish	Last 1 Ma	3	Glacial	0.5882352941176471
+givnish	Last 1 Ma	3	Interglacial	0.4117647058823529
+givnish	Last 1 Ma	4	Glacial	0.55
+givnish	Last 1 Ma	4	Interglacial	0.45
+givnish	Last 1 Ma	5	Glacial	0.3684210526315789
+givnish	Last 1 Ma	5	Interglacial	0.631578947368421
+givnish	Last 1 Ma	6	Glacial	0.391304347826087
+givnish	Last 1 Ma	6	Interglacial	0.6086956521739131
+givnish	Last 1 Ma	7	Glacial	0.2608695652173913
+givnish	Last 1 Ma	7	Interglacial	0.7391304347826086
+givnish	Last 1 Ma	8	Glacial	0.3181818181818182
+givnish	Last 1 Ma	8	Interglacial	0.6818181818181818
+givnish	Last 1 Ma	9	Glacial	0.2608695652173913
+givnish	Last 1 Ma	9	Interglacial	0.7391304347826086
+givnish	Last 1 Ma	10	Glacial	0.4782608695652174
+givnish	Last 1 Ma	10	Interglacial	0.5217391304347826
+givnish	Last 1 Ma	11	Glacial	0.5789473684210527
+givnish	Last 1 Ma	11	Interglacial	0.42105263157894735
+givnish	Last 1 Ma	12	Glacial	0.4090909090909091
+givnish	Last 1 Ma	12	Interglacial	0.5909090909090909
+givnish	Last 1 Ma	13	Glacial	0.38095238095238093
+givnish	Last 1 Ma	13	Interglacial	0.6190476190476191
+givnish	Last 1 Ma	14	Glacial	0.5789473684210527
+givnish	Last 1 Ma	14	Interglacial	0.42105263157894735
+givnish	Last 1 Ma	15	Glacial	0.2631578947368421
+givnish	Last 1 Ma	15	Interglacial	0.7368421052631579
+givnish	Last 1 Ma	16	Glacial	0.3333333333333333
+givnish	Last 1 Ma	16	Interglacial	0.6666666666666666
+givnish	Last 1 Ma	17	Glacial	0.5263157894736842
+givnish	Last 1 Ma	17	Interglacial	0.47368421052631576
+givnish	Last 1 Ma	18	Glacial	0.47619047619047616
+givnish	Last 1 Ma	18	Interglacial	0.5238095238095238
+givnish	Last 1 Ma	19	Glacial	0.21739130434782608
+givnish	Last 1 Ma	19	Interglacial	0.782608695652174
+givnish	Last 1 Ma	20	Glacial	0.45454545454545453
+givnish	Last 1 Ma	20	Interglacial	0.5454545454545454
+givnish	Last 1 Ma	21	Glacial	0.42857142857142855
+givnish	Last 1 Ma	21	Interglacial	0.5714285714285714
+givnish	Last 1 Ma	22	Glacial	0.5555555555555556
+givnish	Last 1 Ma	22	Interglacial	0.4444444444444444
+givnish	Last 1 Ma	23	Glacial	0.32
+givnish	Last 1 Ma	23	Interglacial	0.68
+givnish	Last 1 Ma	24	Glacial	0.6111111111111112
+givnish	Last 1 Ma	24	Interglacial	0.3888888888888889
+givnish	Last 1 Ma	25	Glacial	0.4
+givnish	Last 1 Ma	25	Interglacial	0.6
+givnish	Last 1 Ma	26	Glacial	0.4
+givnish	Last 1 Ma	26	Interglacial	0.6
+givnish	Last 1 Ma	27	Glacial	0.42857142857142855
+givnish	Last 1 Ma	27	Interglacial	0.5714285714285714
+givnish	Last 1 Ma	28	Glacial	0.43478260869565216
+givnish	Last 1 Ma	28	Interglacial	0.5652173913043478
+givnish	Last 1 Ma	29	Glacial	0.2857142857142857
+givnish	Last 1 Ma	29	Interglacial	0.7142857142857143
+givnish	Last 1 Ma	30	Glacial	0.4375
+givnish	Last 1 Ma	30	Interglacial	0.5625
+givnish	Last 1 Ma	31	Glacial	0.5
+givnish	Last 1 Ma	31	Interglacial	0.5
+givnish	Last 1 Ma	32	Glacial	0.6111111111111112
+givnish	Last 1 Ma	32	Interglacial	0.3888888888888889
+givnish	Last 1 Ma	33	Glacial	0.21052631578947367
+givnish	Last 1 Ma	33	Interglacial	0.7894736842105263
+givnish	Last 1 Ma	34	Glacial	0.4
+givnish	Last 1 Ma	34	Interglacial	0.6
+givnish	Last 1 Ma	35	Glacial	0.15384615384615385
+givnish	Last 1 Ma	35	Interglacial	0.8461538461538461
+givnish	Last 1 Ma	36	Glacial	0.4166666666666667
+givnish	Last 1 Ma	36	Interglacial	0.5833333333333334
+givnish	Last 1 Ma	37	Glacial	0.45
+givnish	Last 1 Ma	37	Interglacial	0.55
+givnish	Last 1 Ma	38	Glacial	0.47619047619047616
+givnish	Last 1 Ma	38	Interglacial	0.5238095238095238
+givnish	Last 1 Ma	39	Glacial	0.3888888888888889
+givnish	Last 1 Ma	39	Interglacial	0.6111111111111112
+givnish	Last 1 Ma	40	Glacial	0.3333333333333333
+givnish	Last 1 Ma	40	Interglacial	0.6666666666666666
+givnish	Last 1 Ma	41	Glacial	0.5263157894736842
+givnish	Last 1 Ma	41	Interglacial	0.47368421052631576
+givnish	Last 1 Ma	42	Glacial	0.5217391304347826
+givnish	Last 1 Ma	42	Interglacial	0.4782608695652174
+givnish	Last 1 Ma	43	Glacial	0.5909090909090909
+givnish	Last 1 Ma	43	Interglacial	0.4090909090909091
+givnish	Last 1 Ma	44	Glacial	0.3181818181818182
+givnish	Last 1 Ma	44	Interglacial	0.6818181818181818
+givnish	Last 1 Ma	45	Glacial	0.5263157894736842
+givnish	Last 1 Ma	45	Interglacial	0.47368421052631576
+givnish	Last 1 Ma	46	Glacial	0.5652173913043478
+givnish	Last 1 Ma	46	Interglacial	0.43478260869565216
+givnish	Last 1 Ma	47	Glacial	0.48
+givnish	Last 1 Ma	47	Interglacial	0.52
+givnish	Last 1 Ma	48	Glacial	0.65
+givnish	Last 1 Ma	48	Interglacial	0.35
+givnish	Last 1 Ma	49	Glacial	0.4782608695652174
+givnish	Last 1 Ma	49	Interglacial	0.5217391304347826
+givnish	Last 1 Ma	50	Glacial	0.55
+givnish	Last 1 Ma	50	Interglacial	0.45
+givnish	Last 1 Ma	51	Glacial	0.5263157894736842
+givnish	Last 1 Ma	51	Interglacial	0.47368421052631576
+givnish	Last 1 Ma	52	Glacial	0.4444444444444444
+givnish	Last 1 Ma	52	Interglacial	0.5555555555555556
+givnish	Last 1 Ma	53	Glacial	0.5
+givnish	Last 1 Ma	53	Interglacial	0.5
+givnish	Last 1 Ma	54	Glacial	0.3333333333333333
+givnish	Last 1 Ma	54	Interglacial	0.6666666666666666
+givnish	Last 1 Ma	55	Glacial	0.5
+givnish	Last 1 Ma	55	Interglacial	0.5
+givnish	Last 1 Ma	56	Glacial	0.47619047619047616
+givnish	Last 1 Ma	56	Interglacial	0.5238095238095238
+givnish	Last 1 Ma	57	Glacial	0.5909090909090909
+givnish	Last 1 Ma	57	Interglacial	0.4090909090909091
+givnish	Last 1 Ma	58	Glacial	0.65
+givnish	Last 1 Ma	58	Interglacial	0.35
+givnish	Last 1 Ma	59	Glacial	0.6363636363636364
+givnish	Last 1 Ma	59	Interglacial	0.36363636363636365
+givnish	Last 1 Ma	60	Glacial	0.3888888888888889
+givnish	Last 1 Ma	60	Interglacial	0.6111111111111112
+givnish	Last 1 Ma	61	Glacial	0.5238095238095238
+givnish	Last 1 Ma	61	Interglacial	0.47619047619047616
+givnish	Last 1 Ma	62	Glacial	0.3157894736842105
+givnish	Last 1 Ma	62	Interglacial	0.6842105263157895
+givnish	Last 1 Ma	63	Glacial	0.25
+givnish	Last 1 Ma	63	Interglacial	0.75
+givnish	Last 1 Ma	64	Glacial	0.45
+givnish	Last 1 Ma	64	Interglacial	0.55
+givnish	Last 1 Ma	65	Glacial	0.47368421052631576
+givnish	Last 1 Ma	65	Interglacial	0.5263157894736842
+givnish	Last 1 Ma	66	Glacial	0.4
+givnish	Last 1 Ma	66	Interglacial	0.6
+givnish	Last 1 Ma	67	Glacial	0.45454545454545453
+givnish	Last 1 Ma	67	Interglacial	0.5454545454545454
+givnish	Last 1 Ma	68	Glacial	0.5
+givnish	Last 1 Ma	68	Interglacial	0.5
+givnish	Last 1 Ma	69	Glacial	0.2631578947368421
+givnish	Last 1 Ma	69	Interglacial	0.7368421052631579
+givnish	Last 1 Ma	70	Glacial	0.3
+givnish	Last 1 Ma	70	Interglacial	0.7
+givnish	Last 1 Ma	71	Glacial	0.5238095238095238
+givnish	Last 1 Ma	71	Interglacial	0.47619047619047616
+givnish	Last 1 Ma	72	Glacial	0.38095238095238093
+givnish	Last 1 Ma	72	Interglacial	0.6190476190476191
+givnish	Last 1 Ma	73	Glacial	0.6190476190476191
+givnish	Last 1 Ma	73	Interglacial	0.38095238095238093
+givnish	Last 1 Ma	74	Glacial	0.35
+givnish	Last 1 Ma	74	Interglacial	0.65
+givnish	Last 1 Ma	75	Glacial	0.5
+givnish	Last 1 Ma	75	Interglacial	0.5
+givnish	Last 1 Ma	76	Glacial	0.47058823529411764
+givnish	Last 1 Ma	76	Interglacial	0.5294117647058824
+givnish	Last 1 Ma	77	Glacial	0.5
+givnish	Last 1 Ma	77	Interglacial	0.5
+givnish	Last 1 Ma	78	Glacial	0.3888888888888889
+givnish	Last 1 Ma	78	Interglacial	0.6111111111111112
+givnish	Last 1 Ma	79	Glacial	0.47368421052631576
+givnish	Last 1 Ma	79	Interglacial	0.5263157894736842
+givnish	Last 1 Ma	80	Glacial	0.47058823529411764
+givnish	Last 1 Ma	80	Interglacial	0.5294117647058824
+givnish	Last 1 Ma	81	Glacial	0.3684210526315789
+givnish	Last 1 Ma	81	Interglacial	0.631578947368421
+givnish	Last 1 Ma	82	Glacial	0.45454545454545453
+givnish	Last 1 Ma	82	Interglacial	0.5454545454545454
+givnish	Last 1 Ma	83	Glacial	0.3888888888888889
+givnish	Last 1 Ma	83	Interglacial	0.6111111111111112
+givnish	Last 1 Ma	84	Glacial	0.3333333333333333
+givnish	Last 1 Ma	84	Interglacial	0.6666666666666666
+givnish	Last 1 Ma	85	Glacial	0.5
+givnish	Last 1 Ma	85	Interglacial	0.5
+givnish	Last 1 Ma	86	Glacial	0.45
+givnish	Last 1 Ma	86	Interglacial	0.55
+givnish	Last 1 Ma	87	Glacial	0.6470588235294118
+givnish	Last 1 Ma	87	Interglacial	0.35294117647058826
+givnish	Last 1 Ma	88	Glacial	0.625
+givnish	Last 1 Ma	88	Interglacial	0.375
+givnish	Last 1 Ma	89	Glacial	0.631578947368421
+givnish	Last 1 Ma	89	Interglacial	0.3684210526315789
+givnish	Last 1 Ma	90	Glacial	0.5625
+givnish	Last 1 Ma	90	Interglacial	0.4375
+givnish	Last 1 Ma	91	Glacial	0.3333333333333333
+givnish	Last 1 Ma	91	Interglacial	0.6666666666666666
+givnish	Last 1 Ma	92	Glacial	0.5217391304347826
+givnish	Last 1 Ma	92	Interglacial	0.4782608695652174
+givnish	Last 1 Ma	93	Glacial	0.5263157894736842
+givnish	Last 1 Ma	93	Interglacial	0.47368421052631576
+givnish	Last 1 Ma	94	Glacial	0.42857142857142855
+givnish	Last 1 Ma	94	Interglacial	0.5714285714285714
+givnish	Last 1 Ma	95	Glacial	0.2777777777777778
+givnish	Last 1 Ma	95	Interglacial	0.7222222222222222
+givnish	Last 1 Ma	96	Glacial	0.6470588235294118
+givnish	Last 1 Ma	96	Interglacial	0.35294117647058826
+givnish	Last 1 Ma	97	Glacial	0.5
+givnish	Last 1 Ma	97	Interglacial	0.5
+givnish	Last 1 Ma	98	Glacial	0.6153846153846154
+givnish	Last 1 Ma	98	Interglacial	0.38461538461538464
+givnish	Last 1 Ma	99	Glacial	0.5
+givnish	Last 1 Ma	99	Interglacial	0.5
+givnish	Last 1 Ma	100	Glacial	0.28
+givnish	Last 1 Ma	100	Interglacial	0.72
+givnish	Last 0.5 Ma	1	Glacial	0.4
+givnish	Last 0.5 Ma	1	Interglacial	0.6
+givnish	Last 0.5 Ma	2	Glacial	0.46153846153846156
+givnish	Last 0.5 Ma	2	Interglacial	0.5384615384615384
+givnish	Last 0.5 Ma	3	Glacial	0.5454545454545454
+givnish	Last 0.5 Ma	3	Interglacial	0.45454545454545453
+givnish	Last 0.5 Ma	4	Glacial	0.5384615384615384
+givnish	Last 0.5 Ma	4	Interglacial	0.46153846153846156
+givnish	Last 0.5 Ma	5	Glacial	0.3076923076923077
+givnish	Last 0.5 Ma	5	Interglacial	0.6923076923076923
+givnish	Last 0.5 Ma	6	Glacial	0.2777777777777778
+givnish	Last 0.5 Ma	6	Interglacial	0.7222222222222222
+givnish	Last 0.5 Ma	7	Glacial	0.2631578947368421
+givnish	Last 0.5 Ma	7	Interglacial	0.7368421052631579
+givnish	Last 0.5 Ma	8	Glacial	0.3333333333333333
+givnish	Last 0.5 Ma	8	Interglacial	0.6666666666666666
+givnish	Last 0.5 Ma	9	Glacial	0.2857142857142857
+givnish	Last 0.5 Ma	9	Interglacial	0.7142857142857143
+givnish	Last 0.5 Ma	10	Glacial	0.4
+givnish	Last 0.5 Ma	10	Interglacial	0.6
+givnish	Last 0.5 Ma	11	Glacial	0.5384615384615384
+givnish	Last 0.5 Ma	11	Interglacial	0.46153846153846156
+givnish	Last 0.5 Ma	12	Glacial	0.4117647058823529
+givnish	Last 0.5 Ma	12	Interglacial	0.5882352941176471
+givnish	Last 0.5 Ma	13	Glacial	0.4117647058823529
+givnish	Last 0.5 Ma	13	Interglacial	0.5882352941176471
+givnish	Last 0.5 Ma	14	Glacial	0.5
+givnish	Last 0.5 Ma	14	Interglacial	0.5
+givnish	Last 0.5 Ma	15	Glacial	0.3076923076923077
+givnish	Last 0.5 Ma	15	Interglacial	0.6923076923076923
+givnish	Last 0.5 Ma	16	Glacial	0.4117647058823529
+givnish	Last 0.5 Ma	16	Interglacial	0.5882352941176471
+givnish	Last 0.5 Ma	17	Glacial	0.46153846153846156
+givnish	Last 0.5 Ma	17	Interglacial	0.5384615384615384
+givnish	Last 0.5 Ma	18	Glacial	0.5
+givnish	Last 0.5 Ma	18	Interglacial	0.5
+givnish	Last 0.5 Ma	19	Glacial	0.17647058823529413
+givnish	Last 0.5 Ma	19	Interglacial	0.8235294117647058
+givnish	Last 0.5 Ma	20	Glacial	0.4375
+givnish	Last 0.5 Ma	20	Interglacial	0.5625
+givnish	Last 0.5 Ma	21	Glacial	0.35294117647058826
+givnish	Last 0.5 Ma	21	Interglacial	0.6470588235294118
+givnish	Last 0.5 Ma	22	Glacial	0.75
+givnish	Last 0.5 Ma	22	Interglacial	0.25
+givnish	Last 0.5 Ma	23	Glacial	0.3125
+givnish	Last 0.5 Ma	23	Interglacial	0.6875
+givnish	Last 0.5 Ma	24	Glacial	0.6363636363636364
+givnish	Last 0.5 Ma	24	Interglacial	0.36363636363636365
+givnish	Last 0.5 Ma	25	Glacial	0.38461538461538464
+givnish	Last 0.5 Ma	25	Interglacial	0.6153846153846154
+givnish	Last 0.5 Ma	26	Glacial	0.4117647058823529
+givnish	Last 0.5 Ma	26	Interglacial	0.5882352941176471
+givnish	Last 0.5 Ma	27	Glacial	0.4117647058823529
+givnish	Last 0.5 Ma	27	Interglacial	0.5882352941176471
+givnish	Last 0.5 Ma	28	Glacial	0.35294117647058826
+givnish	Last 0.5 Ma	28	Interglacial	0.6470588235294118
+givnish	Last 0.5 Ma	29	Glacial	0.25
+givnish	Last 0.5 Ma	29	Interglacial	0.75
+givnish	Last 0.5 Ma	30	Glacial	0.45454545454545453
+givnish	Last 0.5 Ma	30	Interglacial	0.5454545454545454
+givnish	Last 0.5 Ma	31	Glacial	0.38461538461538464
+givnish	Last 0.5 Ma	31	Interglacial	0.6153846153846154
+givnish	Last 0.5 Ma	32	Glacial	0.5454545454545454
+givnish	Last 0.5 Ma	32	Interglacial	0.45454545454545453
+givnish	Last 0.5 Ma	33	Glacial	0.0
+givnish	Last 0.5 Ma	33	Interglacial	1.0
+givnish	Last 0.5 Ma	34	Glacial	0.4666666666666667
+givnish	Last 0.5 Ma	34	Interglacial	0.5333333333333333
+givnish	Last 0.5 Ma	35	Glacial	0.14285714285714285
+givnish	Last 0.5 Ma	35	Interglacial	0.8571428571428571
+givnish	Last 0.5 Ma	36	Glacial	0.5384615384615384
+givnish	Last 0.5 Ma	36	Interglacial	0.46153846153846156
+givnish	Last 0.5 Ma	37	Glacial	0.38461538461538464
+givnish	Last 0.5 Ma	37	Interglacial	0.6153846153846154
+givnish	Last 0.5 Ma	38	Glacial	0.4666666666666667
+givnish	Last 0.5 Ma	38	Interglacial	0.5333333333333333
+givnish	Last 0.5 Ma	39	Glacial	0.45454545454545453
+givnish	Last 0.5 Ma	39	Interglacial	0.5454545454545454
+givnish	Last 0.5 Ma	40	Glacial	0.35294117647058826
+givnish	Last 0.5 Ma	40	Interglacial	0.6470588235294118
+givnish	Last 0.5 Ma	41	Glacial	0.6153846153846154
+givnish	Last 0.5 Ma	41	Interglacial	0.38461538461538464
+givnish	Last 0.5 Ma	42	Glacial	0.5555555555555556
+givnish	Last 0.5 Ma	42	Interglacial	0.4444444444444444
+givnish	Last 0.5 Ma	43	Glacial	0.5882352941176471
+givnish	Last 0.5 Ma	43	Interglacial	0.4117647058823529
+givnish	Last 0.5 Ma	44	Glacial	0.3125
+givnish	Last 0.5 Ma	44	Interglacial	0.6875
+givnish	Last 0.5 Ma	45	Glacial	0.5333333333333333
+givnish	Last 0.5 Ma	45	Interglacial	0.4666666666666667
+givnish	Last 0.5 Ma	46	Glacial	0.5625
+givnish	Last 0.5 Ma	46	Interglacial	0.4375
+givnish	Last 0.5 Ma	47	Glacial	0.42105263157894735
+givnish	Last 0.5 Ma	47	Interglacial	0.5789473684210527
+givnish	Last 0.5 Ma	48	Glacial	0.7857142857142857
+givnish	Last 0.5 Ma	48	Interglacial	0.21428571428571427
+givnish	Last 0.5 Ma	49	Glacial	0.38461538461538464
+givnish	Last 0.5 Ma	49	Interglacial	0.6153846153846154
+givnish	Last 0.5 Ma	50	Glacial	0.5333333333333333
+givnish	Last 0.5 Ma	50	Interglacial	0.4666666666666667
+givnish	Last 0.5 Ma	51	Glacial	0.6153846153846154
+givnish	Last 0.5 Ma	51	Interglacial	0.38461538461538464
+givnish	Last 0.5 Ma	52	Glacial	0.46153846153846156
+givnish	Last 0.5 Ma	52	Interglacial	0.5384615384615384
+givnish	Last 0.5 Ma	53	Glacial	0.4666666666666667
+givnish	Last 0.5 Ma	53	Interglacial	0.5333333333333333
+givnish	Last 0.5 Ma	54	Glacial	0.26666666666666666
+givnish	Last 0.5 Ma	54	Interglacial	0.7333333333333333
+givnish	Last 0.5 Ma	55	Glacial	0.47619047619047616
+givnish	Last 0.5 Ma	55	Interglacial	0.5238095238095238
+givnish	Last 0.5 Ma	56	Glacial	0.5
+givnish	Last 0.5 Ma	56	Interglacial	0.5
+givnish	Last 0.5 Ma	57	Glacial	0.625
+givnish	Last 0.5 Ma	57	Interglacial	0.375
+givnish	Last 0.5 Ma	58	Glacial	0.5454545454545454
+givnish	Last 0.5 Ma	58	Interglacial	0.45454545454545453
+givnish	Last 0.5 Ma	59	Glacial	0.625
+givnish	Last 0.5 Ma	59	Interglacial	0.375
+givnish	Last 0.5 Ma	60	Glacial	0.38461538461538464
+givnish	Last 0.5 Ma	60	Interglacial	0.6153846153846154
+givnish	Last 0.5 Ma	61	Glacial	0.6
+givnish	Last 0.5 Ma	61	Interglacial	0.4
+givnish	Last 0.5 Ma	62	Glacial	0.14285714285714285
+givnish	Last 0.5 Ma	62	Interglacial	0.8571428571428571
+givnish	Last 0.5 Ma	63	Glacial	0.1875
+givnish	Last 0.5 Ma	63	Interglacial	0.8125
+givnish	Last 0.5 Ma	64	Glacial	0.38461538461538464
+givnish	Last 0.5 Ma	64	Interglacial	0.6153846153846154
+givnish	Last 0.5 Ma	65	Glacial	0.5454545454545454
+givnish	Last 0.5 Ma	65	Interglacial	0.45454545454545453
+givnish	Last 0.5 Ma	66	Glacial	0.375
+givnish	Last 0.5 Ma	66	Interglacial	0.625
+givnish	Last 0.5 Ma	67	Glacial	0.4
+givnish	Last 0.5 Ma	67	Interglacial	0.6
+givnish	Last 0.5 Ma	68	Glacial	0.5454545454545454
+givnish	Last 0.5 Ma	68	Interglacial	0.45454545454545453
+givnish	Last 0.5 Ma	69	Glacial	0.3125
+givnish	Last 0.5 Ma	69	Interglacial	0.6875
+givnish	Last 0.5 Ma	70	Glacial	0.35714285714285715
+givnish	Last 0.5 Ma	70	Interglacial	0.6428571428571429
+givnish	Last 0.5 Ma	71	Glacial	0.5714285714285714
+givnish	Last 0.5 Ma	71	Interglacial	0.42857142857142855
+givnish	Last 0.5 Ma	72	Glacial	0.35714285714285715
+givnish	Last 0.5 Ma	72	Interglacial	0.6428571428571429
+givnish	Last 0.5 Ma	73	Glacial	0.5333333333333333
+givnish	Last 0.5 Ma	73	Interglacial	0.4666666666666667
+givnish	Last 0.5 Ma	74	Glacial	0.14285714285714285
+givnish	Last 0.5 Ma	74	Interglacial	0.8571428571428571
+givnish	Last 0.5 Ma	75	Glacial	0.3333333333333333
+givnish	Last 0.5 Ma	75	Interglacial	0.6666666666666666
+givnish	Last 0.5 Ma	76	Glacial	0.42857142857142855
+givnish	Last 0.5 Ma	76	Interglacial	0.5714285714285714
+givnish	Last 0.5 Ma	77	Glacial	0.5
+givnish	Last 0.5 Ma	77	Interglacial	0.5
+givnish	Last 0.5 Ma	78	Glacial	0.25
+givnish	Last 0.5 Ma	78	Interglacial	0.75
+givnish	Last 0.5 Ma	79	Glacial	0.4
+givnish	Last 0.5 Ma	79	Interglacial	0.6
+givnish	Last 0.5 Ma	80	Glacial	0.5
+givnish	Last 0.5 Ma	80	Interglacial	0.5
+givnish	Last 0.5 Ma	81	Glacial	0.4
+givnish	Last 0.5 Ma	81	Interglacial	0.6
+givnish	Last 0.5 Ma	82	Glacial	0.46153846153846156
+givnish	Last 0.5 Ma	82	Interglacial	0.5384615384615384
+givnish	Last 0.5 Ma	83	Glacial	0.5555555555555556
+givnish	Last 0.5 Ma	83	Interglacial	0.4444444444444444
+givnish	Last 0.5 Ma	84	Glacial	0.3125
+givnish	Last 0.5 Ma	84	Interglacial	0.6875
+givnish	Last 0.5 Ma	85	Glacial	0.5333333333333333
+givnish	Last 0.5 Ma	85	Interglacial	0.4666666666666667
+givnish	Last 0.5 Ma	86	Glacial	0.5
+givnish	Last 0.5 Ma	86	Interglacial	0.5
+givnish	Last 0.5 Ma	87	Glacial	0.7692307692307693
+givnish	Last 0.5 Ma	87	Interglacial	0.23076923076923078
+givnish	Last 0.5 Ma	88	Glacial	0.5625
+givnish	Last 0.5 Ma	88	Interglacial	0.4375
+givnish	Last 0.5 Ma	89	Glacial	0.6153846153846154
+givnish	Last 0.5 Ma	89	Interglacial	0.38461538461538464
+givnish	Last 0.5 Ma	90	Glacial	0.5454545454545454
+givnish	Last 0.5 Ma	90	Interglacial	0.45454545454545453
+givnish	Last 0.5 Ma	91	Glacial	0.23076923076923078
+givnish	Last 0.5 Ma	91	Interglacial	0.7692307692307693
+givnish	Last 0.5 Ma	92	Glacial	0.5
+givnish	Last 0.5 Ma	92	Interglacial	0.5
+givnish	Last 0.5 Ma	93	Glacial	0.5
+givnish	Last 0.5 Ma	93	Interglacial	0.5
+givnish	Last 0.5 Ma	94	Glacial	0.42857142857142855
+givnish	Last 0.5 Ma	94	Interglacial	0.5714285714285714
+givnish	Last 0.5 Ma	95	Glacial	0.3333333333333333
+givnish	Last 0.5 Ma	95	Interglacial	0.6666666666666666
+givnish	Last 0.5 Ma	96	Glacial	0.6
+givnish	Last 0.5 Ma	96	Interglacial	0.4
+givnish	Last 0.5 Ma	97	Glacial	0.4666666666666667
+givnish	Last 0.5 Ma	97	Interglacial	0.5333333333333333
+givnish	Last 0.5 Ma	98	Glacial	0.625
+givnish	Last 0.5 Ma	98	Interglacial	0.375
+givnish	Last 0.5 Ma	99	Glacial	0.5
+givnish	Last 0.5 Ma	99	Interglacial	0.5
+givnish	Last 0.5 Ma	100	Glacial	0.4375
+givnish	Last 0.5 Ma	100	Interglacial	0.5625
+givnish	Mixed-lineage	1	Glacial	0.75
+givnish	Mixed-lineage	1	Interglacial	0.25
+givnish	Mixed-lineage	2	Glacial	1.0
+givnish	Mixed-lineage	2	Interglacial	0.0
+givnish	Mixed-lineage	3	Glacial	0.0
+givnish	Mixed-lineage	3	Interglacial	1.0
+givnish	Mixed-lineage	4	Glacial	0.3333333333333333
+givnish	Mixed-lineage	4	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	5	Glacial	0.3333333333333333
+givnish	Mixed-lineage	5	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	6	Glacial	0.5
+givnish	Mixed-lineage	6	Interglacial	0.5
+givnish	Mixed-lineage	7	Glacial	0.6666666666666666
+givnish	Mixed-lineage	7	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	8	Glacial	0.6666666666666666
+givnish	Mixed-lineage	8	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	9	Glacial	0.25
+givnish	Mixed-lineage	9	Interglacial	0.75
+givnish	Mixed-lineage	10	Glacial	1.0
+givnish	Mixed-lineage	10	Interglacial	0.0
+givnish	Mixed-lineage	11	Glacial	0.75
+givnish	Mixed-lineage	11	Interglacial	0.25
+givnish	Mixed-lineage	12	Glacial	0.3333333333333333
+givnish	Mixed-lineage	12	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	13	Glacial	0.3333333333333333
+givnish	Mixed-lineage	13	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	14	Glacial	0.25
+givnish	Mixed-lineage	14	Interglacial	0.75
+givnish	Mixed-lineage	15	Glacial	0.3333333333333333
+givnish	Mixed-lineage	15	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	16	Glacial	0.6666666666666666
+givnish	Mixed-lineage	16	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	17	Glacial	0.5
+givnish	Mixed-lineage	17	Interglacial	0.5
+givnish	Mixed-lineage	18	Glacial	1.0
+givnish	Mixed-lineage	18	Interglacial	0.0
+givnish	Mixed-lineage	19	Glacial	0.5
+givnish	Mixed-lineage	19	Interglacial	0.5
+givnish	Mixed-lineage	20	Glacial	0.5
+givnish	Mixed-lineage	20	Interglacial	0.5
+givnish	Mixed-lineage	21	Glacial	0.75
+givnish	Mixed-lineage	21	Interglacial	0.25
+givnish	Mixed-lineage	22	Glacial	0.6666666666666666
+givnish	Mixed-lineage	22	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	23	Glacial	0.2
+givnish	Mixed-lineage	23	Interglacial	0.8
+givnish	Mixed-lineage	24	Glacial	0.5
+givnish	Mixed-lineage	24	Interglacial	0.5
+givnish	Mixed-lineage	25	Glacial	0.5
+givnish	Mixed-lineage	25	Interglacial	0.5
+givnish	Mixed-lineage	26	Glacial	0.0
+givnish	Mixed-lineage	26	Interglacial	1.0
+givnish	Mixed-lineage	27	Glacial	0.3333333333333333
+givnish	Mixed-lineage	27	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	28	Glacial	0.3333333333333333
+givnish	Mixed-lineage	28	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	29	Glacial	0.5
+givnish	Mixed-lineage	29	Interglacial	0.5
+givnish	Mixed-lineage	30	Glacial	0.6666666666666666
+givnish	Mixed-lineage	30	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	31	Glacial	0.5
+givnish	Mixed-lineage	31	Interglacial	0.5
+givnish	Mixed-lineage	32	Glacial	0.5
+givnish	Mixed-lineage	32	Interglacial	0.5
+givnish	Mixed-lineage	33	Glacial	0.3333333333333333
+givnish	Mixed-lineage	33	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	34	Glacial	0.6666666666666666
+givnish	Mixed-lineage	34	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	35	Glacial	0.5
+givnish	Mixed-lineage	35	Interglacial	0.5
+givnish	Mixed-lineage	36	Glacial	0.5
+givnish	Mixed-lineage	36	Interglacial	0.5
+givnish	Mixed-lineage	37	Glacial	0.25
+givnish	Mixed-lineage	37	Interglacial	0.75
+givnish	Mixed-lineage	38	Glacial	0.6666666666666666
+givnish	Mixed-lineage	38	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	39	Glacial	0.3333333333333333
+givnish	Mixed-lineage	39	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	40	Glacial	0.2
+givnish	Mixed-lineage	40	Interglacial	0.8
+givnish	Mixed-lineage	41	Glacial	0.75
+givnish	Mixed-lineage	41	Interglacial	0.25
+givnish	Mixed-lineage	42	Glacial	1.0
+givnish	Mixed-lineage	42	Interglacial	0.0
+givnish	Mixed-lineage	43	Glacial	0.5
+givnish	Mixed-lineage	43	Interglacial	0.5
+givnish	Mixed-lineage	44	Glacial	0.0
+givnish	Mixed-lineage	44	Interglacial	1.0
+givnish	Mixed-lineage	45	Glacial	0.5
+givnish	Mixed-lineage	45	Interglacial	0.5
+givnish	Mixed-lineage	46	Glacial	0.75
+givnish	Mixed-lineage	46	Interglacial	0.25
+givnish	Mixed-lineage	47	Glacial	0.3333333333333333
+givnish	Mixed-lineage	47	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	48	Glacial	1.0
+givnish	Mixed-lineage	48	Interglacial	0.0
+givnish	Mixed-lineage	49	Glacial	0.0
+givnish	Mixed-lineage	49	Interglacial	1.0
+givnish	Mixed-lineage	50	Glacial	0.5
+givnish	Mixed-lineage	50	Interglacial	0.5
+givnish	Mixed-lineage	51	Glacial	0.5
+givnish	Mixed-lineage	51	Interglacial	0.5
+givnish	Mixed-lineage	52	Glacial	0.5
+givnish	Mixed-lineage	52	Interglacial	0.5
+givnish	Mixed-lineage	53	Glacial	0.25
+givnish	Mixed-lineage	53	Interglacial	0.75
+givnish	Mixed-lineage	54	Glacial	0.75
+givnish	Mixed-lineage	54	Interglacial	0.25
+givnish	Mixed-lineage	55	Glacial	0.25
+givnish	Mixed-lineage	55	Interglacial	0.75
+givnish	Mixed-lineage	56	Glacial	0.25
+givnish	Mixed-lineage	56	Interglacial	0.75
+givnish	Mixed-lineage	57	Glacial	0.4
+givnish	Mixed-lineage	57	Interglacial	0.6
+givnish	Mixed-lineage	58	Glacial	0.75
+givnish	Mixed-lineage	58	Interglacial	0.25
+givnish	Mixed-lineage	59	Glacial	0.25
+givnish	Mixed-lineage	59	Interglacial	0.75
+givnish	Mixed-lineage	60	Glacial	0.6666666666666666
+givnish	Mixed-lineage	60	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	61	Glacial	0.6666666666666666
+givnish	Mixed-lineage	61	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	62	Glacial	0.3333333333333333
+givnish	Mixed-lineage	62	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	63	Glacial	0.5
+givnish	Mixed-lineage	63	Interglacial	0.5
+givnish	Mixed-lineage	64	Glacial	0.3333333333333333
+givnish	Mixed-lineage	64	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	65	Glacial	0.6666666666666666
+givnish	Mixed-lineage	65	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	66	Glacial	0.5
+givnish	Mixed-lineage	66	Interglacial	0.5
+givnish	Mixed-lineage	67	Glacial	0.6666666666666666
+givnish	Mixed-lineage	67	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	68	Glacial	0.0
+givnish	Mixed-lineage	68	Interglacial	1.0
+givnish	Mixed-lineage	69	Glacial	0.5
+givnish	Mixed-lineage	69	Interglacial	0.5
+givnish	Mixed-lineage	70	Glacial	0.5
+givnish	Mixed-lineage	70	Interglacial	0.5
+givnish	Mixed-lineage	71	Glacial	0.6
+givnish	Mixed-lineage	71	Interglacial	0.4
+givnish	Mixed-lineage	72	Glacial	0.3333333333333333
+givnish	Mixed-lineage	72	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	73	Glacial	0.6666666666666666
+givnish	Mixed-lineage	73	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	74	Glacial	0.6666666666666666
+givnish	Mixed-lineage	74	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	75	Glacial	0.3333333333333333
+givnish	Mixed-lineage	75	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	76	Glacial	0.3333333333333333
+givnish	Mixed-lineage	76	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	77	Glacial	0.25
+givnish	Mixed-lineage	77	Interglacial	0.75
+givnish	Mixed-lineage	78	Glacial	1.0
+givnish	Mixed-lineage	78	Interglacial	0.0
+givnish	Mixed-lineage	79	Glacial	0.25
+givnish	Mixed-lineage	79	Interglacial	0.75
+givnish	Mixed-lineage	80	Glacial	0.75
+givnish	Mixed-lineage	80	Interglacial	0.25
+givnish	Mixed-lineage	81	Glacial	0.4
+givnish	Mixed-lineage	81	Interglacial	0.6
+givnish	Mixed-lineage	82	Glacial	0.75
+givnish	Mixed-lineage	82	Interglacial	0.25
+givnish	Mixed-lineage	83	Glacial	0.75
+givnish	Mixed-lineage	83	Interglacial	0.25
+givnish	Mixed-lineage	84	Glacial	0.3333333333333333
+givnish	Mixed-lineage	84	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	85	Glacial	0.75
+givnish	Mixed-lineage	85	Interglacial	0.25
+givnish	Mixed-lineage	86	Glacial	0.5
+givnish	Mixed-lineage	86	Interglacial	0.5
+givnish	Mixed-lineage	87	Glacial	1.0
+givnish	Mixed-lineage	87	Interglacial	0.0
+givnish	Mixed-lineage	88	Glacial	0.5
+givnish	Mixed-lineage	88	Interglacial	0.5
+givnish	Mixed-lineage	89	Glacial	1.0
+givnish	Mixed-lineage	89	Interglacial	0.0
+givnish	Mixed-lineage	90	Glacial	0.25
+givnish	Mixed-lineage	90	Interglacial	0.75
+givnish	Mixed-lineage	91	Glacial	0.25
+givnish	Mixed-lineage	91	Interglacial	0.75
+givnish	Mixed-lineage	92	Glacial	0.3333333333333333
+givnish	Mixed-lineage	92	Interglacial	0.6666666666666666
+givnish	Mixed-lineage	93	Glacial	0.6666666666666666
+givnish	Mixed-lineage	93	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	94	Glacial	0.5
+givnish	Mixed-lineage	94	Interglacial	0.5
+givnish	Mixed-lineage	95	Glacial	0.4
+givnish	Mixed-lineage	95	Interglacial	0.6
+givnish	Mixed-lineage	96	Glacial	0.5
+givnish	Mixed-lineage	96	Interglacial	0.5
+givnish	Mixed-lineage	97	Glacial	0.6
+givnish	Mixed-lineage	97	Interglacial	0.4
+givnish	Mixed-lineage	98	Glacial	0.25
+givnish	Mixed-lineage	98	Interglacial	0.75
+givnish	Mixed-lineage	99	Glacial	0.6666666666666666
+givnish	Mixed-lineage	99	Interglacial	0.3333333333333333
+givnish	Mixed-lineage	100	Glacial	0.75
+givnish	Mixed-lineage	100	Interglacial	0.25
+givnish	PAM-internal	1	Glacial	0.3
+givnish	PAM-internal	1	Interglacial	0.7
+givnish	PAM-internal	2	Glacial	0.5
+givnish	PAM-internal	2	Interglacial	0.5
+givnish	PAM-internal	3	Glacial	0.4
+givnish	PAM-internal	3	Interglacial	0.6
+givnish	PAM-internal	4	Glacial	0.5
+givnish	PAM-internal	4	Interglacial	0.5
+givnish	PAM-internal	5	Glacial	0.4
+givnish	PAM-internal	5	Interglacial	0.6
+givnish	PAM-internal	6	Glacial	0.3
+givnish	PAM-internal	6	Interglacial	0.7
+givnish	PAM-internal	7	Glacial	0.1
+givnish	PAM-internal	7	Interglacial	0.9
+givnish	PAM-internal	8	Glacial	0.5
+givnish	PAM-internal	8	Interglacial	0.5
+givnish	PAM-internal	9	Glacial	0.2
+givnish	PAM-internal	9	Interglacial	0.8
+givnish	PAM-internal	10	Glacial	0.3
+givnish	PAM-internal	10	Interglacial	0.7
+givnish	PAM-internal	11	Glacial	0.4
+givnish	PAM-internal	11	Interglacial	0.6
+givnish	PAM-internal	12	Glacial	0.5
+givnish	PAM-internal	12	Interglacial	0.5
+givnish	PAM-internal	13	Glacial	0.5
+givnish	PAM-internal	13	Interglacial	0.5
+givnish	PAM-internal	14	Glacial	0.6
+givnish	PAM-internal	14	Interglacial	0.4
+givnish	PAM-internal	15	Glacial	0.2
+givnish	PAM-internal	15	Interglacial	0.8
+givnish	PAM-internal	16	Glacial	0.3
+givnish	PAM-internal	16	Interglacial	0.7
+givnish	PAM-internal	17	Glacial	0.5
+givnish	PAM-internal	17	Interglacial	0.5
+givnish	PAM-internal	18	Glacial	0.4
+givnish	PAM-internal	18	Interglacial	0.6
+givnish	PAM-internal	19	Glacial	0.2
+givnish	PAM-internal	19	Interglacial	0.8
+givnish	PAM-internal	20	Glacial	0.4
+givnish	PAM-internal	20	Interglacial	0.6
+givnish	PAM-internal	21	Glacial	0.5
+givnish	PAM-internal	21	Interglacial	0.5
+givnish	PAM-internal	22	Glacial	0.6
+givnish	PAM-internal	22	Interglacial	0.4
+givnish	PAM-internal	23	Glacial	0.2
+givnish	PAM-internal	23	Interglacial	0.8
+givnish	PAM-internal	24	Glacial	0.9
+givnish	PAM-internal	24	Interglacial	0.1
+givnish	PAM-internal	25	Glacial	0.1
+givnish	PAM-internal	25	Interglacial	0.9
+givnish	PAM-internal	26	Glacial	0.4
+givnish	PAM-internal	26	Interglacial	0.6
+givnish	PAM-internal	27	Glacial	0.5
+givnish	PAM-internal	27	Interglacial	0.5
+givnish	PAM-internal	28	Glacial	0.5
+givnish	PAM-internal	28	Interglacial	0.5
+givnish	PAM-internal	29	Glacial	0.3
+givnish	PAM-internal	29	Interglacial	0.7
+givnish	PAM-internal	30	Glacial	0.4
+givnish	PAM-internal	30	Interglacial	0.6
+givnish	PAM-internal	31	Glacial	0.4
+givnish	PAM-internal	31	Interglacial	0.6
+givnish	PAM-internal	32	Glacial	0.5
+givnish	PAM-internal	32	Interglacial	0.5
+givnish	PAM-internal	33	Glacial	0.1
+givnish	PAM-internal	33	Interglacial	0.9
+givnish	PAM-internal	34	Glacial	0.5
+givnish	PAM-internal	34	Interglacial	0.5
+givnish	PAM-internal	35	Glacial	0.2
+givnish	PAM-internal	35	Interglacial	0.8
+givnish	PAM-internal	36	Glacial	0.5
+givnish	PAM-internal	36	Interglacial	0.5
+givnish	PAM-internal	37	Glacial	0.4
+givnish	PAM-internal	37	Interglacial	0.6
+givnish	PAM-internal	38	Glacial	0.7
+givnish	PAM-internal	38	Interglacial	0.3
+givnish	PAM-internal	39	Glacial	0.5
+givnish	PAM-internal	39	Interglacial	0.5
+givnish	PAM-internal	40	Glacial	0.2
+givnish	PAM-internal	40	Interglacial	0.8
+givnish	PAM-internal	41	Glacial	0.5
+givnish	PAM-internal	41	Interglacial	0.5
+givnish	PAM-internal	42	Glacial	0.5
+givnish	PAM-internal	42	Interglacial	0.5
+givnish	PAM-internal	43	Glacial	0.6
+givnish	PAM-internal	43	Interglacial	0.4
+givnish	PAM-internal	44	Glacial	0.5
+givnish	PAM-internal	44	Interglacial	0.5
+givnish	PAM-internal	45	Glacial	0.4
+givnish	PAM-internal	45	Interglacial	0.6
+givnish	PAM-internal	46	Glacial	0.6
+givnish	PAM-internal	46	Interglacial	0.4
+givnish	PAM-internal	47	Glacial	0.3
+givnish	PAM-internal	47	Interglacial	0.7
+givnish	PAM-internal	48	Glacial	0.7
+givnish	PAM-internal	48	Interglacial	0.3
+givnish	PAM-internal	49	Glacial	0.5
+givnish	PAM-internal	49	Interglacial	0.5
+givnish	PAM-internal	50	Glacial	0.7
+givnish	PAM-internal	50	Interglacial	0.3
+givnish	PAM-internal	51	Glacial	0.6
+givnish	PAM-internal	51	Interglacial	0.4
+givnish	PAM-internal	52	Glacial	0.2
+givnish	PAM-internal	52	Interglacial	0.8
+givnish	PAM-internal	53	Glacial	0.5
+givnish	PAM-internal	53	Interglacial	0.5
+givnish	PAM-internal	54	Glacial	0.3
+givnish	PAM-internal	54	Interglacial	0.7
+givnish	PAM-internal	55	Glacial	0.6
+givnish	PAM-internal	55	Interglacial	0.4
+givnish	PAM-internal	56	Glacial	0.5
+givnish	PAM-internal	56	Interglacial	0.5
+givnish	PAM-internal	57	Glacial	0.4
+givnish	PAM-internal	57	Interglacial	0.6
+givnish	PAM-internal	58	Glacial	0.5
+givnish	PAM-internal	58	Interglacial	0.5
+givnish	PAM-internal	59	Glacial	0.5
+givnish	PAM-internal	59	Interglacial	0.5
+givnish	PAM-internal	60	Glacial	0.4
+givnish	PAM-internal	60	Interglacial	0.6
+givnish	PAM-internal	61	Glacial	0.6
+givnish	PAM-internal	61	Interglacial	0.4
+givnish	PAM-internal	62	Glacial	0.4
+givnish	PAM-internal	62	Interglacial	0.6
+givnish	PAM-internal	63	Glacial	0.1
+givnish	PAM-internal	63	Interglacial	0.9
+givnish	PAM-internal	64	Glacial	0.5
+givnish	PAM-internal	64	Interglacial	0.5
+givnish	PAM-internal	65	Glacial	0.4
+givnish	PAM-internal	65	Interglacial	0.6
+givnish	PAM-internal	66	Glacial	0.4
+givnish	PAM-internal	66	Interglacial	0.6
+givnish	PAM-internal	67	Glacial	0.4
+givnish	PAM-internal	67	Interglacial	0.6
+givnish	PAM-internal	68	Glacial	0.6
+givnish	PAM-internal	68	Interglacial	0.4
+givnish	PAM-internal	69	Glacial	0.2
+givnish	PAM-internal	69	Interglacial	0.8
+givnish	PAM-internal	70	Glacial	0.3
+givnish	PAM-internal	70	Interglacial	0.7
+givnish	PAM-internal	71	Glacial	0.6
+givnish	PAM-internal	71	Interglacial	0.4
+givnish	PAM-internal	72	Glacial	0.3
+givnish	PAM-internal	72	Interglacial	0.7
+givnish	PAM-internal	73	Glacial	0.3
+givnish	PAM-internal	73	Interglacial	0.7
+givnish	PAM-internal	74	Glacial	0.3
+givnish	PAM-internal	74	Interglacial	0.7
+givnish	PAM-internal	75	Glacial	0.3
+givnish	PAM-internal	75	Interglacial	0.7
+givnish	PAM-internal	76	Glacial	0.4
+givnish	PAM-internal	76	Interglacial	0.6
+givnish	PAM-internal	77	Glacial	0.1
+givnish	PAM-internal	77	Interglacial	0.9
+givnish	PAM-internal	78	Glacial	0.4
+givnish	PAM-internal	78	Interglacial	0.6
+givnish	PAM-internal	79	Glacial	0.4
+givnish	PAM-internal	79	Interglacial	0.6
+givnish	PAM-internal	80	Glacial	0.5
+givnish	PAM-internal	80	Interglacial	0.5
+givnish	PAM-internal	81	Glacial	0.5
+givnish	PAM-internal	81	Interglacial	0.5
+givnish	PAM-internal	82	Glacial	0.4
+givnish	PAM-internal	82	Interglacial	0.6
+givnish	PAM-internal	83	Glacial	0.3
+givnish	PAM-internal	83	Interglacial	0.7
+givnish	PAM-internal	84	Glacial	0.5
+givnish	PAM-internal	84	Interglacial	0.5
+givnish	PAM-internal	85	Glacial	0.5
+givnish	PAM-internal	85	Interglacial	0.5
+givnish	PAM-internal	86	Glacial	0.5
+givnish	PAM-internal	86	Interglacial	0.5
+givnish	PAM-internal	87	Glacial	0.5
+givnish	PAM-internal	87	Interglacial	0.5
+givnish	PAM-internal	88	Glacial	0.8
+givnish	PAM-internal	88	Interglacial	0.2
+givnish	PAM-internal	89	Glacial	0.4
+givnish	PAM-internal	89	Interglacial	0.6
+givnish	PAM-internal	90	Glacial	0.6
+givnish	PAM-internal	90	Interglacial	0.4
+givnish	PAM-internal	91	Glacial	0.4
+givnish	PAM-internal	91	Interglacial	0.6
+givnish	PAM-internal	92	Glacial	0.6
+givnish	PAM-internal	92	Interglacial	0.4
+givnish	PAM-internal	93	Glacial	0.7
+givnish	PAM-internal	93	Interglacial	0.3
+givnish	PAM-internal	94	Glacial	0.8
+givnish	PAM-internal	94	Interglacial	0.2
+givnish	PAM-internal	95	Glacial	0.3
+givnish	PAM-internal	95	Interglacial	0.7
+givnish	PAM-internal	96	Glacial	0.8
+givnish	PAM-internal	96	Interglacial	0.2
+givnish	PAM-internal	97	Glacial	0.4
+givnish	PAM-internal	97	Interglacial	0.6
+givnish	PAM-internal	98	Glacial	0.5
+givnish	PAM-internal	98	Interglacial	0.5
+givnish	PAM-internal	99	Glacial	0.8
+givnish	PAM-internal	99	Interglacial	0.2
+givnish	PAM-internal	100	Glacial	0.5
+givnish	PAM-internal	100	Interglacial	0.5
+givnish	PAP_PSA-internal	1	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	1	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	2	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	2	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	3	Glacial	0.6
+givnish	PAP_PSA-internal	3	Interglacial	0.4
+givnish	PAP_PSA-internal	4	Glacial	0.6
+givnish	PAP_PSA-internal	4	Interglacial	0.4
+givnish	PAP_PSA-internal	5	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	5	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	6	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	6	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	7	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	7	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	8	Glacial	0.13333333333333333
+givnish	PAP_PSA-internal	8	Interglacial	0.8666666666666667
+givnish	PAP_PSA-internal	9	Glacial	0.35714285714285715
+givnish	PAP_PSA-internal	9	Interglacial	0.6428571428571429
+givnish	PAP_PSA-internal	10	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	10	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	11	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	11	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	12	Glacial	0.4
+givnish	PAP_PSA-internal	12	Interglacial	0.6
+givnish	PAP_PSA-internal	13	Glacial	0.26666666666666666
+givnish	PAP_PSA-internal	13	Interglacial	0.7333333333333333
+givnish	PAP_PSA-internal	14	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	14	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	15	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	15	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	16	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	16	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	17	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	17	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	18	Glacial	0.5
+givnish	PAP_PSA-internal	18	Interglacial	0.5
+givnish	PAP_PSA-internal	19	Glacial	0.21428571428571427
+givnish	PAP_PSA-internal	19	Interglacial	0.7857142857142857
+givnish	PAP_PSA-internal	20	Glacial	0.5625
+givnish	PAP_PSA-internal	20	Interglacial	0.4375
+givnish	PAP_PSA-internal	21	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	21	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	22	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	22	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	23	Glacial	0.5384615384615384
+givnish	PAP_PSA-internal	23	Interglacial	0.46153846153846156
+givnish	PAP_PSA-internal	24	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	24	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	25	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	25	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	26	Glacial	0.5
+givnish	PAP_PSA-internal	26	Interglacial	0.5
+givnish	PAP_PSA-internal	27	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	27	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	28	Glacial	0.4666666666666667
+givnish	PAP_PSA-internal	28	Interglacial	0.5333333333333333
+givnish	PAP_PSA-internal	29	Glacial	0.25
+givnish	PAP_PSA-internal	29	Interglacial	0.75
+givnish	PAP_PSA-internal	30	Glacial	0.6
+givnish	PAP_PSA-internal	30	Interglacial	0.4
+givnish	PAP_PSA-internal	31	Glacial	0.5714285714285714
+givnish	PAP_PSA-internal	31	Interglacial	0.42857142857142855
+givnish	PAP_PSA-internal	32	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	32	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	33	Glacial	0.4
+givnish	PAP_PSA-internal	33	Interglacial	0.6
+givnish	PAP_PSA-internal	34	Glacial	0.4
+givnish	PAP_PSA-internal	34	Interglacial	0.6
+givnish	PAP_PSA-internal	35	Glacial	0.35714285714285715
+givnish	PAP_PSA-internal	35	Interglacial	0.6428571428571429
+givnish	PAP_PSA-internal	36	Glacial	0.35714285714285715
+givnish	PAP_PSA-internal	36	Interglacial	0.6428571428571429
+givnish	PAP_PSA-internal	37	Glacial	0.5
+givnish	PAP_PSA-internal	37	Interglacial	0.5
+givnish	PAP_PSA-internal	38	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	38	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	39	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	39	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	40	Glacial	0.46153846153846156
+givnish	PAP_PSA-internal	40	Interglacial	0.5384615384615384
+givnish	PAP_PSA-internal	41	Glacial	0.5
+givnish	PAP_PSA-internal	41	Interglacial	0.5
+givnish	PAP_PSA-internal	42	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	42	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	43	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	43	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	44	Glacial	0.26666666666666666
+givnish	PAP_PSA-internal	44	Interglacial	0.7333333333333333
+givnish	PAP_PSA-internal	45	Glacial	0.7142857142857143
+givnish	PAP_PSA-internal	45	Interglacial	0.2857142857142857
+givnish	PAP_PSA-internal	46	Glacial	0.5714285714285714
+givnish	PAP_PSA-internal	46	Interglacial	0.42857142857142855
+givnish	PAP_PSA-internal	47	Glacial	0.6
+givnish	PAP_PSA-internal	47	Interglacial	0.4
+givnish	PAP_PSA-internal	48	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	48	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	49	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	49	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	50	Glacial	0.375
+givnish	PAP_PSA-internal	50	Interglacial	0.625
+givnish	PAP_PSA-internal	51	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	51	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	52	Glacial	0.7142857142857143
+givnish	PAP_PSA-internal	52	Interglacial	0.2857142857142857
+givnish	PAP_PSA-internal	53	Glacial	0.5
+givnish	PAP_PSA-internal	53	Interglacial	0.5
+givnish	PAP_PSA-internal	54	Glacial	0.35714285714285715
+givnish	PAP_PSA-internal	54	Interglacial	0.6428571428571429
+givnish	PAP_PSA-internal	55	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	55	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	56	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	56	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	57	Glacial	0.6923076923076923
+givnish	PAP_PSA-internal	57	Interglacial	0.3076923076923077
+givnish	PAP_PSA-internal	58	Glacial	0.8571428571428571
+givnish	PAP_PSA-internal	58	Interglacial	0.14285714285714285
+givnish	PAP_PSA-internal	59	Glacial	0.5714285714285714
+givnish	PAP_PSA-internal	59	Interglacial	0.42857142857142855
+givnish	PAP_PSA-internal	60	Glacial	0.26666666666666666
+givnish	PAP_PSA-internal	60	Interglacial	0.7333333333333333
+givnish	PAP_PSA-internal	61	Glacial	0.4666666666666667
+givnish	PAP_PSA-internal	61	Interglacial	0.5333333333333333
+givnish	PAP_PSA-internal	62	Glacial	0.26666666666666666
+givnish	PAP_PSA-internal	62	Interglacial	0.7333333333333333
+givnish	PAP_PSA-internal	63	Glacial	0.35714285714285715
+givnish	PAP_PSA-internal	63	Interglacial	0.6428571428571429
+givnish	PAP_PSA-internal	64	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	64	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	65	Glacial	0.4666666666666667
+givnish	PAP_PSA-internal	65	Interglacial	0.5333333333333333
+givnish	PAP_PSA-internal	66	Glacial	0.5
+givnish	PAP_PSA-internal	66	Interglacial	0.5
+givnish	PAP_PSA-internal	67	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	67	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	68	Glacial	0.4
+givnish	PAP_PSA-internal	68	Interglacial	0.6
+givnish	PAP_PSA-internal	69	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	69	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	70	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	70	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	71	Glacial	0.46153846153846156
+givnish	PAP_PSA-internal	71	Interglacial	0.5384615384615384
+givnish	PAP_PSA-internal	72	Glacial	0.4
+givnish	PAP_PSA-internal	72	Interglacial	0.6
+givnish	PAP_PSA-internal	73	Glacial	0.7333333333333333
+givnish	PAP_PSA-internal	73	Interglacial	0.26666666666666666
+givnish	PAP_PSA-internal	74	Glacial	0.3333333333333333
+givnish	PAP_PSA-internal	74	Interglacial	0.6666666666666666
+givnish	PAP_PSA-internal	75	Glacial	0.6666666666666666
+givnish	PAP_PSA-internal	75	Interglacial	0.3333333333333333
+givnish	PAP_PSA-internal	76	Glacial	0.6
+givnish	PAP_PSA-internal	76	Interglacial	0.4
+givnish	PAP_PSA-internal	77	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	77	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	78	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	78	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	79	Glacial	0.5714285714285714
+givnish	PAP_PSA-internal	79	Interglacial	0.42857142857142855
+givnish	PAP_PSA-internal	80	Glacial	0.5
+givnish	PAP_PSA-internal	80	Interglacial	0.5
+givnish	PAP_PSA-internal	81	Glacial	0.3076923076923077
+givnish	PAP_PSA-internal	81	Interglacial	0.6923076923076923
+givnish	PAP_PSA-internal	82	Glacial	0.5
+givnish	PAP_PSA-internal	82	Interglacial	0.5
+givnish	PAP_PSA-internal	83	Glacial	0.5714285714285714
+givnish	PAP_PSA-internal	83	Interglacial	0.42857142857142855
+givnish	PAP_PSA-internal	84	Glacial	0.2
+givnish	PAP_PSA-internal	84	Interglacial	0.8
+givnish	PAP_PSA-internal	85	Glacial	0.5714285714285714
+givnish	PAP_PSA-internal	85	Interglacial	0.42857142857142855
+givnish	PAP_PSA-internal	86	Glacial	0.5
+givnish	PAP_PSA-internal	86	Interglacial	0.5
+givnish	PAP_PSA-internal	87	Glacial	0.7142857142857143
+givnish	PAP_PSA-internal	87	Interglacial	0.2857142857142857
+givnish	PAP_PSA-internal	88	Glacial	0.5
+givnish	PAP_PSA-internal	88	Interglacial	0.5
+givnish	PAP_PSA-internal	89	Glacial	0.6428571428571429
+givnish	PAP_PSA-internal	89	Interglacial	0.35714285714285715
+givnish	PAP_PSA-internal	90	Glacial	0.5
+givnish	PAP_PSA-internal	90	Interglacial	0.5
+givnish	PAP_PSA-internal	91	Glacial	0.2857142857142857
+givnish	PAP_PSA-internal	91	Interglacial	0.7142857142857143
+givnish	PAP_PSA-internal	92	Glacial	0.5333333333333333
+givnish	PAP_PSA-internal	92	Interglacial	0.4666666666666667
+givnish	PAP_PSA-internal	93	Glacial	0.4666666666666667
+givnish	PAP_PSA-internal	93	Interglacial	0.5333333333333333
+givnish	PAP_PSA-internal	94	Glacial	0.25
+givnish	PAP_PSA-internal	94	Interglacial	0.75
+givnish	PAP_PSA-internal	95	Glacial	0.46153846153846156
+givnish	PAP_PSA-internal	95	Interglacial	0.5384615384615384
+givnish	PAP_PSA-internal	96	Glacial	0.5
+givnish	PAP_PSA-internal	96	Interglacial	0.5
+givnish	PAP_PSA-internal	97	Glacial	0.5384615384615384
+givnish	PAP_PSA-internal	97	Interglacial	0.46153846153846156
+givnish	PAP_PSA-internal	98	Glacial	0.42857142857142855
+givnish	PAP_PSA-internal	98	Interglacial	0.5714285714285714
+givnish	PAP_PSA-internal	99	Glacial	0.26666666666666666
+givnish	PAP_PSA-internal	99	Interglacial	0.7333333333333333
+givnish	PAP_PSA-internal	100	Glacial	0.14285714285714285
+givnish	PAP_PSA-internal	100	Interglacial	0.8571428571428571

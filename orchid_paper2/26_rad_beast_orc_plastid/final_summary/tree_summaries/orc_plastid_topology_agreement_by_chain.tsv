@@ -1,0 +1,13 @@
+scenario	chain_a	chain_b	majority_clades_a	majority_clades_b	majority_clade_jaccard
+zhang	1	2	5	5	1.0
+zhang	1	3	5	5	1.0
+zhang	1	4	5	5	1.0
+zhang	2	3	5	5	1.0
+zhang	2	4	5	5	1.0
+zhang	3	4	5	5	1.0
+givnish	1	2	5	5	1.0
+givnish	1	3	5	5	1.0
+givnish	1	4	5	5	1.0
+givnish	2	3	5	5	1.0
+givnish	2	4	5	5	1.0
+givnish	3	4	5	5	1.0

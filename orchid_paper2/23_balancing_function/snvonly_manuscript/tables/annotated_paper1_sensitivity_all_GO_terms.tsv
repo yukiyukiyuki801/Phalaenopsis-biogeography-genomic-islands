@@ -1,0 +1,267 @@
+background	source	term_id	term_name	adjusted_p_value	significant	intersection_size	query_size	term_size	effective_domain_size	intersection_ensg_ids
+annotated_paper1_sensitivity	GO:MF	GO:0008320	protein transmembrane transporter activity	0.07946934652024447	False	1	9	34	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0015450	protein-transporting ATPase activity	0.07946934652024447	False	1	9	23	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0016615	malate dehydrogenase activity	0.07946934652024447	False	1	9	15	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0016464	chloroplast protein-transporting ATPase activity	0.07946934652024447	False	1	9	10	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0022884	macromolecule transmembrane transporter activity	0.07946934652024447	False	1	9	34	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0030060	L-malate dehydrogenase (NAD+) activity	0.07946934652024447	False	1	9	9	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0030983	mismatched DNA binding	0.07946934652024447	False	1	9	13	22878	AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0016896	RNA exonuclease activity, producing 5'-phosphomonoesters	0.07946934652024447	False	1	9	39	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0140664	ATP-dependent DNA damage sensor activity	0.07946934652024447	False	1	9	24	22878	AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0140318	protein transporter activity	0.07946934652024447	False	1	9	35	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0140612	DNA damage sensor activity	0.07946934652024447	False	1	9	25	22878	AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0000175	3'-5'-RNA exonuclease activity	0.07946934652024447	False	1	9	36	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0004532	RNA exonuclease activity	0.07946934652024447	False	1	9	39	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0004535	poly(A)-specific ribonuclease activity	0.07946934652024447	False	1	9	19	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0140299	molecular sensor activity	0.0798350377959306	False	1	9	42	22878	AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0008408	3'-5' exonuclease activity	0.10197075373746971	False	1	9	61	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0003755	peptidyl-prolyl cis-trans isomerase activity	0.10197075373746971	False	1	9	61	22878	AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0016859	cis-trans isomerase activity	0.10254921648458273	False	1	9	65	22878	AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0004527	exonuclease activity	0.1324674968285564	False	1	9	89	22878	AT5G11350
+annotated_paper1_sensitivity	GO:BP	GO:0007165	signal transduction	0.13468366516287744	False	3	6	1750	21844	AT1G79130;AT2G22660;AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0051716	cellular response to stimulus	0.13468366516287744	False	4	6	2898	21844	AT1G79130;AT2G22660;AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0006298	mismatch repair	0.13468366516287744	False	1	6	14	21844	AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0007154	cell communication	0.13468366516287744	False	3	6	1817	21844	AT1G79130;AT2G22660;AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0050896	response to stimulus	0.13468366516287744	False	5	6	6002	21844	AT1G79130;AT2G22660;AT3G24495;AT3G46920;AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0048235	pollen sperm cell differentiation	0.13468366516287744	False	1	6	34	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0023052	signaling	0.13468366516287744	False	3	6	1793	21844	AT1G79130;AT2G22660;AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0072598	protein localization to chloroplast	0.13468366516287744	False	1	6	34	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006108	malate metabolic process	0.13468366516287744	False	1	6	18	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0045037	protein import into chloroplast stroma	0.13468366516287744	False	1	6	27	21844	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0140640	catalytic activity, acting on a nucleic acid	0.1472121943852963	False	2	9	879	22878	AT3G24495;AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0140657	ATP-dependent activity	0.1472121943852963	False	2	9	858	22878	AT3G24495;AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0008094	ATP-dependent activity, acting on DNA	0.1472121943852963	False	1	9	113	22878	AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0072596	establishment of protein localization to chloroplast	0.15524952025276298	False	1	6	44	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006099	tricarboxylic acid cycle	0.15688437729533775	False	1	6	60	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0071806	protein transmembrane transport	0.15688437729533775	False	1	6	72	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0007276	gamete generation	0.15688437729533775	False	1	6	73	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0043648	dicarboxylic acid metabolic process	0.15688437729533775	False	1	6	73	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0055046	microgametogenesis	0.15688437729533775	False	1	6	56	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0048232	male gamete generation	0.15688437729533775	False	1	6	64	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0071470	cellular response to osmotic stress	0.15688437729533775	False	1	6	55	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0050794	regulation of cellular process	0.16134538952043764	False	4	6	4672	21844	AT1G79130;AT2G22660;AT3G46920;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0071495	cellular response to endogenous stimulus	0.1683653935127066	False	2	6	1062	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0065007	biological regulation	0.1683653935127066	False	4	6	5323	21844	AT1G79130;AT2G22660;AT3G46920;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0062197	cellular response to chemical stress	0.1683653935127066	False	1	6	122	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:1905957	regulation of cellular response to alcohol	0.1683653935127066	False	1	6	127	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0032870	cellular response to hormone stimulus	0.1683653935127066	False	2	6	1061	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0033554	cellular response to stress	0.1683653935127066	False	2	6	1085	21844	AT2G22660;AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0009787	regulation of abscisic acid-activated signaling pathway	0.1683653935127066	False	1	6	127	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0009755	hormone-mediated signaling pathway	0.1683653935127066	False	2	6	999	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:1901419	regulation of response to alcohol	0.1683653935127066	False	1	6	127	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0050789	regulation of biological process	0.1683653935127066	False	4	6	5093	21844	AT1G79130;AT2G22660;AT3G46920;AT4G35280
+annotated_paper1_sensitivity	GO:MF	GO:0016616	oxidoreductase activity, acting on the CH-OH group of donors, NAD or NADP as acceptor	0.1789257763841354	False	1	9	147	22878	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0062091	Ycf2/FtsHi complex	0.18307803556837499	False	1	9	8	20029	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0004540	RNA nuclease activity	0.20426452530457923	False	1	9	176	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0016614	oxidoreductase activity, acting on CH-OH group of donors	0.20687550957712855	False	1	9	186	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0030674	protein-macromolecule adaptor activity	0.2084417947026598	False	1	9	203	22878	AT1G14570
+annotated_paper1_sensitivity	GO:MF	GO:0042626	ATPase-coupled transmembrane transporter activity	0.2084417947026598	False	1	9	199	22878	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009060	aerobic respiration	0.2158441228537478	False	1	6	175	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0072594	establishment of protein localization to organelle	0.2158441228537478	False	1	6	171	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009658	chloroplast organization	0.21801677848611034	False	1	6	192	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0048609	multicellular organismal reproductive process	0.21801677848611034	False	1	6	206	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0033365	protein localization to organelle	0.21801677848611034	False	1	6	184	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0015980	energy derivation by oxidation of organic compounds	0.21801677848611034	False	1	6	206	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0045333	cellular respiration	0.21801677848611034	False	1	6	197	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009657	plastid organization	0.21959591767652445	False	1	6	261	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009719	response to endogenous stimulus	0.21959591767652445	False	2	6	1636	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0003006	developmental process involved in reproduction	0.21959591767652445	False	2	6	1572	21844	AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0071214	cellular response to abiotic stimulus	0.21959591767652445	False	1	6	224	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0006950	response to stress	0.21959591767652445	False	3	6	3733	21844	AT2G22660;AT3G24495;AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0019953	sexual reproduction	0.21959591767652445	False	1	6	254	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0009734	auxin-activated signaling pathway	0.21959591767652445	False	1	6	261	21844	AT1G79130
+annotated_paper1_sensitivity	GO:BP	GO:0104004	cellular response to environmental stimulus	0.21959591767652445	False	1	6	224	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0009725	response to hormone	0.21959591767652445	False	2	6	1635	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0070887	cellular response to chemical stimulus	0.21994608029204227	False	2	6	1670	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0071365	cellular response to auxin stimulus	0.22351155263770384	False	1	6	278	21844	AT1G79130
+annotated_paper1_sensitivity	GO:BP	GO:0009966	regulation of signal transduction	0.22669959669077971	False	1	6	326	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0022414	reproductive process	0.22669959669077971	False	2	6	1765	21844	AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0023051	regulation of signaling	0.22669959669077971	False	1	6	332	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0009738	abscisic acid-activated signaling pathway	0.22669959669077971	False	1	6	292	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0010646	regulation of cell communication	0.22669959669077971	False	1	6	332	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0097306	cellular response to alcohol	0.22669959669077971	False	1	6	323	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0006281	DNA repair	0.22669959669077971	False	1	6	319	21844	AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0071215	cellular response to abscisic acid stimulus	0.22669959669077971	False	1	6	323	21844	AT2G22660
+annotated_paper1_sensitivity	GO:CC	GO:0042170	plastid membrane	0.2275918985028058	False	2	9	674	20029	AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0031978	plastid thylakoid lumen	0.2275918985028058	False	1	9	51	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0010319	stromule	0.2275918985028058	False	1	9	39	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0009528	plastid inner membrane	0.2275918985028058	False	1	9	91	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0009543	chloroplast thylakoid lumen	0.2275918985028058	False	1	9	51	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0009706	chloroplast inner membrane	0.2275918985028058	False	1	9	88	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:1904949	ATPase complex	0.2275918985028058	False	1	9	90	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0031977	thylakoid lumen	0.2275918985028058	False	1	9	74	20029	AT5G13410
+annotated_paper1_sensitivity	GO:BP	GO:0009555	pollen development	0.2326554395388378	False	1	6	353	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0006974	DNA damage response	0.2326554395388378	False	1	6	354	21844	AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0042742	defense response to bacterium	0.23421643325653355	False	1	6	363	21844	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0015399	primary active transmembrane transporter activity	0.23893684717221317	False	1	9	243	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0140097	catalytic activity, acting on DNA	0.23977482217025176	False	1	9	253	22878	AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0009793	embryo development ending in seed dormancy	0.25481677585405366	False	1	6	411	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009628	response to abiotic stimulus	0.25481677585405366	False	2	6	2131	21844	AT2G22660;AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009409	response to cold	0.25481677585405366	False	1	6	410	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009733	response to auxin	0.2595504752576195	False	1	6	448	21844	AT1G79130
+annotated_paper1_sensitivity	GO:BP	GO:0009790	embryo development	0.2595504752576195	False	1	6	441	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009617	response to bacterium	0.2595504752576195	False	1	6	463	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006091	generation of precursor metabolites and energy	0.2595504752576195	False	1	6	463	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0048229	gametophyte development	0.2595504752576195	False	1	6	462	21844	AT4G35280
+annotated_paper1_sensitivity	GO:MF	GO:0004518	nuclease activity	0.28206718011457593	False	1	9	311	22878	AT5G11350
+annotated_paper1_sensitivity	GO:BP	GO:0006970	response to osmotic stress	0.2940500337978914	False	1	6	537	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0006259	DNA metabolic process	0.30235156302564925	False	1	6	562	21844	AT3G24495
+annotated_paper1_sensitivity	GO:BP	GO:0048316	seed development	0.31341943113283127	False	1	6	621	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0071396	cellular response to lipid	0.31341943113283127	False	1	6	605	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0009737	response to abscisic acid	0.31341943113283127	False	1	6	604	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0097305	response to alcohol	0.31341943113283127	False	1	6	613	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0009266	response to temperature stimulus	0.3159403912148399	False	1	6	644	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0007275	multicellular organism development	0.3159403912148399	False	2	6	2712	21844	AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0010154	fruit development	0.31880832259752645	False	1	6	661	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009987	cellular process	0.3303978291585996	False	6	6	16366	21844	AT1G79130;AT2G22660;AT3G24495;AT3G46920;AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0015031	protein transport	0.33083357753579695	False	1	6	708	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:1901701	cellular response to oxygen-containing compound	0.33138035228206264	False	1	6	773	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0030154	cell differentiation	0.33138035228206264	False	1	6	729	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0042221	response to chemical	0.33138035228206264	False	2	6	2941	21844	AT1G79130;AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0045184	establishment of protein localization	0.33138035228206264	False	1	6	749	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0032501	multicellular organismal process	0.33138035228206264	False	2	6	2963	21844	AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0048869	cellular developmental process	0.33138035228206264	False	1	6	770	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0008104	intracellular protein localization	0.33138035228206264	False	1	6	780	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0048583	regulation of response to stimulus	0.33168513405495814	False	1	6	791	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0048856	anatomical structure development	0.348972784126029	False	2	6	3163	21844	AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:CC	GO:0009526	plastid envelope	0.3544126338402435	False	2	9	988	20029	AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:BP	GO:0032502	developmental process	0.3606585273292302	False	2	6	3253	21844	AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0019752	carboxylic acid metabolic process	0.3675639951082792	False	1	6	921	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006082	organic acid metabolic process	0.38714690841888577	False	1	6	1039	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0043436	oxoacid metabolic process	0.38714690841888577	False	1	6	1039	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006996	organelle organization	0.38714690841888577	False	1	6	1005	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0033036	macromolecule localization	0.38714690841888577	False	1	6	1018	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0033993	response to lipid	0.38714690841888577	False	1	6	1022	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0006468	protein phosphorylation	0.4014400795932611	False	1	6	1096	21844	AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0140098	catalytic activity, acting on RNA	0.4294141781741368	False	1	9	506	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0022804	active transmembrane transporter activity	0.4316965323070514	False	1	9	527	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0016853	isomerase activity	0.4337265272770568	False	1	9	548	22878	AT5G13410
+annotated_paper1_sensitivity	GO:BP	GO:0055085	transmembrane transport	0.43937560540223514	False	1	6	1231	21844	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0098772	molecular function regulator activity	0.4465450701645652	False	1	9	585	22878	AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0035639	purine ribonucleoside triphosphate binding	0.44687844959389134	False	2	9	2678	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0003690	double-stranded DNA binding	0.44687844959389134	False	1	9	894	22878	AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0097367	carbohydrate derivative binding	0.44687844959389134	False	2	9	2856	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0032553	ribonucleotide binding	0.44687844959389134	False	2	9	2814	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0003677	DNA binding	0.44687844959389134	False	2	9	2394	22878	AT2G22660;AT3G24495
+annotated_paper1_sensitivity	GO:MF	GO:0005524	ATP binding	0.44687844959389134	False	2	9	2407	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0004674	protein serine/threonine kinase activity	0.44687844959389134	False	1	9	861	22878	AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0036094	small molecule binding	0.44687844959389134	False	4	9	6761	22878	AT3G24495;AT3G46920;AT4G35280;AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0003676	nucleic acid binding	0.44687844959389134	False	3	9	4996	22878	AT2G22660;AT3G24495;AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0030554	adenyl nucleotide binding	0.44687844959389134	False	2	9	2649	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0060090	molecular adaptor activity	0.44687844959389134	False	1	9	890	22878	AT1G14570
+annotated_paper1_sensitivity	GO:MF	GO:0140096	catalytic activity, acting on a protein	0.44687844959389134	False	2	9	2619	22878	AT3G46920;AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0032555	purine ribonucleotide binding	0.44687844959389134	False	2	9	2790	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0016788	hydrolase activity, acting on ester bonds	0.44687844959389134	False	1	9	904	22878	AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0043167	ion binding	0.44687844959389134	False	4	9	6643	22878	AT3G24495;AT3G46920;AT4G35280;AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0003824	catalytic activity	0.44687844959389134	False	5	9	9237	22878	AT3G24495;AT3G46920;AT3G47520;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0032559	adenyl ribonucleotide binding	0.44687844959389134	False	2	9	2519	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0017076	purine nucleotide binding	0.4521656727115344	False	2	9	2920	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0005515	protein binding	0.4522097440581806	False	4	9	7593	22878	AT1G14570;AT3G24495;AT3G46920;AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0005488	binding	0.4522097440581806	False	7	9	14887	22878	AT1G14570;AT2G22660;AT3G24495;AT3G46920;AT3G47520;AT4G35280;AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0005215	transporter activity	0.4522097440581806	False	1	9	1175	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0000166	nucleotide binding	0.4522097440581806	False	2	9	3124	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:1901363	heterocyclic compound binding	0.4522097440581806	False	2	9	3258	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0022857	transmembrane transporter activity	0.4522097440581806	False	1	9	1149	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0043168	anion binding	0.4522097440581806	False	2	9	3226	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:1901265	nucleoside phosphate binding	0.4522097440581806	False	2	9	3130	22878	AT3G24495;AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0004672	protein kinase activity	0.4522097440581806	False	1	9	1104	22878	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0061458	reproductive system development	0.45445064119742734	False	1	6	1312	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0048608	reproductive structure development	0.45445064119742734	False	1	6	1310	21844	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0016773	phosphotransferase activity, alcohol group as acceptor	0.4688660460554532	False	1	9	1255	22878	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0016310	phosphorylation	0.4712665959308416	False	1	6	1440	21844	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0051707	response to other organism	0.4712665959308416	False	1	6	1461	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0044419	biological process involved in interspecies interaction between organisms	0.4712665959308416	False	1	6	1477	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0044238	primary metabolic process	0.4712665959308416	False	4	6	10745	21844	AT3G24495;AT3G46920;AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0090304	nucleic acid metabolic process	0.4712665959308416	False	2	6	4232	21844	AT3G24495;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0009607	response to biotic stimulus	0.4712665959308416	False	1	6	1488	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0043207	response to external biotic stimulus	0.4712665959308416	False	1	6	1461	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0044281	small molecule metabolic process	0.4833557993825941	False	1	6	1552	21844	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0009535	chloroplast thylakoid membrane	0.4857120606247269	False	1	9	424	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0055035	plastid thylakoid membrane	0.4857120606247269	False	1	9	426	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0048046	apoplast	0.4857120606247269	False	1	9	489	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0034357	photosynthetic membrane	0.4857120606247269	False	1	9	443	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0031968	organelle outer membrane	0.4857120606247269	False	1	9	546	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0031969	chloroplast membrane	0.4857120606247269	False	1	9	281	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0031976	plastid thylakoid	0.4857120606247269	False	1	9	519	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0005622	intracellular anatomical structure	0.4857120606247269	False	8	9	13505	20029	AT1G14570;AT1G79130;AT3G24495;AT3G46920;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0019867	outer membrane	0.4857120606247269	False	1	9	546	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0019866	organelle inner membrane	0.4857120606247269	False	1	9	332	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0031967	organelle envelope	0.4857120606247269	False	2	9	1452	20029	AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0042651	thylakoid membrane	0.4857120606247269	False	1	9	442	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0009579	thylakoid	0.4857120606247269	False	1	9	596	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0009534	chloroplast thylakoid	0.4857120606247269	False	1	9	517	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0005634	nucleus	0.4857120606247269	False	4	9	5696	20029	AT1G14570;AT3G24495;AT4G35280;AT5G11350
+annotated_paper1_sensitivity	GO:BP	GO:1901700	response to oxygen-containing compound	0.4929645199408574	False	1	6	1660	21844	AT2G22660
+annotated_paper1_sensitivity	GO:BP	GO:0006139	nucleobase-containing compound metabolic process	0.4929645199408574	False	2	6	4611	21844	AT3G24495;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0009791	post-embryonic development	0.4929645199408574	False	1	6	1664	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006952	defense response	0.4929645199408574	False	1	6	1636	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009605	response to external stimulus	0.4932434174973596	False	1	6	1684	21844	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0000325	plant-type vacuole	0.5020919727118269	False	1	9	794	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0009507	chloroplast	0.5020919727118269	False	2	9	2351	20029	AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0009941	chloroplast envelope	0.5020919727118269	False	1	9	692	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0009532	plastid stroma	0.5020919727118269	False	1	9	769	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0009570	chloroplast stroma	0.5020919727118269	False	1	9	762	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0031090	organelle membrane	0.5020919727118269	False	2	9	2413	20029	AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0016301	kinase activity	0.5095600498807821	False	1	9	1433	22878	AT3G46920
+annotated_paper1_sensitivity	GO:MF	GO:0016491	oxidoreductase activity	0.5095600498807821	False	1	9	1456	22878	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0043169	cation binding	0.5218996108057664	False	2	9	3962	22878	AT4G35280;AT5G11350
+annotated_paper1_sensitivity	GO:MF	GO:0003700	DNA-binding transcription factor activity	0.5218996108057664	False	1	9	1577	22878	AT4G35280
+annotated_paper1_sensitivity	GO:MF	GO:0046872	metal ion binding	0.5218996108057664	False	2	9	3948	22878	AT4G35280;AT5G11350
+annotated_paper1_sensitivity	GO:CC	GO:1902494	catalytic complex	0.5246682219281771	False	1	9	869	20029	AT3G47520
+annotated_paper1_sensitivity	GO:MF	GO:0140110	transcription regulator activity	0.5248027236781855	False	1	9	1677	22878	AT4G35280
+annotated_paper1_sensitivity	GO:MF	GO:0016772	transferase activity, transferring phosphorus-containing groups	0.5248027236781855	False	1	9	1660	22878	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0006796	phosphate-containing compound metabolic process	0.5608793601059343	False	1	6	2023	21844	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0006793	phosphorus metabolic process	0.5608793601059343	False	1	6	2026	21844	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0036211	protein modification process	0.5612034663203802	False	1	6	2051	21844	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:2001141	regulation of RNA biosynthetic process	0.5677710568199634	False	1	6	2155	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0048731	system development	0.5677710568199634	False	1	6	2114	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006355	regulation of DNA-templated transcription	0.5677710568199634	False	1	6	2155	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0051252	regulation of RNA metabolic process	0.5719850490444703	False	1	6	2226	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0043170	macromolecule metabolic process	0.5719850490444703	False	3	6	8927	21844	AT3G24495;AT3G46920;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0008152	metabolic process	0.576187450169971	False	4	6	12488	21844	AT3G24495;AT3G46920;AT3G47520;AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0019219	regulation of nucleobase-containing compound metabolic process	0.576187450169971	False	1	6	2299	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0006351	DNA-templated transcription	0.5787825259035982	False	1	6	2339	21844	AT4G35280
+annotated_paper1_sensitivity	GO:CC	GO:0009536	plastid	0.5791632830538072	False	2	9	2856	20029	AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:BP	GO:0043412	macromolecule modification	0.586807007573124	False	1	6	2410	21844	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0016043	cellular component organization	0.5915868593763808	False	1	6	2493	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0006810	transport	0.5915868593763808	False	1	6	2467	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0051234	establishment of localization	0.5915868593763808	False	1	6	2520	21844	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0005773	vacuole	0.5953084545428305	False	1	9	1094	20029	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0051179	localization	0.6011236926943242	False	1	6	2625	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0080090	regulation of primary metabolic process	0.6011236926943242	False	1	6	2635	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0010468	regulation of gene expression	0.6078572410024916	False	1	6	2707	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0010556	regulation of macromolecule biosynthetic process	0.6081176739155952	False	1	6	2739	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0071840	cellular component organization or biogenesis	0.612127218420975	False	1	6	2796	21844	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0009889	regulation of biosynthetic process	0.6159475023173216	False	1	6	2853	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0060255	regulation of macromolecule metabolic process	0.6175565325352126	False	1	6	2896	21844	AT4G35280
+annotated_paper1_sensitivity	GO:CC	GO:0043231	intracellular membrane-bounded organelle	0.6317911965090448	False	6	9	11808	20029	AT1G14570;AT3G24495;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0043227	membrane-bounded organelle	0.6317911965090448	False	6	9	11823	20029	AT1G14570;AT3G24495;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0005737	cytoplasm	0.6317911965090448	False	5	9	9524	20029	AT1G79130;AT3G46920;AT3G47520;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0098588	bounding membrane of organelle	0.6388798158032628	False	1	9	1406	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0110165	cellular anatomical structure	0.6388798158032628	False	9	9	18497	20029	AT1G14570;AT1G79130;AT2G22660;AT3G24495;AT3G46920;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0043229	intracellular organelle	0.6486319945968053	False	6	9	12312	20029	AT1G14570;AT3G24495;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0043226	organelle	0.6486319945968053	False	6	9	12326	20029	AT1G14570;AT3G24495;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:BP	GO:0019222	regulation of metabolic process	0.6486936957583554	False	1	6	3153	21844	AT4G35280
+annotated_paper1_sensitivity	GO:CC	GO:0005576	extracellular region	0.6708685513465061	False	1	9	1772	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0005739	mitochondrion	0.6708685513465061	False	1	9	1720	20029	AT3G47520
+annotated_paper1_sensitivity	GO:BP	GO:0032774	RNA biosynthetic process	0.674382814823106	False	1	6	3389	21844	AT4G35280
+annotated_paper1_sensitivity	GO:MF	GO:0003723	RNA binding	0.677624359997363	False	1	9	2517	22878	AT5G11350
+annotated_paper1_sensitivity	GO:BP	GO:0141187	nucleic acid biosynthetic process	0.678620261306695	False	1	6	3464	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0034654	nucleobase-containing compound biosynthetic process	0.6994575675238339	False	1	6	3684	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0016070	RNA metabolic process	0.7000777017662984	False	1	6	3735	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0019538	protein metabolic process	0.7519088634246165	False	1	6	4290	21844	AT3G46920
+annotated_paper1_sensitivity	GO:CC	GO:0032991	protein-containing complex	0.7680414292992482	False	1	9	2580	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0005886	plasma membrane	0.7680414292992482	False	1	9	2524	20029	AT2G22660
+annotated_paper1_sensitivity	GO:CC	GO:0005829	cytosol	0.7680414292992482	False	1	9	2418	20029	AT3G47520
+annotated_paper1_sensitivity	GO:CC	GO:0043232	intracellular membraneless organelle	0.7680414292992482	False	1	9	2661	20029	AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0043228	membraneless organelle	0.7680414292992482	False	1	9	2661	20029	AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0016787	hydrolase activity	0.7726093383072101	False	1	9	3278	22878	AT5G11350
+annotated_paper1_sensitivity	GO:CC	GO:0071944	cell periphery	0.7884598032455284	False	1	9	2917	20029	AT2G22660
+annotated_paper1_sensitivity	GO:CC	GO:0016020	membrane	0.79841761191603	False	3	9	8169	20029	AT2G22660;AT3G47520;AT5G13410
+annotated_paper1_sensitivity	GO:MF	GO:0016740	transferase activity	0.8238502962611017	False	1	9	3883	22878	AT3G46920
+annotated_paper1_sensitivity	GO:BP	GO:0010467	gene expression	0.825508071633218	False	1	6	5253	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0009059	macromolecule biosynthetic process	0.8435610064547555	False	1	6	5612	21844	AT4G35280
+annotated_paper1_sensitivity	GO:BP	GO:0009058	biosynthetic process	0.9162647845767694	False	1	6	7215	21844	AT4G35280
+annotated_paper1_sensitivity	GO:MF	GO:0003674	molecular_function	1.0	False	9	9	22878	22878	AT1G14570;AT1G79130;AT2G22660;AT3G24495;AT3G46920;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:CC	GO:0005575	cellular_component	1.0	False	9	9	20029	20029	AT1G14570;AT1G79130;AT2G22660;AT3G24495;AT3G46920;AT3G47520;AT4G35280;AT5G11350;AT5G13410
+annotated_paper1_sensitivity	GO:BP	GO:0008150	biological_process	1.0	False	6	6	21844	21844	AT1G79130;AT2G22660;AT3G24495;AT3G46920;AT3G47520;AT4G35280

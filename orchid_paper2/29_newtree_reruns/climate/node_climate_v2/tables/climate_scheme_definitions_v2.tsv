@@ -1,0 +1,4 @@
+scheme	definition	n_cycles
+lr04_mis	LR04 MIS boundaries; even stage = Glacial, odd = Interglacial	
+lr04cycle_*	cycles bounded by the sea-level maximum within each LR04 odd stage; 111 within-cycle normalisation	113.0
+prom0.5m_*	original 111 cycles (find_peaks prominence 0.5 m, distance 15 kyr)	111.0

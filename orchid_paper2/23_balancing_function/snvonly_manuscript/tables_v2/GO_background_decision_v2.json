@@ -1,0 +1,32 @@
+{
+  "primary_background": "RAD-assayed: Arabidopsis homologs of nearest mRNAs (<=10 kb) of all 645 PAP-PSA nuclear RAD loci",
+  "primary_background_size": 489,
+  "primary_effective_domain_size": 489,
+  "primary_n_terms_tested": 266,
+  "primary_n_significant": 0,
+  "primary_min_BH_adjusted_p": 0.1679447852760777,
+  "sensitivity_background": "all known Arabidopsis genes (post hoc choice)",
+  "sensitivity_n_significant": 0,
+  "sensitivity_supporting_genes": [],
+  "n_candidate_windows": 14,
+  "candidate_windows": [
+    "RAD00167",
+    "RAD00505",
+    "RAD00521",
+    "RAD00833",
+    "RAD01033",
+    "RAD01116",
+    "RAD01142",
+    "RAD01366",
+    "RAD01425",
+    "RAD01430",
+    "RAD01783",
+    "RAD01827",
+    "RAD01872",
+    "RAD02067"
+  ],
+  "n_windows_with_gene": 10,
+  "n_orchid_genes": 10,
+  "n_arabidopsis_homologs": 9,
+  "database_version": "e114_eg62_p19_9dc92ac8"
+}

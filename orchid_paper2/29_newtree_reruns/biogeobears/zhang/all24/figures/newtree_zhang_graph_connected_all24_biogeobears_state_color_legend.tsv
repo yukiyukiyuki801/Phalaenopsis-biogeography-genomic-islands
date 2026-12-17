@@ -1,0 +1,20 @@
+state_index	state_code	regions	color	maximum_node_probability	state_type
+2	A	Taiwan	#E41A1C	0.221642641670175	single region
+3	B	Northern Luzon-Batanes-Babuyan	#FF7F00	1	single region
+4	C	Southern Luzon-Bicol	#F0E442	1	single region
+5	E	Mindoro	#4DAF4A	0.0366994365214783	single region
+6	F	Palawan	#00BFC4	0.147235769713131	single region
+7	G	Mindanao	#56B4E9	0.917334833664403	single region
+8	H	Borneo	#0057D9	1	single region
+9	I	Java	#6A00FF	0.802554323827005	single region
+10	J	Sulawesi-Moluccas-Lesser Sunda Islands	#F000C8	1	single region
+11	K	New Guinea-Queensland	#FF3B9D	0.288873510878105	single region
+13	B + C	Northern Luzon-Batanes-Babuyan + Southern Luzon-Bicol	#F8B221	0.199386637302531	multiple-region combination
+15	C + G	Southern Luzon-Bicol + Mindanao	#A3CC96	0.508750482752778	multiple-region combination
+19	G + H	Mindanao + Borneo	#2B86E1	0.0467789985644554	multiple-region combination
+20	G + J	Mindanao + Sulawesi-Moluccas-Lesser Sunda Islands	#A35AD9	0.0154976048946426	multiple-region combination
+27	B + C + G	Northern Luzon-Batanes-Babuyan + Southern Luzon-Bicol + Mindanao	#C2B264	0.442596116211365	multiple-region combination
+30	C + F + G	Southern Luzon-Bicol + Palawan + Mindanao	#6DC8A5	0.0105027825763158	multiple-region combination
+31	C + G + H	Southern Luzon-Bicol + Mindanao + Borneo	#6DA5AC	0.0625288878857806	multiple-region combination
+32	C + G + J	Southern Luzon-Bicol + Mindanao + Sulawesi-Moluccas-Lesser Sunda Islands	#BD88A6	0.0207154502233258	multiple-region combination
+NA	other	all states with probability < 0.01 at that node, pooled	#BDBDBD	0.0313447380082024	pooled

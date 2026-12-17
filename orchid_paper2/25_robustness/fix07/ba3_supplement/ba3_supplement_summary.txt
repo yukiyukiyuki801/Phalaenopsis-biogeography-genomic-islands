@@ -1,0 +1,10 @@
+Chains: 5; burn-in 1000000; post-burn-in samples per chain: [9000, 9000, 9000, 9000, 9000]
+LogProb rank-split R-hat 1.871; bulk ESS 12.7
+run 1 (seed 75001): mean LogProb first 10% -292140, last 10% -250692, rise 41448; deviance 527190 (+17137)
+run 2 (seed 75002): mean LogProb first 10% -291272, last 10% -239600, rise 51672; deviance 516806 (+6753)
+run 3 (seed 75003): mean LogProb first 10% -291232, last 10% -238147, rise 53086; deviance 510646 (+594)
+run 4 (seed 75004): mean LogProb first 10% -291973, last 10% -237939, rise 54034; deviance 510053 (+0)
+run 5 (seed 75005): mean LogProb first 10% -290578, last 10% -238296, rise 52282; deviance 519372 (+9320)
+Directions passing R-hat<=1.05 and ESS>=200: 283/306; R-hat>1.05: 19; ESS<200: 23; min ESS 7.2; max R-hat 1.491
+Directions also with pooled q2.5>0.01 and every run median>0.01: 1 WJ->SK (median 0.104, 95% CI 0.051-0.170)
+Units with self-retention median < 0.70 (BA3 lower bound 2/3): [('BAT_FUG', 0.677), ('LAM_DO', 0.679), ('MDA', 0.69), ('PNG', 0.679), ('SK', 0.676), ('SUL', 0.683), ('SUR', 0.679)]

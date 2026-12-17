@@ -1,0 +1,238 @@
+dataset	model	k	logLik	beta	AICc	surface	transform	r_sea	dAICc	boot_top_freq	n_terms
+all populations	suit_lgm_cc_exp4_sea1000	5	-388.2371	0.3739	786.6243	suit_lgm_cc	exp4	1000.0	0.0	0.266	1
+all populations	suit_lgm_cc_exp8_sea1000	5	-388.2515	0.411	786.6531	suit_lgm_cc	exp8	1000.0	0.0288	0.156	1
+all populations	suit_lgm_exp8_sea1000	5	-388.7349	0.4336	787.6198	suit_lgm	exp8	1000.0	0.9955	0.003	1
+all populations	suit_lgm_me_exp8_sea1000	5	-388.9041	0.4224	787.9581	suit_lgm_me	exp8	1000.0	1.3339	0.033	1
+all populations	suit_lgm_mr_exp8_sea1000	5	-388.9826	0.4356	788.1151	suit_lgm_mr	exp8	1000.0	1.4909	0.005	1
+all populations	suit_lgm_exp4_sea1000	5	-389.0271	0.3778	788.2042	suit_lgm	exp4	1000.0	1.5799	0.0	1
+all populations	suit_lgm_mr_exp4_sea1000	5	-389.0537	0.3891	788.2575	suit_lgm_mr	exp4	1000.0	1.6332	0.041	1
+all populations	suit_lgm_mr_exp8_sea100	5	-389.1166	0.3754	788.3831	suit_lgm_mr	exp8	100.0	1.7589	0.016	1
+all populations	coast_lgm_sea1000	5	-389.1235	0.4724	788.3969	coast_lgm		1000.0	1.7726	0.1	1
+all populations	suit_lgm_mr_lin_sea1000	5	-389.1257	0.368	788.4014	suit_lgm_mr	lin	1000.0	1.7771	0.022	1
+all populations	suit_lgm_cc_lin_sea1000	5	-389.2834	0.3044	788.7169	suit_lgm_cc	lin	1000.0	2.0926	0.213	1
+all populations	suit_lgm_cc_exp8_sea100	5	-389.3009	0.3379	788.7517	suit_lgm_cc	exp8	100.0	2.1274	0.048	1
+all populations	ibd+suit_lgm_exp8_sea1000	6	-388.3501	0.0478	788.9108	ibd+suit_lgm_exp8_sea1000			2.2865	0.005	2
+all populations	ibd+coast_lgm_sea1000	6	-388.5313	0.0584	789.2731	ibd+coast_lgm_sea1000			2.6488	0.001	2
+all populations	coast_lgm_sea100	5	-389.5801	0.3406	789.3101	coast_lgm		100.0	2.6859	0.003	1
+all populations	suit_lgm_exp8_sea100	5	-389.5913	0.3543	789.3326	suit_lgm	exp8	100.0	2.7084	0.0	1
+all populations	coast_lgm_sea1000+suit_lgm_exp8_sea1000	6	-388.6744	-0.2746	789.5593	coast_lgm_sea1000+suit_lgm_exp8_sea1000			2.935	0.008	2
+all populations	suit_lgm_lin_sea1000	5	-389.8693	0.3124	789.8887	suit_lgm	lin	1000.0	3.2644	0.0	1
+all populations	suit_lgm_me_exp4_sea1000	5	-389.9502	0.3534	790.0504	suit_lgm_me	exp4	1000.0	3.4261	0.0	1
+all populations	suit_lgm_me_lin_sea1000	5	-391.0257	0.2871	792.2014	suit_lgm_me	lin	1000.0	5.5771	0.0	1
+all populations	suit_lgm_mr_exp4_sea100	5	-391.1471	0.3631	792.4442	suit_lgm_mr	exp4	100.0	5.82	0.004	1
+all populations	suit_lgm_cc_exp4_sea100	5	-391.9457	0.2767	794.0415	suit_lgm_cc	exp4	100.0	7.4172	0.042	1
+all populations	suit_lgm_exp4_sea100	5	-392.0086	0.3059	794.1672	suit_lgm	exp4	100.0	7.5429	0.0	1
+all populations	suit_lgm_me_exp8_sea100	5	-392.1748	0.3446	794.4996	suit_lgm_me	exp8	100.0	7.8754	0.0	1
+all populations	coast_lgm_sea10	5	-392.9723	0.2115	796.0945	coast_lgm		10.0	9.4703	0.001	1
+all populations	suit_lgm_me_exp4_sea100	5	-394.0572	0.2853	798.2644	suit_lgm_me	exp4	100.0	11.6401	0.0	1
+all populations	suit_current_exp8_sea100	5	-394.4553	0.2548	799.0606	suit_current	exp8	100.0	12.4364	0.0	1
+all populations	suit_lig_exp8_sea100	5	-394.4696	0.243	799.0891	suit_lig	exp8	100.0	12.4649	0.0	1
+all populations	suit_mh_exp8_sea100	5	-394.4783	0.2585	799.1065	suit_mh	exp8	100.0	12.4823	0.0	1
+all populations	suit_mh_exp4_sea1000	5	-394.5225	0.2637	799.195	suit_mh	exp4	1000.0	12.5708	0.0	1
+all populations	suit_current_exp4_sea1000	5	-394.5408	0.2581	799.2317	suit_current	exp4	1000.0	12.6074	0.0	1
+all populations	suit_current_lin_sea1000	5	-394.7125	0.2239	799.575	suit_current	lin	1000.0	12.9507	0.0	1
+all populations	suit_lig_exp4_sea1000	5	-394.7217	0.2478	799.5933	suit_lig	exp4	1000.0	12.9691	0.0	1
+all populations	suit_mh_lin_sea1000	5	-394.7284	0.2297	799.6069	suit_mh	lin	1000.0	12.9826	0.0	1
+all populations	suit_mh_exp8_sea1000	5	-394.745	0.2702	799.64	suit_mh	exp8	1000.0	13.0157	0.0	1
+all populations	suit_current_exp8_sea1000	5	-394.7495	0.2687	799.649	suit_current	exp8	1000.0	13.0247	0.0	1
+all populations	coast_present_sea100	5	-394.7856	0.2447	799.7212	coast_present		100.0	13.0969	0.0	1
+all populations	suit_lig_exp8_sea1000	5	-394.8028	0.2644	799.7556	suit_lig	exp8	1000.0	13.1313	0.0	1
+all populations	suit_lig_lin_sea1000	5	-394.8046	0.2181	799.7591	suit_lig	lin	1000.0	13.1348	0.0	1
+all populations	suit_lgm_mr_exp8_sea10	5	-394.8176	0.2705	799.7852	suit_lgm_mr	exp8	10.0	13.161	0.002	1
+all populations	suit_lgm_cc_lin_sea100	5	-394.8945	0.1936	799.939	suit_lgm_cc	lin	100.0	13.3148	0.021	1
+all populations	suit_lig_exp4_sea100	5	-394.9321	0.2156	800.0142	suit_lig	exp4	100.0	13.3899	0.0	1
+all populations	suit_current_exp4_sea100	5	-395.0531	0.2256	800.2563	suit_current	exp4	100.0	13.632	0.0	1
+all populations	coast_present_sea1000	5	-395.0629	0.2631	800.2758	coast_present		1000.0	13.6516	0.0	1
+all populations	suit_lgm_lin_sea100	5	-395.0738	0.217	800.2976	suit_lgm	lin	100.0	13.6734	0.0	1
+all populations	suit_lgm_mr_lin_sea100	5	-395.1056	0.294	800.3612	suit_lgm_mr	lin	100.0	13.7369	0.0	1
+all populations	suit_mh_exp4_sea100	5	-395.204	0.2319	800.5581	suit_mh	exp4	100.0	13.9338	0.0	1
+all populations	ibd+suit_current_exp8_sea100	6	-394.4512	0.0072	801.1129	ibd+suit_current_exp8_sea100			14.4886	0.0	2
+all populations	suit_lig_lin_sea100	5	-395.5735	0.1857	801.297	suit_lig	lin	100.0	14.6727	0.0	1
+all populations	coast_present_sea10	5	-395.6087	0.1798	801.3674	coast_present		10.0	14.7431	0.0	1
+all populations	suit_lgm_me_lin_sea100	5	-395.6443	0.2103	801.4385	suit_lgm_me	lin	100.0	14.8143	0.0	1
+all populations	suit_lig_exp8_sea10	5	-395.6631	0.1988	801.4762	suit_lig	exp8	10.0	14.852	0.0	1
+all populations	ibd+coast_present_sea100	6	-394.6865	0.0322	801.5835	ibd+coast_present_sea100			14.9593	0.0	2
+all populations	suit_current_lin_sea100	5	-395.7364	0.1905	801.6229	suit_current	lin	100.0	14.9986	0.0	1
+all populations	suit_lgm_exp8_sea10	5	-395.8811	0.2429	801.9123	suit_lgm	exp8	10.0	15.288	0.0	1
+all populations	suit_mh_lin_sea100	5	-395.9566	0.1974	802.0633	suit_mh	lin	100.0	15.439	0.0	1
+all populations	suit_current_exp8_sea10	5	-396.1151	0.2165	802.3802	suit_current	exp8	10.0	15.7559	0.0	1
+all populations	suit_mh_exp8_sea10	5	-396.3566	0.2105	802.8632	suit_mh	exp8	10.0	16.2389	0.0	1
+all populations	suit_lig_exp4_sea10	5	-396.4787	0.2105	803.1074	suit_lig	exp4	10.0	16.4831	0.004	1
+all populations	suit_lgm_cc_exp8_sea10	5	-396.6531	0.217	803.4562	suit_lgm_cc	exp8	10.0	16.8319	0.0	1
+all populations	ibd	5	-396.7184	0.1354	803.5868	ibd			16.9625	0.0	1
+all populations	suit_current_exp4_sea10	5	-397.0068	0.2251	804.1637	suit_current	exp4	10.0	17.5394	0.0	1
+all populations	ibd+same_paic	6	-396.1643	0.1643	804.5392	ibd+same_paic			17.9149	0.005	2
+all populations	suit_mh_exp4_sea10	5	-397.2747	0.2203	804.6993	suit_mh	exp4	10.0	18.0751	0.0	1
+all populations	ibd+same_island	6	-396.416	0.1555	805.0426	ibd+same_island			18.4183	0.001	2
+all populations	suit_lig_lin_sea10	5	-397.7897	0.2141	805.7294	suit_lig	lin	10.0	19.1052	0.0	1
+all populations	suit_lgm_mr_exp4_sea10	5	-397.8575	0.24	805.8649	suit_lgm_mr	exp4	10.0	19.2407	0.0	1
+all populations	suit_lgm_exp4_sea10	5	-398.1351	0.2081	806.4203	suit_lgm	exp4	10.0	19.796	0.0	1
+all populations	suit_current_lin_sea10	5	-398.2208	0.2101	806.5916	suit_current	lin	10.0	19.9673	0.0	1
+all populations	suit_mh_lin_sea10	5	-398.231	0.2131	806.612	suit_mh	lin	10.0	19.9877	0.0	1
+all populations	suit_lgm_cc_exp4_sea10	5	-398.4523	0.1877	807.0546	suit_lgm_cc	exp4	10.0	20.4304	0.0	1
+all populations	suit_lgm_me_exp8_sea10	5	-399.0231	0.2099	808.1962	suit_lgm_me	exp8	10.0	21.572	0.0	1
+all populations	suit_lgm_me_exp4_sea10	5	-399.3478	0.1705	808.8457	suit_lgm_me	exp4	10.0	22.2214	0.0	1
+all populations	suit_lgm_lin_sea10	5	-399.3574	0.1526	808.8648	suit_lgm	lin	10.0	22.2405	0.0	1
+all populations	suit_lgm_cc_lin_sea10	5	-399.4587	0.1428	809.0673	suit_lgm_cc	lin	10.0	22.4431	0.0	1
+all populations	suit_lgm_mr_lin_sea10	5	-399.4867	0.1563	809.1235	suit_lgm_mr	lin	10.0	22.4992	0.0	1
+all populations	suit_lgm_me_lin_sea10	5	-399.6062	0.1341	809.3624	suit_lgm_me	lin	10.0	22.7382	0.0	1
+all populations	same_island	5	-400.0522	-0.0568	810.2544	same_island			23.6301	0.0	1
+all populations	same_paic	5	-400.1227	-0.033	810.3955	same_paic			23.7712	0.0	1
+PAM	ibd+same_paic	5	-61.2576	0.5635	133.7397	ibd+same_paic			0.0	0.252	2
+PAM	ibd+coast_present_sea10	5	-62.0927	0.4285	135.4099	ibd+coast_present_sea10			1.6702	0.013	2
+PAM	ibd+coast_lgm_sea10	5	-62.1115	0.4335	135.4475	ibd+coast_lgm_sea10			1.7078	0.0	2
+PAM	suit_lgm_exp4_sea100	4	-63.4084	0.746	135.6168	suit_lgm	exp4	100.0	1.8771	0.075	1
+PAM	ibd	4	-63.4468	0.7085	135.6935	ibd			1.9539	0.199	1
+PAM	suit_lgm_lin_sea100	4	-63.4695	0.7597	135.7391	suit_lgm	lin	100.0	1.9994	0.04	1
+PAM	ibd+suit_lgm_exp4_sea100	5	-62.2983	0.3759	135.8212	ibd+suit_lgm_exp4_sea100			2.0815	0.0	2
+PAM	suit_lgm_mr_exp4_sea100	4	-63.9064	0.7705	136.6128	suit_lgm_mr	exp4	100.0	2.8732	0.021	1
+PAM	suit_lgm_me_exp4_sea100	4	-63.9453	0.8352	136.6906	suit_lgm_me	exp4	100.0	2.9509	0.074	1
+PAM	coast_lgm_sea10	4	-64.0763	0.7871	136.9526	coast_lgm		10.0	3.2129	0.017	1
+PAM	suit_lgm_me_lin_sea100	4	-64.0855	0.8358	136.971	suit_lgm_me	lin	100.0	3.2314	0.08	1
+PAM	suit_lgm_cc_exp4_sea100	4	-64.0919	0.7402	136.9837	suit_lgm_cc	exp4	100.0	3.244	0.0	1
+PAM	suit_lgm_exp8_sea10	4	-64.154	0.8172	137.1079	suit_lgm	exp8	10.0	3.3682	0.04	1
+PAM	suit_lgm_cc_lin_sea1000	4	-64.3232	0.7462	137.4464	suit_lgm_cc	lin	1000.0	3.7067	0.0	1
+PAM	coast_present_sea10	4	-64.3252	0.7512	137.4504	coast_present		10.0	3.7108	0.123	1
+PAM	suit_lgm_mr_exp8_sea10	4	-64.3326	0.8206	137.4653	suit_lgm_mr	exp8	10.0	3.7256	0.0	1
+PAM	suit_lgm_me_exp8_sea100	4	-64.3964	0.7924	137.5927	suit_lgm_me	exp8	100.0	3.8531	0.049	1
+PAM	suit_lgm_mr_lin_sea100	4	-64.4562	0.7657	137.7123	suit_lgm_mr	lin	100.0	3.9727	0.0	1
+PAM	coast_lgm_sea10+suit_lgm_exp4_sea100	5	-63.2839	0.2169	137.7922	coast_lgm_sea10+suit_lgm_exp4_sea100			4.0526	0.0	2
+PAM	ibd+suit_current_exp4_sea100	5	-63.3029	0.5744	137.8302	ibd+suit_current_exp4_sea100			4.0906	0.0	2
+PAM	ibd+same_island	5	-63.3153	0.6909	137.8552	ibd+same_island			4.1155	0.0	2
+PAM	suit_lgm_lin_sea1000	4	-64.5679	0.7682	137.9357	suit_lgm	lin	1000.0	4.1961	0.0	1
+PAM	suit_mh_exp4_sea100	4	-64.7098	0.7566	138.2196	suit_mh	exp4	100.0	4.4799	0.0	1
+PAM	suit_lgm_cc_lin_sea100	4	-64.7346	0.7922	138.2691	suit_lgm_cc	lin	100.0	4.5294	0.0	1
+PAM	suit_lgm_mr_lin_sea1000	4	-64.7519	0.7877	138.3039	suit_lgm_mr	lin	1000.0	4.5642	0.0	1
+PAM	suit_lgm_cc_exp8_sea100	4	-64.7736	0.7569	138.3473	suit_lgm_cc	exp8	100.0	4.6076	0.0	1
+PAM	suit_lgm_me_lin_sea1000	4	-64.9685	0.786	138.737	suit_lgm_me	lin	1000.0	4.9973	0.0	1
+PAM	suit_lgm_exp8_sea100	4	-65.1304	0.7807	139.0609	suit_lgm	exp8	100.0	5.3212	0.0	1
+PAM	suit_current_exp4_sea100	4	-65.244	0.7735	139.288	suit_current	exp4	100.0	5.5484	0.0	1
+PAM	suit_current_lin_sea100	4	-65.3234	0.7665	139.4467	suit_current	lin	100.0	5.7071	0.0	1
+PAM	suit_lgm_mr_exp8_sea100	4	-65.3429	0.8119	139.4858	suit_lgm_mr	exp8	100.0	5.7462	0.0	1
+PAM	suit_mh_lin_sea100	4	-65.3691	0.7667	139.5383	suit_mh	lin	100.0	5.7986	0.0	1
+PAM	suit_mh_lin_sea1000	4	-65.619	0.728	140.0379	suit_mh	lin	1000.0	6.2983	0.0	1
+PAM	suit_current_lin_sea1000	4	-65.7488	0.7301	140.2976	suit_current	lin	1000.0	6.5579	0.0	1
+PAM	suit_mh_exp8_sea100	4	-65.7955	0.7514	140.3911	suit_mh	exp8	100.0	6.6514	0.0	1
+PAM	suit_current_exp8_sea100	4	-66.1608	0.7646	141.1216	suit_current	exp8	100.0	7.3819	0.0	1
+PAM	suit_lgm_cc_exp8_sea10	4	-66.3946	0.8392	141.5893	suit_lgm_cc	exp8	10.0	7.8496	0.0	1
+PAM	suit_lgm_cc_exp4_sea1000	4	-66.5742	0.8412	141.9485	suit_lgm_cc	exp4	1000.0	8.2088	0.0	1
+PAM	suit_mh_exp8_sea10	4	-66.6078	0.8679	142.0155	suit_mh	exp8	10.0	8.2758	0.0	1
+PAM	suit_lig_exp8_sea100	4	-66.6286	0.7553	142.0573	suit_lig	exp8	100.0	8.3176	0.0	1
+PAM	coast_lgm_sea100	4	-66.857	0.8663	142.5139	coast_lgm		100.0	8.7743	0.0	1
+PAM	suit_lig_exp4_sea100	4	-67.0427	0.791	142.8854	suit_lig	exp4	100.0	9.1457	0.0	1
+PAM	suit_lig_exp8_sea10	4	-67.1611	0.8397	143.1222	suit_lig	exp8	10.0	9.3825	0.0	1
+PAM	suit_lgm_exp4_sea1000	4	-67.3071	0.8787	143.4141	suit_lgm	exp4	1000.0	9.6745	0.0	1
+PAM	suit_lgm_me_exp4_sea1000	4	-67.4744	0.8717	143.7488	suit_lgm_me	exp4	1000.0	10.0092	0.0	1
+PAM	suit_lig_lin_sea1000	4	-67.5446	0.7564	143.8892	suit_lig	lin	1000.0	10.1495	0.0	1
+PAM	suit_lgm_mr_exp4_sea1000	4	-67.5453	0.9131	143.8907	suit_lgm_mr	exp4	1000.0	10.151	0.0	1
+PAM	suit_lig_lin_sea100	4	-68.0399	0.8536	144.8798	suit_lig	lin	100.0	11.1401	0.0	1
+PAM	coast_present_sea100	4	-68.2594	0.7435	145.3189	coast_present		100.0	11.5792	0.0	1
+PAM	suit_current_exp8_sea10	4	-68.302	0.9753	145.404	suit_current	exp8	10.0	11.6644	0.0	1
+PAM	suit_mh_exp4_sea1000	4	-68.4827	0.7247	145.7655	suit_mh	exp4	1000.0	12.0258	0.0	1
+PAM	suit_lgm_cc_exp8_sea1000	4	-68.5872	0.9383	145.9744	suit_lgm_cc	exp8	1000.0	12.2348	0.0	1
+PAM	suit_current_exp4_sea1000	4	-68.641	0.722	146.082	suit_current	exp4	1000.0	12.3423	0.0	1
+PAM	suit_lgm_mr_exp4_sea10	4	-68.7558	1.0185	146.3117	suit_lgm_mr	exp4	10.0	12.572	0.0	1
+PAM	suit_lgm_exp4_sea10	4	-68.8899	0.9526	146.5799	suit_lgm	exp4	10.0	12.8402	0.0	1
+PAM	same_paic	4	-69.1432	-1.3799	147.0865	same_paic			13.3468	0.017	1
+PAM	suit_lgm_me_exp8_sea1000	4	-69.2098	0.9409	147.2197	suit_lgm_me	exp8	1000.0	13.48	0.0	1
+PAM	suit_lgm_exp8_sea1000	4	-69.4995	0.9688	147.7989	suit_lgm	exp8	1000.0	14.0593	0.0	1
+PAM	suit_lig_exp4_sea1000	4	-69.6798	0.7142	148.1596	suit_lig	exp4	1000.0	14.4199	0.0	1
+PAM	suit_lgm_mr_exp8_sea1000	4	-69.7433	0.9934	148.2866	suit_lgm_mr	exp8	1000.0	14.5469	0.0	1
+PAM	suit_mh_exp8_sea1000	4	-70.2723	0.6901	149.3446	suit_mh	exp8	1000.0	15.6049	0.0	1
+PAM	suit_current_exp8_sea1000	4	-70.3225	0.6885	149.4449	suit_current	exp8	1000.0	15.7053	0.0	1
+PAM	coast_lgm_sea1000	4	-70.4385	1.0165	149.677	coast_lgm		1000.0	15.9373	0.0	1
+PAM	suit_lig_exp8_sea1000	4	-70.5022	0.6846	149.8045	suit_lig	exp8	1000.0	16.0648	0.0	1
+PAM	suit_lgm_me_exp8_sea10	4	-71.0486	0.6445	150.8972	suit_lgm_me	exp8	10.0	17.1576	0.0	1
+PAM	coast_present_sea1000	4	-71.17	0.6626	151.1399	coast_present		1000.0	17.4003	0.0	1
+PAM	suit_mh_exp4_sea10	4	-71.9622	1.2142	152.7245	suit_mh	exp4	10.0	18.9848	0.0	1
+PAM	suit_lgm_cc_exp4_sea10	4	-72.6492	0.8294	154.0985	suit_lgm_cc	exp4	10.0	20.3588	0.0	1
+PAM	suit_lig_exp4_sea10	4	-73.0467	1.1416	154.8934	suit_lig	exp4	10.0	21.1537	0.0	1
+PAM	suit_lgm_me_exp4_sea10	4	-73.2272	0.4378	155.2544	suit_lgm_me	exp4	10.0	21.5147	0.0	1
+PAM	suit_current_exp4_sea10	4	-73.4473	1.3053	155.6947	suit_current	exp4	10.0	21.955	0.0	1
+PAM	suit_lgm_me_lin_sea10	4	-74.4232	0.3494	157.6464	suit_lgm_me	lin	10.0	23.9067	0.0	1
+PAM	suit_lgm_lin_sea10	4	-74.6453	0.364	158.0906	suit_lgm	lin	10.0	24.351	0.0	1
+PAM	same_island	4	-74.9645	-0.8029	158.7291	same_island			24.9894	0.0	1
+PAM	suit_lgm_cc_lin_sea10	4	-75.0968	0.2882	158.9936	suit_lgm_cc	lin	10.0	25.2539	0.0	1
+PAM	suit_lgm_mr_lin_sea10	4	-75.4705	0.3132	159.741	suit_lgm_mr	lin	10.0	26.0014	0.0	1
+PAM	suit_current_lin_sea10	4	-76.138	0.1252	161.076	suit_current	lin	10.0	27.3363	0.0	1
+PAM	suit_lig_lin_sea10	4	-76.1579	0.1153	161.1157	suit_lig	lin	10.0	27.3761	0.0	1
+PAM	suit_mh_lin_sea10	4	-76.2172	0.0898	161.2345	suit_mh	lin	10.0	27.4948	0.0	1
+PAP+PSA	suit_lgm_cc_lin_sea100	4	-153.3424	0.135	314.955	suit_lgm_cc	lin	100.0	0.0	0.207	1
+PAP+PSA	suit_lgm_cc_exp4_sea10	4	-153.3861	0.1263	315.0424	suit_lgm_cc	exp4	10.0	0.0874	0.109	1
+PAP+PSA	suit_lgm_exp4_sea10	4	-153.449	0.1428	315.1683	suit_lgm	exp4	10.0	0.2133	0.001	1
+PAP+PSA	suit_lgm_lin_sea100	4	-153.4698	0.1488	315.2099	suit_lgm	lin	100.0	0.2549	0.014	1
+PAP+PSA	suit_lgm_mr_exp4_sea10	4	-153.4966	0.1469	315.2635	suit_lgm_mr	exp4	10.0	0.3084	0.009	1
+PAP+PSA	suit_lgm_me_lin_sea100	4	-153.5423	0.1575	315.3549	suit_lgm_me	lin	100.0	0.3999	0.017	1
+PAP+PSA	suit_lgm_me_exp4_sea10	4	-153.5544	0.1565	315.3791	suit_lgm_me	exp4	10.0	0.4241	0.006	1
+PAP+PSA	suit_lgm_mr_lin_sea100	4	-153.5584	0.1508	315.3871	suit_lgm_mr	lin	100.0	0.4321	0.003	1
+PAP+PSA	ibd	4	-153.5622	0.1171	315.3946	ibd			0.4396	0.019	1
+PAP+PSA	suit_current_lin_sea10	4	-153.5831	0.1836	315.4365	suit_current	lin	10.0	0.4815	0.19	1
+PAP+PSA	suit_lig_lin_sea10	4	-153.5926	0.1313	315.4555	suit_lig	lin	10.0	0.5005	0.029	1
+PAP+PSA	suit_lgm_me_lin_sea10	4	-153.6004	0.1406	315.471	suit_lgm_me	lin	10.0	0.516	0.091	1
+PAP+PSA	suit_mh_lin_sea10	4	-153.6246	0.1577	315.5194	suit_mh	lin	10.0	0.5644	0.002	1
+PAP+PSA	suit_lgm_lin_sea10	4	-153.6852	0.1285	315.6406	suit_lgm	lin	10.0	0.6856	0.026	1
+PAP+PSA	suit_lig_exp4_sea10	4	-153.6884	0.1388	315.6471	suit_lig	exp4	10.0	0.6921	0.008	1
+PAP+PSA	suit_lgm_mr_lin_sea10	4	-153.7395	0.1216	315.7493	suit_lgm_mr	lin	10.0	0.7943	0.001	1
+PAP+PSA	suit_lgm_cc_exp8_sea10	4	-153.7897	0.1518	315.8496	suit_lgm_cc	exp8	10.0	0.8946	0.0	1
+PAP+PSA	coast_lgm_sea10	4	-153.8139	0.1391	315.8981	coast_lgm		10.0	0.9431	0.048	1
+PAP+PSA	suit_lig_lin_sea100	4	-153.8764	0.1432	316.0231	suit_lig	lin	100.0	1.0681	0.0	1
+PAP+PSA	suit_lgm_cc_lin_sea10	4	-153.9314	0.1407	316.1331	suit_lgm_cc	lin	10.0	1.1781	0.019	1
+PAP+PSA	suit_lgm_mr_exp8_sea10	4	-153.933	0.1555	316.1363	suit_lgm_mr	exp8	10.0	1.1813	0.0	1
+PAP+PSA	suit_lgm_exp8_sea10	4	-153.9403	0.1569	316.1509	suit_lgm	exp8	10.0	1.1959	0.0	1
+PAP+PSA	suit_lgm_me_exp8_sea10	4	-154.0283	0.1603	316.3268	suit_lgm_me	exp8	10.0	1.3718	0.0	1
+PAP+PSA	suit_mh_exp4_sea10	4	-154.0739	0.1458	316.4181	suit_mh	exp4	10.0	1.4631	0.0	1
+PAP+PSA	suit_lgm_cc_exp4_sea100	4	-154.0946	0.1849	316.4594	suit_lgm_cc	exp4	100.0	1.5044	0.006	1
+PAP+PSA	suit_lgm_cc_lin_sea1000	4	-154.129	0.1839	316.5283	suit_lgm_cc	lin	1000.0	1.5732	0.062	1
+PAP+PSA	suit_current_exp4_sea10	4	-154.1442	0.1499	316.5586	suit_current	exp4	10.0	1.6036	0.019	1
+PAP+PSA	suit_lig_exp8_sea10	4	-154.1446	0.1402	316.5595	suit_lig	exp8	10.0	1.6045	0.0	1
+PAP+PSA	coast_present_sea10	4	-154.1717	0.1344	316.6137	coast_present		10.0	1.6587	0.0	1
+PAP+PSA	suit_mh_exp8_sea10	4	-154.2216	0.138	316.7135	suit_mh	exp8	10.0	1.7585	0.0	1
+PAP+PSA	suit_current_exp8_sea10	4	-154.2451	0.1368	316.7604	suit_current	exp8	10.0	1.8054	0.0	1
+PAP+PSA	suit_mh_lin_sea100	4	-154.2834	0.1444	316.837	suit_mh	lin	100.0	1.882	0.0	1
+PAP+PSA	suit_lgm_lin_sea1000	4	-154.3348	0.1854	316.9399	suit_lgm	lin	1000.0	1.9849	0.01	1
+PAP+PSA	suit_lgm_mr_lin_sea1000	4	-154.3511	0.179	316.9724	suit_lgm_mr	lin	1000.0	2.0174	0.005	1
+PAP+PSA	suit_current_lin_sea100	4	-154.3604	0.1433	316.9911	suit_current	lin	100.0	2.036	0.0	1
+PAP+PSA	suit_lgm_mr_exp4_sea100	4	-154.4097	0.1816	317.0896	suit_lgm_mr	exp4	100.0	2.1346	0.005	1
+PAP+PSA	suit_lgm_exp4_sea100	4	-154.4135	0.1877	317.0972	suit_lgm	exp4	100.0	2.1422	0.0	1
+PAP+PSA	suit_lgm_me_lin_sea1000	4	-154.4598	0.1837	317.1899	suit_lgm_me	lin	1000.0	2.2349	0.007	1
+PAP+PSA	coast_lgm_sea10+suit_lgm_exp4_sea10	5	-153.4382	-0.0307	317.2846	coast_lgm_sea10+suit_lgm_exp4_sea10			2.3296	0.0	2
+PAP+PSA	coast_lgm_sea100	4	-154.5155	0.1693	317.3013	coast_lgm		100.0	2.3463	0.008	1
+PAP+PSA	ibd+suit_lgm_exp4_sea10	5	-153.4487	0.0063	317.3055	ibd+suit_lgm_exp4_sea10			2.3505	0.007	2
+PAP+PSA	suit_lgm_me_exp4_sea100	4	-154.5826	0.1852	317.4355	suit_lgm_me	exp4	100.0	2.4805	0.0	1
+PAP+PSA	ibd+same_paic	5	-153.5193	0.1254	317.4467	ibd+same_paic			2.4917	0.007	2
+PAP+PSA	ibd+coast_present_sea10	5	-153.5239	0.1497	317.456	ibd+coast_present_sea10			2.5009	0.0	2
+PAP+PSA	ibd+suit_current_lin_sea10	5	-153.5289	0.0668	317.466	ibd+suit_current_lin_sea10			2.511	0.003	2
+PAP+PSA	ibd+same_island	5	-153.5572	0.1201	317.5226	ibd+same_island			2.5676	0.0	2
+PAP+PSA	ibd+coast_lgm_sea10	5	-153.5576	0.1044	317.5234	ibd+coast_lgm_sea10			2.5684	0.0	2
+PAP+PSA	suit_lig_exp4_sea100	4	-154.7813	0.1441	317.833	suit_lig	exp4	100.0	2.8779	0.0	1
+PAP+PSA	suit_lgm_mr_exp8_sea100	4	-154.9228	0.1658	318.1158	suit_lgm_mr	exp8	100.0	3.1608	0.001	1
+PAP+PSA	suit_current_exp4_sea100	4	-154.9247	0.1206	318.1197	suit_current	exp4	100.0	3.1646	0.0	1
+PAP+PSA	suit_mh_exp4_sea100	4	-154.9493	0.126	318.1689	suit_mh	exp4	100.0	3.2139	0.0	1
+PAP+PSA	suit_lgm_cc_exp8_sea100	4	-154.9535	0.1699	318.1773	suit_lgm_cc	exp8	100.0	3.2223	0.003	1
+PAP+PSA	coast_lgm_sea1000	4	-154.9553	0.2093	318.1808	coast_lgm		1000.0	3.2258	0.027	1
+PAP+PSA	suit_lig_lin_sea1000	4	-154.9852	0.136	318.2406	suit_lig	lin	1000.0	3.2856	0.0	1
+PAP+PSA	suit_lgm_exp8_sea100	4	-155.0042	0.1626	318.2787	suit_lgm	exp8	100.0	3.3237	0.0	1
+PAP+PSA	suit_current_lin_sea1000	4	-155.0656	0.1129	318.4015	suit_current	lin	1000.0	3.4465	0.005	1
+PAP+PSA	suit_lgm_cc_exp4_sea1000	4	-155.069	0.1751	318.4083	suit_lgm_cc	exp4	1000.0	3.4533	0.004	1
+PAP+PSA	suit_lgm_me_exp8_sea100	4	-155.0889	0.1551	318.4481	suit_lgm_me	exp8	100.0	3.4931	0.0	1
+PAP+PSA	coast_present_sea100	4	-155.0981	0.1202	318.4665	coast_present		100.0	3.5114	0.0	1
+PAP+PSA	suit_mh_lin_sea1000	4	-155.1003	0.1169	318.4709	suit_mh	lin	1000.0	3.5159	0.002	1
+PAP+PSA	suit_current_exp8_sea100	4	-155.1011	0.1191	318.4725	suit_current	exp8	100.0	3.5175	0.0	1
+PAP+PSA	suit_lgm_mr_exp8_sea1000	4	-155.1082	0.1821	318.4867	suit_lgm_mr	exp8	1000.0	3.5316	0.0	1
+PAP+PSA	suit_lig_exp8_sea100	4	-155.1135	0.1236	318.4972	suit_lig	exp8	100.0	3.5422	0.0	1
+PAP+PSA	suit_lgm_mr_exp4_sea1000	4	-155.1136	0.165	318.4975	suit_lgm_mr	exp4	1000.0	3.5425	0.0	1
+PAP+PSA	suit_mh_exp8_sea100	4	-155.1175	0.1203	318.5052	suit_mh	exp8	100.0	3.5502	0.0	1
+PAP+PSA	suit_lgm_exp8_sea1000	4	-155.1505	0.1752	318.5712	suit_lgm	exp8	1000.0	3.6162	0.0	1
+PAP+PSA	suit_lgm_cc_exp8_sea1000	4	-155.1687	0.1717	318.6077	suit_lgm_cc	exp8	1000.0	3.6526	0.0	1
+PAP+PSA	suit_lgm_exp4_sea1000	4	-155.1814	0.1586	318.633	suit_lgm	exp4	1000.0	3.678	0.0	1
+PAP+PSA	suit_lgm_me_exp8_sea1000	4	-155.1884	0.1678	318.647	suit_lgm_me	exp8	1000.0	3.692	0.0	1
+PAP+PSA	same_island	4	-155.2352	-0.125	318.7406	same_island			3.7856	0.002	1
+PAP+PSA	suit_lgm_me_exp4_sea1000	4	-155.2737	0.1413	318.8178	suit_lgm_me	exp4	1000.0	3.8627	0.0	1
+PAP+PSA	same_paic	4	-155.399	-0.0909	319.0684	same_paic			4.1134	0.005	1
+PAP+PSA	suit_current_exp4_sea1000	4	-155.4002	0.0882	319.0706	suit_current	exp4	1000.0	4.1156	0.0	1
+PAP+PSA	suit_mh_exp4_sea1000	4	-155.4388	0.0828	319.1479	suit_mh	exp4	1000.0	4.1929	0.0	1
+PAP+PSA	suit_lig_exp4_sea1000	4	-155.4454	0.0842	319.161	suit_lig	exp4	1000.0	4.206	0.0	1
+PAP+PSA	suit_current_exp8_sea1000	4	-155.4905	0.0706	319.2513	suit_current	exp8	1000.0	4.2963	0.0	1
+PAP+PSA	suit_mh_exp8_sea1000	4	-155.4973	0.0688	319.2648	suit_mh	exp8	1000.0	4.3098	0.0	1
+PAP+PSA	coast_present_sea1000	4	-155.4992	0.0682	319.2686	coast_present		1000.0	4.3136	0.013	1
+PAP+PSA	suit_lig_exp8_sea1000	4	-155.5002	0.0682	319.2706	suit_lig	exp8	1000.0	4.3156	0.0	1

@@ -1,0 +1,11 @@
+pair	pop1	pop2	species	gap	lgm_land_bridge	n1	n2	tree_relation
+SK-WJ	SK	WJ	PAM	Borneo-Java (Java Sea)	yes	7	11	sister (1.00)
+BUE-MAR	BUE	MAR	PAP	Luzon-Marinduque (Greater Luzon)	yes	2	2	sister (0.89/0.93)
+PNG-SUL	PNG	SUL	PAM	New Guinea-Sulawesi	no	10	11	sister (0.57/0.59)
+APY-MDO	APY	MDO	PAP	Luzon-Mindoro (Verde Island Passage)	no	6	9	sister (0.58/0.63)
+CAG-PALp	CAG	PALp	PAP	Luzon-Palawan (Mindoro Strait)	no	3	10	sister (0.56/0.56)
+QL-TUA	QL	TUA	PAM	Australia-Kei	no	6	10	QL sister to AMB+TUA (AMB n=1)
+PAL-SAB	PAL	SAB	PAM	Palawan-Borneo (Balabac Strait)	no	4	10	PAL sister to PON+SAB (PON same island as SAB)
+GAB-MDA	GAB	MDA	PAP/PSA	Luzon-Mindanao	no	5	7	MDA sister to GAB+LAM (LAM n=1)
+AUR-TW	AUR	TW	PAP	Luzon-Taiwan (Luzon Strait)	no	8	13	APL+AUR sister to BAT+TW (APL same island; BAT n=1)
+FUG-MAD	FUG	MAD	PAP	Babuyan-Luzon (Babuyan Channel)	no	5	6	MAD sister to CAG+PALp+FUG (CAG, PALp paired)

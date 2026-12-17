@@ -1,0 +1,15 @@
+locus_id	model_class	chrom	start	end	nearest_distance_bp	assigned_within_10kb	n_nearest_mrnas	n_orchid_genes	n_arabidopsis_ids	arabidopsis_ids	status
+RAD00167	balancing_selection	NW_018164444.1	31416227	31416600	13222	False	0	0	0		no_mrna_within_10kb
+RAD00505	balancing_selection	NW_018164500.1	539021	539257	0	True	2	1	1	AT3G47520	mapped
+RAD00521	balancing_selection	NW_018164503.1	1477469	1478603	0	True	1	1	0		nearest_mrna_no_AT_mapping
+RAD00833	balancing_selection	NW_018164640.1	767643	767978	0	True	1	1	1	AT1G79130	mapped
+RAD01033	balancing_selection	NW_018164724.1	252867	253143	0	True	3	1	1	AT5G11350	mapped
+RAD01116	balancing_selection	NW_018164789.1	1899099	1899271	0	True	2	1	1	AT3G24495	mapped
+RAD01142	balancing_selection	NW_018164808.1	102116	102356	6795	True	1	1	1	AT3G46920	mapped
+RAD01366	balancing_selection	NW_018164957.1	240456	242900	28448	False	0	0	0		no_mrna_within_10kb
+RAD01425	balancing_selection	NW_018164992.1	3723631	3723948	3334	True	1	1	1	AT2G22660	mapped
+RAD01430	balancing_selection	NW_018165008.1	503937	504556	0	True	1	1	1	AT4G35280	mapped
+RAD01783	balancing_selection	NW_018165501.1	189292	189553	70046	False	0	0	0		no_mrna_within_10kb
+RAD01827	balancing_selection	NW_018165626.1	58724	59155	0	True	3	1	1	AT5G13410	mapped
+RAD01872	balancing_selection	NW_018165746.1	1008776	1009056	0	True	2	1	1	AT1G14570	mapped
+RAD02067	balancing_selection	NW_018222856.1	575	1218		False	0	0	0		no_mrna_within_10kb

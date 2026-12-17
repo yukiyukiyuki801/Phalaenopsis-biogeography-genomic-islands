@@ -1,0 +1,17 @@
+population_set	subset	n_trios	n_sig_FDR05	frac_sig_excess_toward_closer	null_mean_frac	p_frac(one-sided)	spearman_rho	null_mean_rho	p_rho(one-sided)	n_pops_analysed	strata	n_perm
+20 pops (n >= 3)	all	1140	188	0.691	0.567	0.184	0.245	0.1	0.0699	20	species	9999
+20 pops (n >= 3)	P3_other_species	716	118	0.703	0.523	0.183	0.359	0.033	0.03	20	species	9999
+20 pops (n >= 3)	P3_differs_any	936	141	0.745	0.591	0.1822	0.344	0.129	0.0317	20	species	9999
+20 pops (n >= 3)	legacy_156	900	136	0.757	0.594	0.1723	0.36	0.13	0.0285	20	species	9999
+20 pops (n >= 3)	all	1140	188	0.691	0.566	0.1785	0.245	0.096	0.0598	20	lineage	9999
+20 pops (n >= 3)	P3_other_species	716	118	0.703	0.526	0.1783	0.359	0.044	0.0204	20	lineage	9999
+20 pops (n >= 3)	P3_differs_any	936	141	0.745	0.588	0.1719	0.344	0.122	0.022	20	lineage	9999
+20 pops (n >= 3)	legacy_156	900	136	0.757	0.591	0.1632	0.36	0.127	0.0218	20	lineage	9999
+29 pops	all	3654	398	0.621	0.538	0.1896	0.16	0.073	0.056	29	species	9999
+29 pops	P3_other_species	1801	210	0.662	0.53	0.203	0.255	0.04	0.0421	29	species	9999
+29 pops	P3_differs_any	2809	277	0.671	0.554	0.1767	0.235	0.099	0.0263	29	species	9999
+29 pops	legacy_156	2673	264	0.678	0.557	0.1783	0.245	0.106	0.032	29	species	9999
+29 pops	all	3654	398	0.621	0.537	0.1866	0.16	0.072	0.0549	29	lineage	9999
+29 pops	P3_other_species	1801	210	0.662	0.531	0.1983	0.255	0.044	0.0334	29	lineage	9999
+29 pops	P3_differs_any	2809	277	0.671	0.554	0.1733	0.235	0.099	0.0251	29	lineage	9999
+29 pops	legacy_156	2673	264	0.678	0.557	0.1805	0.245	0.105	0.0299	29	lineage	9999

@@ -1,0 +1,4 @@
+tail	n_loci	divergence_with_gene_flow	allopatric_selection	recurrent_selection	balancing_selection	mean_fst	median_fst	mean_dxy	mean_pi1	mean_pi2	sd_log_dxy	cor_dxy_pi1	cor_dxy_fst
+0.25	666	1	7	3	1	0.12554	0.086435	0.0069389	0.0048898	0.0065295	1.2708	0.90737	0.67018
+0.1	666	0	0	0	0	0.12554	0.086435	0.0069389	0.0048898	0.0065295	1.2708	0.90737	0.67018
+0.05	666	0	0	0	0	0.12554	0.086435	0.0069389	0.0048898	0.0065295	1.2708	0.90737	0.67018

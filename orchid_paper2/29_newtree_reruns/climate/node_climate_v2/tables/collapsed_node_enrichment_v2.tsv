@@ -1,0 +1,25 @@
+calibration	scheme	null	approach	category	n_nodes	observed_count	observed_fraction	null_mean_fraction	enrichment_ratio	p_enriched_one_sided	q_enriched_BH_categories
+zhang	lr04_mis	local_W100	Median posterior age	Glacial	28	13	0.4642857142857143	0.4549490663352049	1.0205224027070103	0.5741	0.5996
+zhang	lr04_mis	local_W100	Median posterior age	Interglacial	28	15	0.5357142857142857	0.5450509336647951	0.9828701367636746	0.5996	0.5996
+zhang	lr04_mis	local_W100	Highest posterior class	Glacial	28	5	0.17857142857142858	0.33746588944608746	0.5291540098009123	0.9786	0.9786
+zhang	lr04_mis	local_W100	Highest posterior class	Interglacial	28	23	0.8214285714285714	0.6625341105539125	1.2398283474669929	0.0756	0.1512
+zhang	lr04cycle_sealevel4	local_W100	Median posterior age	Glacial lowstand	28	7	0.25	0.2481998199819982	1.0072529465095195	0.5832	0.7776000000000001
+zhang	lr04cycle_sealevel4	local_W100	Median posterior age	Deglaciation/rising	28	1	0.03571428571428571	0.1029174346006029	0.3470188103005484	0.9196	0.9196
+zhang	lr04cycle_sealevel4	local_W100	Median posterior age	Interglacial highstand	28	12	0.42857142857142855	0.37516251625162517	1.1423620697862615	0.3299	0.7776000000000001
+zhang	lr04cycle_sealevel4	local_W100	Median posterior age	Glaciation/falling	28	8	0.2857142857142857	0.2737202291657737	1.0438186705639794	0.5484	0.7776000000000001
+zhang	lr04cycle_sealevel4	local_W100	Highest posterior class	Glacial lowstand	28	3	0.10714285714285714	0.07418241824182416	1.4443160479560888	0.341	0.682
+zhang	lr04cycle_sealevel4	local_W100	Highest posterior class	Deglaciation/rising	28	0	0.0	0.0		1.0	1.0
+zhang	lr04cycle_sealevel4	local_W100	Highest posterior class	Interglacial highstand	28	22	0.7857142857142857	0.6468539711113969	1.2146702668676594	0.1298	0.5192
+zhang	lr04cycle_sealevel4	local_W100	Highest posterior class	Glaciation/falling	28	3	0.10714285714285714	0.27896361064677894	0.38407467158331415	0.9903	1.0
+givnish	lr04_mis	local_W100	Median posterior age	Glacial	28	13	0.4642857142857143	0.46281413855671283	1.003179625699402	0.5911	0.5985
+givnish	lr04_mis	local_W100	Median posterior age	Interglacial	28	15	0.5357142857142857	0.5371858614432871	0.9972605836552593	0.5985	0.5985
+givnish	lr04_mis	local_W100	Highest posterior class	Glacial	28	9	0.32142857142857145	0.3586001457288586	0.896342556624634	0.7531	0.7531
+givnish	lr04_mis	local_W100	Highest posterior class	Interglacial	28	19	0.6785714285714286	0.6413998542711414	1.0579538240502522	0.4482	0.7531
+givnish	lr04cycle_sealevel4	local_W100	Median posterior age	Glacial lowstand	28	5	0.17857142857142858	0.2484105553412484	0.718856041870363	0.8677	0.8677
+givnish	lr04cycle_sealevel4	local_W100	Median posterior age	Deglaciation/rising	28	2	0.07142857142857142	0.08634434872058634	0.8272524199553238	0.7276	0.8677
+givnish	lr04cycle_sealevel4	local_W100	Median posterior age	Interglacial highstand	28	12	0.42857142857142855	0.3629470089866129	1.180809919795306	0.2766	0.8677
+givnish	lr04cycle_sealevel4	local_W100	Median posterior age	Glaciation/falling	28	9	0.32142857142857145	0.30229808695155225	1.0632835115495956	0.5056	0.8677
+givnish	lr04cycle_sealevel4	local_W100	Highest posterior class	Glacial lowstand	28	1	0.03571428571428571	0.08215464403583214	0.43472022955523676	0.8759	1.0
+givnish	lr04cycle_sealevel4	local_W100	Highest posterior class	Deglaciation/rising	28	0	0.0	0.0		1.0	1.0
+givnish	lr04cycle_sealevel4	local_W100	Highest posterior class	Interglacial highstand	28	15	0.5357142857142857	0.6092287800208592	0.8793318754507027	0.7915	1.0
+givnish	lr04cycle_sealevel4	local_W100	Highest posterior class	Glaciation/falling	28	12	0.42857142857142855	0.30861657594330866	1.3886857089949536	0.127	0.508

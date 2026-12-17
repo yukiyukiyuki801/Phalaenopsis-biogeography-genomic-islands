@@ -1,0 +1,26 @@
+{
+  "organism": "athaliana",
+  "query": [
+    "AT1G14570",
+    "AT1G79130",
+    "AT2G22660",
+    "AT3G24495",
+    "AT3G46920",
+    "AT3G47520",
+    "AT4G35280",
+    "AT5G11350",
+    "AT5G13410"
+  ],
+  "sources": [
+    "GO:BP",
+    "GO:MF",
+    "GO:CC"
+  ],
+  "ordered": false,
+  "all_results": true,
+  "no_evidences": false,
+  "no_iea": false,
+  "significance_threshold_method": "fdr",
+  "user_threshold": 0.05,
+  "domain_scope": "known"
+}

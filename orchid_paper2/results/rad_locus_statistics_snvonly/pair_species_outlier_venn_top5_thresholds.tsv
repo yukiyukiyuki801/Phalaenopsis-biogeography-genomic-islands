@@ -1,0 +1,16 @@
+panel	set_unit	set_label	metric	tail	quantile	threshold	n_outlier_loci
+High FST	pair	PAM-PAP	hudson_fst	upper	0.95	0.40599155445999996	29
+High FST	pair	PAM-PSA	hudson_fst	upper	0.95	0.47156477386499907	29
+High FST	pair	PAP-PSA	hudson_fst	upper	0.95	0.219374103285	29
+High dXY	pair	PAM-PAP	dxy	upper	0.95	0.020469629005999995	29
+High dXY	pair	PAM-PSA	dxy	upper	0.95	0.02058228303549998	29
+High dXY	pair	PAP-PSA	dxy	upper	0.95	0.020002937162999966	29
+Low pi	species	PAM	pi	lower	0.05	0.0004063710901367066	29
+Low pi	species	PAP	pi	lower	0.05	0.0005409504620710587	29
+Low pi	species	PSA	pi	lower	0.05	0.0003024644096183754	29
+Low Tajima's D	species	PAM	tajima_d	lower	0.05	-2.2302639296973665	29
+Low Tajima's D	species	PAP	tajima_d	lower	0.05	-2.260036331947822	29
+Low Tajima's D	species	PSA	tajima_d	lower	0.05	-1.9223885397988636	26
+High Tajima's D	species	PAM	tajima_d	upper	0.95	0.60174650722011	29
+High Tajima's D	species	PAP	tajima_d	upper	0.95	-0.1676933820470147	29
+High Tajima's D	species	PSA	tajima_d	upper	0.95	0.7435199876730607	25

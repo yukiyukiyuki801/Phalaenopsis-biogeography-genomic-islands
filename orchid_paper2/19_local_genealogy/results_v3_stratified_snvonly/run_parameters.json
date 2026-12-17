@@ -1,0 +1,12 @@
+{
+  "all_metrics": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/19_local_genealogy/results/all650_diploid_distance_metrics.tsv",
+  "phased_metrics": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/19_local_genealogy/results/locus_balanced_distance_metrics.tsv",
+  "class_table": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/results/rad_locus_classes_snvonly_manuscript/rad_locus_statistics.four_models_central25_dxy_nuclear.tsv",
+  "class_column": "four_model_class_central25_dxy",
+  "pair": "PAP-PSA",
+  "drop_missing": true,
+  "outdir": "/gpfs/ycga/work/coughlan/ps2327/orchid_project/orchid_paper2/19_local_genealogy/results_v3_stratified_snvonly",
+  "nperm": 49999,
+  "seed": 20261214,
+  "chunk": 2000
+}

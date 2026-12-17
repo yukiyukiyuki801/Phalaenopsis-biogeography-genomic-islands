@@ -1,0 +1,8 @@
+model	x1	x2	r_x1_x2	vif	R2_total	unique_x1	unique_x2	common
+ibd+same_island	ibd	same_island	-0.287	1.09	0.2388	0.2029	0.0027	0.0331
+ibd+same_paic	ibd	same_paic	-0.384	1.17	0.2581	0.1533	0.022	0.0828
+ibd+coast_present_sea10	ibd	coast_present_sea10	0.602	1.57	0.2837	0.0659	0.0477	0.1702
+ibd+coast_lgm_sea10	ibd	coast_lgm_sea10	0.591	1.54	0.2523	0.1001	0.0162	0.1359
+ibd+suit_lgm_exp4_sea100	ibd	suit_lgm_exp4_sea100	0.805	2.85	0.2439	0.0468	0.0079	0.1892
+ibd+suit_current_exp4_sea100	ibd	suit_current_exp4_sea100	0.819	3.04	0.2362	0.0821	1e-04	0.1539
+coast_lgm_sea10+suit_lgm_exp4_sea100	coast_lgm_sea10	suit_lgm_exp4_sea100	0.861	3.87	0.1973	2e-04	0.0452	0.1519

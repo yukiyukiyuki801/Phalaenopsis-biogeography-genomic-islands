@@ -1,0 +1,194 @@
+IQ-TREE 3.0.1 built Jul  9 2025
+
+Input file name: nuclear.fasta
+User tree file name: nuclear.treefile
+Type of analysis: tree reconstruction
+Random seed number: 162
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 30 sequences with 73747 nucleotide sites
+Number of constant sites: 71601 (= 97.0901% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 71601 (= 97.0901% of all sites)
+Number of parsimony informative sites: 641
+Number of distinct site patterns: 10529
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: K3Pu+F+I+R3
+
+Rate parameter R:
+
+  A-C: 1.0000
+  A-G: 3.2577
+  A-T: 0.7560
+  C-G: 0.7560
+  C-T: 3.2577
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.2665
+  pi(C) = 0.2345
+  pi(G) = 0.2358
+  pi(T) = 0.2633
+
+Rate matrix Q:
+
+  A    -0.961    0.1875    0.6143    0.1592
+  C    0.2131    -1.042    0.1426     0.686
+  G    0.6943    0.1418    -1.047    0.2106
+  T    0.1611    0.6109    0.1886   -0.9606
+
+Model of rate heterogeneity: Invar+FreeRate with 3 categories
+Proportion of invariable sites: 0.5995
+Site proportion and rates:  (0.1984,1.063) (0.1921,1.111) (0.009994,57.6)
+
+ Category  Relative_rate  Proportion
+  0         0              0.5995
+  1         1.063          0.1984
+  2         1.111          0.1921
+  3         57.6           0.009994
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -121330.8305 (s.e. 399.2801)
+Unconstrained log-likelihood (without tree): -338975.8944
+Number of free parameters (#branches + #model parameters): 67
+Akaike information criterion (AIC) score: 242795.6610
+Corrected Akaike information criterion (AICc) score: 242795.7847
+Bayesian information criterion (BIC) score: 243412.6235
+
+Total tree length (sum of branch lengths): 0.0521
+Sum of internal branch lengths: 0.0100 (19.1704% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0000) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AMB' is drawn at root
+
++--AMB
+| (99.3/100)
+|                  +--PAL
+|               +--| (97.1/97)
+|               |  |              +--APL
+|               |  |           +--| (82/56)
+|               |  |           |  +**APY
+|               |  |        +--| (97.3/36)
+|               |  |        |  |  +--AUR
+|               |  |        |  +**| (0/48)
+|               |  |        |     |  +--BAT
+|               |  |        |     +--| (90.8/57)
+|               |  |        |        +--TW
+|               |  |     +--| (24.9/13)
+|               |  |     |  |           +**CAG
+|               |  |     |  |        +--| (45.1/85)
+|               |  |     |  |        |  +**PALp
+|               |  |     |  |     +--| (91.6/57)
+|               |  |     |  |     |  +**FUG
+|               |  |     |  |  +--| (88.5/49)
+|               |  |     |  |  |  |  +**MAD
+|               |  |     |  |  |  +--|
+|               |  |     |  |  |     +-----------------------------------------------PEQ
+|               |  |     |  +--| (78.7/15)
+|               |  |     |     +---ILO
+|               |  |  +--| (99.5/51)
+|               |  |  |  +**MDA
+|               |  +--| (64.6/35)
+|               |     |           +--BUE
+|               |     |        +--| (64.2/92)
+|               |     |        |  +--MAR
+|               |     |     +--| (90.2/91)
+|               |     |     |  +---DO
+|               |     |  +--| (57.8/58)
+|               |     |  |  +**MDO
+|               |     +--| (73.8/34)
+|               |        |  +--CAS
+|               |        +--| (75.7/37)
+|               |           |  +--GAB
+|               |           +--| (86.2/83)
+|               |              +--LAM
+|            +--| (48.8/64)
+|            |  |  +**PON
+|            |  +--| (97.2/100)
+|            |     +**SAB
+|        +---| (100/100)
+|        |   |     +**SK
+|        |   |  +--| (88.8/99)
+|        |   |  |  +**WJ
+|        |   +--| (100/100)
+|        |      +--SUR
+|     +--| (100/100)
+|     |  +--PNG
+|  +**| (34.5/76)
+|  |  +**SUL
++--| (0/76)
+|  +--QL
+|
++**TUA
+
+Tree in newick format:
+
+(AMB:0.0000692214,((((((PAL:0.0001143945,(((((APL:0.0000732121,APY:0.0000011976)82/56:0.0000858017,(AUR:0.0001751164,(BAT:0.0017650626,TW:0.0003123435)90.8/57:0.0003862549)0/48:0.0000009825)97.3/36:0.0004281802,((((CAG:0.0000005828,PALp:0.0000009349)45.1/85:0.0000373673,FUG:0.0000010557)91.6/57:0.0001306071,(MAD:0.0000009980,PEQ:0.0258160732):0.0000583564)88.5/49:0.0000987457,ILO:0.0025807273)78.7/15:0.0000471563)24.9/13:0.0004614132,MDA:0.0000005828)99.5/51:0.0000526795,((((BUE:0.0012969433,MAR:0.0012509697)64.2/92:0.0001488191,DO:0.0021547020)90.2/91:0.0003327847,MDO:0.0000109550)57.8/58:0.0002619391,(CAS:0.0020098059,(GAB:0.0002809975,LAM:0.0016036107)86.2/83:0.0001809921)75.7/37:0.0002477432)73.8/34:0.0002345958)64.6/35:0.0005424182)97.1/97:0.0002249941,(PON:0.0000005828,SAB:0.0000005828)97.2/100:0.0002407380)48.8/64:0.0015708100,((SK:0.0000005828,WJ:0.0000005828)88.8/99:0.0001192953,SUR:0.0018353495)100/100:0.0015296730)100/100:0.0026287577,PNG:0.0001671606)100/100:0.0001153832,SUL:0.0000005828)34.5/76:0.0000005854,QL:0.0002256960)0/76:0.0002267129,TUA:0.0000005828)99.3/100;
+
+
+USER TREES
+----------
+
+See au_nuclear_data.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -124804.7608  3473.7       0 -      0 -      0 -         0 - 3.65e-88 - 
+  2   -121331.05       0       1 +      1 +      1 +         1 +        1 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t au_nuclear_data.treefile -m "K3Pu{3.25773,0.756026}+F{0.26649,0.234467,0.235766,0.263277}+I{0.59946}+R3{0.198426,1.06273,0.192119,1.11111,0.00999419,57.5996}" --length 73747
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s nuclear.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s nuclear.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Dec 15 08:17:43 2026
+Total CPU time used: 27.8 seconds (0h:0m:27s)
+Total wall-clock time used: 18.3 seconds (0h:0m:18s)
+

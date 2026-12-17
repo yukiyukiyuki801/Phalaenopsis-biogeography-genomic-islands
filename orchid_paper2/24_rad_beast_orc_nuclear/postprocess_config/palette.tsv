@@ -1,0 +1,5 @@
+lineage	colour	source
+PAM	#0072B2	FigS16 palette (scripts/43_plot_rad_locus_statistics.R line 16)
+PAP	#D55E00	FigS16 palette
+PSA	#009E73	FigS16 palette
+PEQ	#4D4D4D	outgroup grey (as in 110)

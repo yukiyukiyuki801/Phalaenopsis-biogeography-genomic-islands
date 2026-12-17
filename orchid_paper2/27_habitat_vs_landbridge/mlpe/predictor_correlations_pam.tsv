@@ -1,0 +1,9 @@
+gen	ibd	coast_present_sea100	coast_lgm_sea100	suit_current_lin_sea100	suit_lgm_lin_sea100	suit_lig_lin_sea100	suit_mh_lin_sea100
+gen	1	0.486	0.328	0.256	0.387	0.481	0.265	0.368
+ibd	0.486	1	0.425	0.37	0.888	0.904	0.778	0.886
+coast_present_sea100	0.328	0.425	1	0.922	0.476	0.358	0.556	0.447
+coast_lgm_sea100	0.256	0.37	0.922	1	0.436	0.36	0.553	0.442
+suit_current_lin_sea100	0.387	0.888	0.476	0.436	1	0.862	0.932	0.972
+suit_lgm_lin_sea100	0.481	0.904	0.358	0.36	0.862	1	0.807	0.869
+suit_lig_lin_sea100	0.265	0.778	0.556	0.553	0.932	0.807	1	0.933
+suit_mh_lin_sea100	0.368	0.886	0.447	0.442	0.972	0.869	0.933	1

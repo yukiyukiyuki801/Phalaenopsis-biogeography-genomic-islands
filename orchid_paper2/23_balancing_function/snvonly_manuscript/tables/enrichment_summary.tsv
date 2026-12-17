@@ -1,0 +1,4 @@
+background	n_input_AT_genes	n_returned_GO_terms	n_significant_GO_terms	min_adjusted_p	database_version
+RAD_custom_primary	9	266	0	0.1679447852760777	e114_eg62_p19_9dc92ac8
+annotated_paper1_sensitivity	9	266	0	0.07946934652024447	e114_eg62_p19_9dc92ac8
+known_paper1_sensitivity	9	266	0	0.05548574045089413	e114_eg62_p19_9dc92ac8

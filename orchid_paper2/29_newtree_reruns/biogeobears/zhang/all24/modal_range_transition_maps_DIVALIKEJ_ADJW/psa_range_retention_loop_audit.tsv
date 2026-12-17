@@ -1,0 +1,2 @@
+node	age_Ma	time_bin	parent_range	parent_probability	daughter1	daughter1_range	daughter1_probability	daughter2	daughter2_range	daughter2_probability	classification	minimum_modal_probability	descendant_tips	bin_id	region	retained_daughter	loop_species	interpretation
+43	1.2981	1–1.5	G	0.917334833664403	44	G	0.761316234718982	MDA	G	1.0	unchanged	0.761316234718982	GAB,LAM,MDA	1	G	MDA	PSA	PSA daughter retains parental range; not a sympatry event assignment

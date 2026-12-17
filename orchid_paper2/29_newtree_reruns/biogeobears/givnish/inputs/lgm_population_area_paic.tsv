@@ -1,0 +1,30 @@
+pop	area_code	island	paic	lgm_patch	area_name
+TW	A	Taiwan	Taiwan	1	Taiwan
+APL	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+APY	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+AUR	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+BAT	B	Batan	Batanes	127	Northern Luzon-Batanes-Babuyan
+CAG	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+CAS	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+FUG	B	Fuga	Babuyan	147	Northern Luzon-Batanes-Babuyan
+ILO	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+MAD	B	Luzon	Greater_Luzon	156	Northern Luzon-Batanes-Babuyan
+BUE	C	Luzon	Greater_Luzon	156	Southern Luzon-Bicol
+GAB	C	Luzon	Greater_Luzon	156	Southern Luzon-Bicol
+MAR	C	Marinduque	Greater_Luzon	156	Southern Luzon-Bicol
+MDO	E	Mindoro	Mindoro	204	Mindoro
+PAL	F	Palawan	Greater_Palawan	1	Palawan
+PALp	F	Palawan	Greater_Palawan	1	Palawan
+DO	G	Mindanao	Greater_Mindanao	156	Mindanao
+LAM	G	Mindanao	Greater_Mindanao	156	Mindanao
+MDA	G	Mindanao	Greater_Mindanao	156	Mindanao
+PON	H	Borneo	Sundaland	1	Borneo
+SAB	H	Borneo	Sundaland	1	Borneo
+SK	H	Borneo	Sundaland	1	Borneo
+SUR	I	Java	Sundaland	1	Java
+WJ	I	Java	Sundaland	1	Java
+AMB	J	Ambon	Ambon	744	Sulawesi-Moluccas-Lesser Sunda Islands
+SUL	J	Sulawesi	Sulawesi	568	Sulawesi-Moluccas-Lesser Sunda Islands
+TUA	J	Kei	Kei	847	Sulawesi-Moluccas-Lesser Sunda Islands
+PNG	K	New_Guinea	Sahul	600	New Guinea-Queensland
+QL	K	Australia	Sahul	600	New Guinea-Queensland

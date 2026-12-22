@@ -78,6 +78,15 @@ for a_, b_ in [("ax.set_facecolor('#EAF4FA')", "ax.set_facecolor('#DCE6EE')"),
 # 2026-12-16: final width 17 cm = 0.478 x source; raise every 10-12 pt font to 13.5 pt so text is >= 6.4 pt in print
 code = code.replace("xytext=(-.17,-.55)", "xytext=(-.25,-.55)").replace("fontsize=10", "fontsize=13.5").replace("fontsize=12", "fontsize=13.5").replace("labelsize=12", "labelsize=13.5")
 ns = dict(old.__dict__); ns["export"] = export; ns["OUTDIR"] = OUT
+# 2026-12-21: 1000-km bar in open sea at top right of the inset; length in degrees of
+# longitude = km / (111.32 cos(lat)) at the bar latitude (inset is plate carree with equal aspect).
+map_code = map_code.rstrip("\n") + """
+    import math as _m
+    _lat,_km,_x1=22.5,1000,156.0;_x0=_x1-_km/(111.32*_m.cos(_m.radians(_lat)))
+    for _xs,_ys in (([_x0,_x1],[_lat,_lat]),([_x0,_x0],[_lat,_lat+.8]),([_x1,_x1],[_lat,_lat+.8])):
+        ax.plot(_xs,_ys,color='black',lw=1.2,solid_capstyle='butt',zorder=6)
+    ax.text((_x0+_x1)/2,_lat+1.1,f'{_km} km',ha='center',va='bottom',fontsize=13,zorder=6)
+"""
 exec(compile(map_code, "draw_map", "exec"), ns); exec(compile(code, "tree_figure", "exec"), ns)
 for cal, name in [("givnish", "Fig2_newtree"), ("zhang", "FigS5b_newtree_zhang")]:
     ns["tree_figure"](cal, name)

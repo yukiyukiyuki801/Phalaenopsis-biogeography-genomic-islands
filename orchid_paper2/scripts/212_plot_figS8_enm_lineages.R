@@ -36,6 +36,8 @@ for (l in names(lin)) {
   panels[[k]] <- base_map(dd, "", lgm = TRUE, mess_scale, show_legend = FALSE, species = lin[[l]]$sp, psize = .8) +
     labs(title = "LGM MESS", tag = letters[k]) + TAGTH
 }
+# 2026-12-21: km scale bar in panel a only; all ten maps share one extent. Open sea, top right.
+panels[[1]] <- panels[[1]] + scale_bar(1000, 148, 20, text_pt = 6.5, gap = 1.5)
 row_lab <- function(t) wrap_elements(full = grid::textGrob(t, rot = 90, gp = grid::gpar(fontsize = 7, fontface = "italic", fontfamily = "Helvetica")))
 dummy <- data.table(x = 120, y = 0, v = 0)
 leg_sp   <- get_legend_grob(base_map(dummy, "", FALSE, scale_fill_gradient(guide = "none"), TRUE))

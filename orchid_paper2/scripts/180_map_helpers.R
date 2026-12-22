@@ -70,3 +70,16 @@ get_legend_grob <- function(p) {
   g$grobs[[i[1]]]
 }
 cowplot_free_legend <- function(p) wrap_elements(full = get_legend_grob(p))
+# 2026-12-21: km scale bar for lon/lat maps; the length in degrees of longitude is
+# km / (111.32 cos(lat)) at the latitude where the bar is drawn. x_right = longitude of the bar's right end;
+# text_pt = label size in pt; tick = end-tick height in degrees of latitude. Returns ggplot layers (annotate).
+# bg: fill of a borderless box behind the label (e.g. "white" on gridded theme_bw maps so grid lines do not cross the text).
+scale_bar <- function(km, x_right, lat, text_pt = 6.5, tick = 0.6, colour = "black", lw = 0.45, family = "Helvetica", gap = 0.5, bg = NA) {
+  deg <- km / (111.32 * cos(lat * pi / 180)); x0 <- x_right - deg
+  list(annotate("segment", x = x0, xend = x_right, y = lat, yend = lat, colour = colour, linewidth = lw, lineend = "butt"),
+       annotate("segment", x = c(x0, x_right), xend = c(x0, x_right), y = lat, yend = lat + tick, colour = colour, linewidth = lw, lineend = "butt"),
+       if (is.na(bg)) annotate("text", x = (x0 + x_right) / 2, y = lat + gap, label = paste(km, "km"), size = text_pt / .pt,
+                family = family, colour = colour, vjust = 0)
+       else annotate("label", x = (x0 + x_right) / 2, y = lat + gap, label = paste(km, "km"), size = text_pt / .pt,
+                     family = family, colour = colour, vjust = 0, fill = bg, label.size = 0, label.padding = unit(0.05, "lines")))
+}

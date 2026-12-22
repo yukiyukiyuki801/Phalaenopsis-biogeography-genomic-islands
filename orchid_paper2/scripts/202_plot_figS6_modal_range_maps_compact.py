@@ -371,6 +371,12 @@ for i in range(nrow * ncol):
     ax.text(.025, .975, f'{hi:g}–{lo:g} Ma', transform=ax.transAxes, ha='left', va='top', fontsize=7.5,
             weight='bold', zorder=7)
     ax.set_xlim(104, 158); ax.set_ylim(-21, 27); ax.set_aspect('equal')
+    if i == 0:  # 2026-12-21: km scale bar in the first map only (all maps share one extent); open sea, top right
+        _lat, _km, _x1 = 23.0, 1000, 156.0
+        _x0 = _x1 - _km / (111.32 * math.cos(math.radians(_lat)))
+        for _xs, _ys in (([_x0, _x1], [_lat, _lat]), ([_x0, _x0], [_lat, _lat + .7]), ([_x1, _x1], [_lat, _lat + .7])):
+            ax.plot(_xs, _ys, color='black', lw=.8, solid_capstyle='butt', zorder=7)
+        ax.text((_x0 + _x1) / 2, _lat + .9, f'{_km} km', ha='center', va='bottom', fontsize=7, zorder=7)
     ax.set_xticks([]); ax.set_yticks([])
     for sp in ax.spines.values():
         sp.set_edgecolor(FRAME); sp.set_linewidth(.5)

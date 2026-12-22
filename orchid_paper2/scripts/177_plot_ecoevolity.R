@@ -46,16 +46,19 @@ map_panel <- function(xlim, ylim, label = TRUE, base = 9) {
     coord_quickmap(xlim = xlim, ylim = ylim, expand = FALSE) + labs(x = NULL, y = NULL) + theme_bw(base)
 }
 PH <- list(x = c(116.5, 124.5), y = c(5, 23.2))
+scale_bar <- local({ source(file.path(R, "scripts/180_map_helpers.R"), local = TRUE); scale_bar })  # 2026-12-21 km scale bar helper
 pa_main <- map_panel(c(104, 150), c(-20, 25.5), label = FALSE) +
   annotate("rect", xmin = PH$x[1], xmax = PH$x[2], ymin = PH$y[1], ymax = PH$y[2], fill = NA, colour = "black", linewidth = 0.4) +
   geom_label_repel(data = seg[!(mx >= PH$x[1] & mx <= PH$x[2] & my >= PH$y[1] & my <= PH$y[2])],
                    aes(mx, my, label = pair, colour = gap_type), size = 2.3, min.segment.length = 0,
                    label.padding = unit(0.1, "lines"), seed = 1, show.legend = FALSE) +
   scale_x_continuous(breaks = seq(110, 140, 10)) +
+  scale_bar(1000, 148, 21.5, text_pt = 8, tick = 0.6, gap = 0.75, lw = 0.5, family = "", bg = "white") +  # 2026-12-21 scale bar, open sea top right
   theme(legend.position = "bottom", legend.box = "vertical", legend.box.just = "left", legend.text = element_text(size = 7),
         legend.title = element_text(size = 7, face = "bold"), legend.margin = margin(1, 0, 1, 0),
         legend.spacing.y = unit(3, "pt"), legend.key.size = unit(9, "pt"), legend.key.spacing.x = unit(8, "pt"))
 pa_zoom <- map_panel(PH$x, PH$y, label = TRUE) + scale_x_continuous(breaks = c(118, 120, 122, 124)) +
+  scale_bar(250, 124.2, 22.2, text_pt = 8, tick = 0.15, gap = 0.2, lw = 0.5, family = "", bg = "white") +  # 2026-12-21 scale bar, open sea top right
   theme(legend.position = "none")
 pmap <- (pa_main | pa_zoom) + plot_layout(widths = c(1.9, 1)) + plot_annotation(tag_levels = "a")
 

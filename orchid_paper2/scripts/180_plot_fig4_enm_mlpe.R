@@ -21,6 +21,8 @@ periods <- list(current = list(f = "suit_current.tif", lab = "Present", lgm = FA
                 lig = list(f = "suit_lig.tif", lab = "Last Interglacial", lgm = FALSE))
 maps <- lapply(periods, function(p) suit_map(file.path(enm, p$f), p$lab, lgm = p$lgm, show_legend = FALSE, psize = 0.9))
 leg_map <- suit_map(file.path(enm, periods$current$f), "", lgm = FALSE, show_legend = TRUE)
+# 2026-12-21: km scale bar in panel a only; a-d share one extent. Open sea, top right.
+maps$current <- maps$current + scale_bar(1000, 148, 20, text_pt = 6.5, gap = 1.5)
 leg <- cowplot_free_legend(leg_map)
 
 ## ---- e: MLPE ----

@@ -18,6 +18,7 @@ loc <- merge(loc, mp[, .(pop = original_population, unit = primary_ba3_populatio
 cen <- loc[, .(lon = weighted.mean(lon, n), lat = weighted.mean(lat, n)), by = unit]
 cen <- merge(cen, inv[, .(unit = primary_ba3_population, sp = polygon_species)], by = "unit")
 cen[, lab := gsub("_", "–", sub("PALam", "PAL", sub("PALap", "PALp", unit)))]
+scale_bar <- local({ source(file.path(R, "scripts/180_map_helpers.R"), local = TRUE); scale_bar })  # 2026-12-21 km scale bar helper
 e <- fread(ef)
 e <- merge(e, cen[, .(source = unit, x = lon, y = lat, sp = sp)], by = "source")
 e <- merge(e, cen[, .(recipient = unit, xend = lon, yend = lat)], by = "recipient")
@@ -43,6 +44,7 @@ p <- ggplot() +
                   guide = guide_legend(order = 2, override.aes = list(colour = "grey20"))) +
   scale_linetype_manual(values = c("Converged" = "solid", "Not converged" = "22"), name = "Convergence",
                         guide = guide_legend(order = 3, keywidth = unit(18, "pt"), override.aes = list(colour = "grey20", linewidth = .6))) +
+  scale_bar(1000, 148, 21.5, text_pt = 9.2, tick = 0.6, gap = 0.75, lw = 0.6, family = "", bg = "white") +  # 2026-12-21 scale bar (>= 6 pt in print), open sea top right
   coord_quickmap(xlim = c(104, 150), ylim = c(-20, 25.5), expand = FALSE) + labs(x = NULL, y = NULL) +
   scale_x_continuous(breaks = seq(110, 140, 10)) + theme_bw(9) +
   theme(legend.position = "bottom", legend.box = "vertical", legend.box.just = "left", legend.text = element_text(size = 7),
